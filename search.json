@@ -1,0 +1,1098 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Shrimp Farming: Postgraduate Course Handouts and Practical Manual (ZOOL 710)",
+    "section": "",
+    "text": "Preface\nThese handouts accompany the MPhil course ZOOL 710 Shrimp Farming. They follow the approved course contents unit by unit, beginning with the biology of the shrimp and moving through culture systems, farm design, pond preparation, nutrition, water quality and health to harvesting, economics and the environment. The practical exercises in Appendix A — Practical Exercises follow the practical part of the course.\nEach chapter opens with a short introduction, sets out definitions of the main terms and uses diagrams and tables to summarise the material. Worked examples show how the calculations used on farms are done. Key points and review questions at the end of each chapter are intended for revision and for preparing for examinations.\nShrimp farming is changing quickly, and figures for production, prices and regulations go out of date. Where figures are given, their source and year are stated. Students are encouraged to read the suggested texts and recent papers alongside these notes, and to relate what they learn to the conditions of coastal Sindh and the saline lands of South Punjab.\nAdnan Ahmad Qazi",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#document-information-and-licence",
+    "href": "index.html#document-information-and-licence",
+    "title": "Shrimp Farming: Postgraduate Course Handouts and Practical Manual (ZOOL 710)",
+    "section": "Document Information and Licence",
+    "text": "Document Information and Licence\n\n\n\nField\nDetails\n\n\n\n\nTitle\nShrimp Farming: Postgraduate Course Handouts and Practical Manual (ZOOL 710)\n\n\nAuthor\nDr. Adnan Ahmad Qazi\n\n\nORCID\nhttps://orcid.org/0000-0002-8446-8342\n\n\nAffiliation\nDepartment of Zoology, Faculty of Biosciences, Cholistan University of Veterinary and Animal Sciences (CUVAS), Bahawalpur 63100, Pakistan\n\n\nCorrespondence\nqaziadnanahmad@cuvas.edu.pk\n\n\nVersion\n1.0 (Fall 2026)\n\n\nDOI\nhttps://doi.org/10.5281/zenodo.24631011\n\n\nISBN\nISBN: Pending (Print Edition in Preparation)\n\n\nLicence\nCreative Commons Attribution–NonCommercial–ShareAlike 4.0 International (CC BY-NC-SA 4.0), https://creativecommons.org/licenses/by-nc-sa/4.0/\n\n\nDirect PDF\nZOOL710-Shrimp-Farming-Manual-v1.0.pdf\n\n\n\nNote. These open educational handouts were prepared independently by the author for postgraduate teaching of ZOOL 710 Shrimp Farming. The text, diagrams, worked examples and views are the author’s own and do not represent an official policy or publication of the University. Figures for production, trade, prices and regulations are given with their sources and years and may change; readers should check current sources before relying on them.\n© 2026 Adnan Ahmad Qazi. You may copy and adapt this work for non-commercial purposes, with attribution, provided that adapted versions are shared under the same licence.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "chapters/01-introduction.html",
+    "href": "chapters/01-introduction.html",
+    "title": "1  Introduction to Shrimp Aquaculture",
+    "section": "",
+    "text": "1.1 What is shrimp farming?\nShrimp are among the most valuable animals produced by aquaculture. They are sold in almost every country, they fetch a high price per kilogram and they are traded across the world in frozen form. For a country such as Pakistan, with a long coastline, large areas of saline land and a need for export earnings, shrimp farming deserves serious attention. This chapter introduces the activity, traces how it developed, summarises its global and regional status and introduces the species that are farmed.\nShrimp farming is the rearing of shrimp under controlled or semi-controlled conditions, from seed to market size, in ponds, tanks or raceways. The farmer controls, to a greater or lesser extent, the stocking of seed, the supply of food, the quality of the water and the time of harvest. This control is what separates farming from fishing.\nIn everyday trade the words shrimp and prawn are used loosely, and the same animal may carry either name depending on the country and its size. In zoology the distinction is more precise, and Chapter 2 explains it. In these handouts shrimp refers to penaeid shrimps, while freshwater prawn refers to species of the genus Macrobrachium.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Shrimp Aquaculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-introduction.html#what-is-shrimp-farming",
+    "href": "chapters/01-introduction.html#what-is-shrimp-farming",
+    "title": "1  Introduction to Shrimp Aquaculture",
+    "section": "",
+    "text": "NoteDefinitions\n\n\n\nAquaculture: the farming of aquatic organisms, including fish, crustaceans, molluscs and aquatic plants, with some form of intervention in the rearing process to raise production, such as stocking, feeding and protection from predators.\nShrimp farming: the branch of crustacean aquaculture concerned with rearing marine and brackish-water shrimps, mainly of the family Penaeidae, to market size.\nPenaeid shrimp: a member of the family Penaeidae, the group that includes the whiteleg shrimp and the giant tiger prawn.\nPostlarva (PL): the young shrimp at the end of larval development, used as seed for stocking. Its age is written in days after metamorphosis, for example PL12.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Shrimp Aquaculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-introduction.html#how-shrimp-farming-developed",
+    "href": "chapters/01-introduction.html#how-shrimp-farming-developed",
+    "title": "1  Introduction to Shrimp Aquaculture",
+    "section": "1.2 How shrimp farming developed",
+    "text": "1.2 How shrimp farming developed\nShrimp farming began as a by-product of coastal fish ponds in South and South-East Asia. Farmers let tidal water into earthen ponds, and with it came wild shrimp larvae. The shrimp grew on natural food and were harvested along with the fish. This form of trapping and holding, which needed almost no inputs, continued for centuries and still survives in some places.\nThe modern industry rests on three developments. The first was the controlled breeding of penaeid shrimp, first achieved in Japan in the 1930s with the kuruma prawn, Marsupenaeus japonicus. Hatcheries freed farmers from dependence on wild seed. The second was the arrival of formulated feeds, which allowed many more shrimp to be held in the same pond. The third was mechanical aeration, which kept those larger numbers alive.\nWith these tools in place, shrimp farming expanded rapidly across Asia and Latin America from the 1970s onwards. Growth came at a cost. Large areas of mangrove were cleared for ponds, and viral diseases, especially white spot syndrome from the early 1990s, caused heavy losses. In Asia the giant tiger prawn was the main farmed species until the early 2000s, when the industry moved to the whiteleg shrimp, Penaeus vannamei. Specific-pathogen-free, selectively bred stocks of this species gave farmers seed that was predictable in growth and health (Briggs et al., 2004).",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Shrimp Aquaculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-introduction.html#global-status",
+    "href": "chapters/01-introduction.html#global-status",
+    "title": "1  Introduction to Shrimp Aquaculture",
+    "section": "1.3 Global status",
+    "text": "1.3 Global status\nIn 2022, for the first time, aquaculture produced more aquatic animals than capture fisheries, reaching 94.4 million tonnes (FAO, 2024). Shrimp are a small part of this tonnage but a large part of its value. World aquaculture production of penaeid shrimp was about 9.2 million tonnes in 2023, of which the whiteleg shrimp contributed about 80 per cent and the giant tiger prawn about 9 per cent.\n\n\n\nTable 1.1: Shrimp aquaculture at a glance\n\n\n\n\n\n\n\n\n\nFeature\nGlobal position\n\n\n\n\nFarmed penaeid output\nAbout 9.2 million tonnes (2023)\n\n\nDominant species\nWhiteleg shrimp, about 80% of farmed penaeid output\n\n\nLeading producers\nChina, India, Viet Nam, Indonesia and Ecuador\n\n\nMain importing markets\nChina and the United States, which together took 48% of world shrimp imports in 2024\n\n\nProduct form in trade\nMostly frozen: whole, headless, peeled or cooked\n\n\n\n\n\n\n\nSources: FAO (2024); FAO production data for 2023 as summarised by EUMOFA; FAO GLOBEFISH (2025) for import shares.\n\nTwo features of the world market shape the way shrimp are farmed. First, demand is concentrated in a small number of importing countries, which set strict rules on food safety, residues and traceability. Second, prices move with global supply. When production rises quickly in the large producing countries, farm-gate prices fall everywhere, and farmers with high costs are the first to suffer.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Shrimp Aquaculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-introduction.html#regional-status-and-the-position-of-pakistan",
+    "href": "chapters/01-introduction.html#regional-status-and-the-position-of-pakistan",
+    "title": "1  Introduction to Shrimp Aquaculture",
+    "section": "1.4 Regional status and the position of Pakistan",
+    "text": "1.4 Regional status and the position of Pakistan\nAsia produces most of the world’s farmed shrimp. India has become one of the largest producers and exporters, and farmed shrimp provide most of its seafood export earnings. Ecuador, in South America, has grown into a leading exporter on the strength of low-density pond farming of the whiteleg shrimp.\nPakistan has a coastline of over 1,046 km along the Arabian Sea. Commercial shrimp farming is still at an early stage. It is concentrated in the coastal districts of Thatta, Sujawal and Badin in Sindh, with small-scale activity in Balochistan and on inland saline land in Punjab. Most farms grow the whiteleg shrimp in traditional or semi-intensive systems (Rauf and Perveen, 2026). Most of Pakistan’s shrimp exports still come from wild catch rather than from farms.\nIn 2024 the Punjab Fisheries Department began a 100-acre pilot on saline land in Muzaffargarh, and the provincial programme for the development of shrimp aquaculture (2024-25 to 2027-28) covers research, farmer training, hatcheries, feed, processing and quality control. The National Fisheries and Aquaculture Policy 2025–2035 provides the national framework, although delivery rests with the provinces.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Shrimp Aquaculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-introduction.html#importance-of-shrimp-farming",
+    "href": "chapters/01-introduction.html#importance-of-shrimp-farming",
+    "title": "1  Introduction to Shrimp Aquaculture",
+    "section": "1.5 Importance of shrimp farming",
+    "text": "1.5 Importance of shrimp farming\nThe economic case for shrimp farming rests on the way value is created along its chain, from hatchery to export market (Figure 1.1).\n\n\n\n\n\n\nFigure 1.1: The shrimp value chain and its supporting inputs\n\n\n\n\nForeign exchange. Most farmed shrimp are exported, so production converts directly into export earnings.\nEmployment. Hatcheries, feed mills, farms, ice plants, processing plants and transport all need labour, much of it in rural areas.\nUse of marginal land. Saline and waterlogged land that cannot grow crops can produce shrimp.\nShort crops. A grow-out crop of three to five months allows more than one harvest a year in suitable climates.\nFood supply. Shrimp are a high-quality animal protein, and the domestic market can grow alongside exports.\n\nShrimp farming also carries real risks: disease, price swings, high capital costs and environmental damage if it is badly planned. These risks are the subject of much of this course.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Shrimp Aquaculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-introduction.html#major-cultured-species",
+    "href": "chapters/01-introduction.html#major-cultured-species",
+    "title": "1  Introduction to Shrimp Aquaculture",
+    "section": "1.6 Major cultured species",
+    "text": "1.6 Major cultured species\nOnly a handful of penaeid species account for nearly all farmed production. Table 1.2 lists those that are most important worldwide and in Pakistan. The names follow current usage; the genus Penaeus was divided into several genera in 1997, so older texts use Litopenaeus vannamei, Fenneropenaeus indicus and similar names. FAO now uses Penaeus vannamei, and both forms will be met in the literature.\n\n\n\nTable 1.2: Major cultured shrimp and prawn species\n\n\n\n\n\n\n\n\n\n\nSpecies\nCommon name\nRemarks\n\n\n\n\nPenaeus (Litopenaeus) vannamei\nWhiteleg shrimp, Pacific white shrimp\nNative to the Pacific coast of the Americas; introduced to Asia; the main farmed species; SPF stocks widely available; tolerates a wide range of salinity\n\n\nPenaeus monodon\nGiant tiger prawn\nNative to the Indo-West Pacific; the largest farmed penaeid; higher feed protein needs; seed supply less reliable\n\n\nPenaeus (Fenneropenaeus) indicus\nIndian white shrimp\nNative to the Indian Ocean, including the Sindh coast\n\n\nPenaeus (Fenneropenaeus) merguiensis\nBanana shrimp\nNative; found on the Sindh coast\n\n\nPenaeus semisulcatus\nGreen tiger prawn\nNative; found on the Sindh coast\n\n\nMarsupenaeus japonicus\nKuruma prawn\nThe first penaeid bred in captivity; farmed in Japan and parts of Asia\n\n\nMacrobrachium rosenbergii\nGiant freshwater prawn\nNot a penaeid; grown in fresh water but its larvae need brackish water",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Shrimp Aquaculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-introduction.html#key-points",
+    "href": "chapters/01-introduction.html#key-points",
+    "title": "1  Introduction to Shrimp Aquaculture",
+    "section": "Key points",
+    "text": "Key points\n\nShrimp farming is the controlled rearing of shrimp from seed to market size; it differs from fishing in the degree of control the farmer has.\nHatchery breeding, formulated feed and aeration turned a traditional coastal practice into an industry.\nThe whiteleg shrimp makes up about four-fifths of world farmed penaeid production.\nPakistan’s farmed production is still small, but coastal Sindh and the saline lands of South Punjab offer room to grow.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Shrimp Aquaculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-introduction.html#review-questions",
+    "href": "chapters/01-introduction.html#review-questions",
+    "title": "1  Introduction to Shrimp Aquaculture",
+    "section": "Review questions",
+    "text": "Review questions\n\nExplain how shrimp farming differs from shrimp fishing.\nDescribe the three developments that made modern shrimp farming possible.\nWhy did Asian farmers move from the giant tiger prawn to the whiteleg shrimp?\nDiscuss the economic importance of shrimp farming for Pakistan.\nWhy do you find two different scientific names for the whiteleg shrimp in the literature?",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to Shrimp Aquaculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-biology-anatomy-life-cycle.html",
+    "href": "chapters/02-biology-anatomy-life-cycle.html",
+    "title": "2  Shrimp Biology, Anatomy and Life Cycle",
+    "section": "",
+    "text": "2.1 Classification\nA shrimp farmer manages a living animal, and nearly every management decision rests on its biology. How the shrimp grows explains why it is vulnerable after moulting. How it breathes explains why oxygen matters so much. How it reproduces explains how hatcheries work. This chapter covers the biology a farm manager needs.\nThe freshwater prawns (Macrobrachium) belong to a different suborder, the Pleocyemata, in which the female carries her fertilised eggs under the abdomen until they hatch. This single difference has large consequences for hatchery design.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Shrimp Biology, Anatomy and Life Cycle</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-biology-anatomy-life-cycle.html#classification",
+    "href": "chapters/02-biology-anatomy-life-cycle.html#classification",
+    "title": "2  Shrimp Biology, Anatomy and Life Cycle",
+    "section": "",
+    "text": "Table 2.1: Classification of penaeid shrimps\n\n\n\n\n\n\n\n\n\nRank\nName and main feature\n\n\n\n\nPhylum\nArthropoda: jointed appendages and a chitinous exoskeleton\n\n\nSubphylum\nCrustacea: two pairs of antennae; mostly aquatic\n\n\nClass\nMalacostraca: the largest class of crustaceans\n\n\nOrder\nDecapoda: five pairs of thoracic legs\n\n\nSuborder\nDendrobranchiata: branched gills; eggs shed freely into the water\n\n\nFamily\nPenaeidae: the penaeid shrimps",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Shrimp Biology, Anatomy and Life Cycle</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-biology-anatomy-life-cycle.html#external-anatomy",
+    "href": "chapters/02-biology-anatomy-life-cycle.html#external-anatomy",
+    "title": "2  Shrimp Biology, Anatomy and Life Cycle",
+    "section": "2.2 External anatomy",
+    "text": "2.2 External anatomy\nThe body of a penaeid shrimp has two main regions (Figure 2.1). The cephalothorax is formed by the fusion of the head and thorax and is covered by a single shield, the carapace. At the front, the carapace extends into a pointed, toothed rostrum. The abdomen has six segments and ends in a pointed telson, which together with the paired uropods forms the tail fan. A sudden flex of the abdomen drives the tail fan forward and throws the shrimp backwards, the escape response that every farmer sees when a net enters the pond.\n\n\n\n\n\n\nFigure 2.1: External anatomy of a penaeid shrimp (lateral view, schematic)\n\n\n\n\n\n\nTable 2.2: Appendages of a penaeid shrimp and their functions\n\n\n\n\n\n\n\n\n\n\nAppendage\nRegion\nMain function\n\n\n\n\nAntennules (first antennae)\nHead\nBalance and chemical sensing\n\n\nAntennae (second antennae)\nHead\nTouch; long whip-like flagella\n\n\nMandibles\nHead\nBiting and grinding food\n\n\nMaxillules and maxillae\nHead\nHandling food; the second maxilla drives water over the gills\n\n\nMaxillipeds (3 pairs)\nThorax\nHolding food and passing it to the mouth\n\n\nPereiopods (5 pairs)\nThorax\nWalking; the first three pairs end in small pincers\n\n\nPleopods (5 pairs)\nAbdomen\nSwimming; the first pair is modified in males\n\n\nUropods (1 pair)\nAbdomen\nWith the telson, form the tail fan\n\n\n\n\n\n\n\nIdentifying the main farmed species\n\nWhiteleg shrimp: translucent, whitish body; rostrum with 7–10 teeth on the upper edge and 2–4 on the lower edge; maximum length about 23 cm.\nGiant tiger prawn: dark transverse bands across the body, which give the “tiger” pattern; the largest of the farmed penaeids.\nNative Sindh species: identified by rostral teeth, the grooves and ridges on the carapace and body colour. Regional keys should be used in the practical class.\n\n\n\nTelling males from females\nIn males, the first pair of pleopods is modified into the petasma, which transfers the sperm packet (spermatophore) to the female. A small appendix masculina lies on the second pleopods. In females, a structure called the thelycum, between the bases of the last walking legs, receives the spermatophore. In the whiteleg shrimp the thelycum is open: mating takes place when the female is hard-shelled, shortly before spawning. In the giant tiger prawn the thelycum is closed: mating takes place just after the female moults, while the shell is soft. This difference decides how broodstock are handled in a hatchery.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Shrimp Biology, Anatomy and Life Cycle</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-biology-anatomy-life-cycle.html#internal-anatomy",
+    "href": "chapters/02-biology-anatomy-life-cycle.html#internal-anatomy",
+    "title": "2  Shrimp Biology, Anatomy and Life Cycle",
+    "section": "2.3 Internal anatomy",
+    "text": "2.3 Internal anatomy\nThe internal organs that matter most to the farmer are those that show the state of health, those that respond to water quality and those that control growth and reproduction (Table 2.3).\n\n\n\nTable 2.3: Internal organ systems\n\n\n\n\n\n\n\n\n\n\nSystem\nStructure\nImportance on the farm\n\n\n\n\nDigestive\nMouth, oesophagus, stomach with a grinding gastric mill, hepatopancreas (digestive gland) and intestine running along the back of the abdomen\nGut fullness shows whether shrimp are feeding; the size and colour of the hepatopancreas are the first checks in disease diagnosis\n\n\nCirculatory\nOpen system with a dorsal heart; the blood (haemolymph) carries the copper-based pigment haemocyanin\nHaemolymph samples are used in health and stress tests\n\n\nRespiratory\nGills inside a chamber under the carapace\nLow oxygen, ammonia and suspended particles act first on the gills\n\n\nExcretory and ionic\nAntennal glands; the gills excrete ammonia and regulate salts\nExplains the need for correct potassium and magnesium in inland saline water\n\n\nNervous and endocrine\nBrain, ventral nerve cord; X-organ–sinus gland complex in the eyestalk; Y-organ in the head\nThe eyestalk releases moult-inhibiting and gonad-inhibiting hormones; this is the basis of eyestalk ablation in hatcheries\n\n\nReproductive\nPaired testes or ovaries above the gut\nRipening ovaries can be seen through the shell and are used to select spawners",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Shrimp Biology, Anatomy and Life Cycle</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-biology-anatomy-life-cycle.html#moulting-and-growth",
+    "href": "chapters/02-biology-anatomy-life-cycle.html#moulting-and-growth",
+    "title": "2  Shrimp Biology, Anatomy and Life Cycle",
+    "section": "2.4 Moulting and growth",
+    "text": "2.4 Moulting and growth\nBecause the exoskeleton is rigid, a shrimp can only increase in size by shedding it and forming a larger one. This process, moulting or ecdysis, is repeated throughout life. Young shrimp moult every few days; older animals moult less often. The moult cycle is divided into stages (Figure 2.2).\n\n\n\n\n\n\nFigure 2.2: The moult cycle of a penaeid shrimp\n\n\n\n\n\n\n\n\n\nNoteDefinitions\n\n\n\nEcdysis: the act of shedding the old exoskeleton.\nIntermoult: the period when the shell is fully hardened and most feeding and tissue growth take place.\nMoult staging: identifying the stage of the moult cycle, usually by examining the developing setae of the uropods under a microscope.\n\n\nMoulting has several practical consequences. Newly moulted shrimp are soft and may be attacked and eaten by others, so losses rise when many shrimp moult together. The new shell hardens by taking up calcium and other minerals from the water, which is why mineral levels matter, especially in low-salinity and inland ponds. Shrimp eat less just before and just after moulting, so feeding should be adjusted. Handling, sampling and chemical treatments are best avoided when a mass moult is under way.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Shrimp Biology, Anatomy and Life Cycle</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-biology-anatomy-life-cycle.html#life-cycle",
+    "href": "chapters/02-biology-anatomy-life-cycle.html#life-cycle",
+    "title": "2  Shrimp Biology, Anatomy and Life Cycle",
+    "section": "2.5 Life cycle",
+    "text": "2.5 Life cycle\nPenaeid shrimps spawn in the sea. The female releases her eggs freely into the water, where they are fertilised by the sperm she received at mating. The larvae drift in the plankton and pass through three main stages before becoming postlarvae, which move into estuaries and mangrove creeks. These sheltered, food-rich waters serve as nursery grounds. As the shrimp grow they move back to the sea to mature and spawn (Figure 2.3).\n\n\n\n\n\n\nFigure 2.3: Life cycle of a penaeid shrimp\n\n\n\n\n\n\nTable 2.4: Larval stages of a penaeid shrimp\n\n\n\n\n\n\n\n\n\n\n\nStage\nSubstages\nFood\nNotes\n\n\n\n\nEgg\n–\nYolk\nAbout 0.22 mm; hatches in about 16 hours\n\n\nNauplius\n6\nDoes not feed; lives on yolk\nAttracted to light, which hatcheries use to collect healthy nauplii\n\n\nProtozoea (zoea)\n3\nMicroalgae, such as diatoms\nFirst feeding stage; the most delicate period\n\n\nMysis\n3\nMicroalgae and small zooplankton; Artemia nauplii in hatcheries\nSwims head-down\n\n\nPostlarva\nCounted in days (PL1, PL12…)\nZooplankton, then food on the bottom\nSettles and moves inshore; sold as seed\n\n\n\n\n\n\nIn a hatchery, the whiteleg shrimp takes about 21 days from hatching to PL12, the stage usually sold to farms. A female of 30–45 g spawns 100,000–250,000 eggs. Males mature from about 20 g and females from about 28 g, at an age of six to seven months.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Shrimp Biology, Anatomy and Life Cycle</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-biology-anatomy-life-cycle.html#salinity-tolerance-and-osmoregulation",
+    "href": "chapters/02-biology-anatomy-life-cycle.html#salinity-tolerance-and-osmoregulation",
+    "title": "2  Shrimp Biology, Anatomy and Life Cycle",
+    "section": "2.6 Salinity tolerance and osmoregulation",
+    "text": "2.6 Salinity tolerance and osmoregulation\nPenaeid shrimps are euryhaline: they tolerate a wide range of salinity, and juveniles, which live in estuaries, are better at this than adults. A shrimp keeps the concentration of salts in its haemolymph within narrow limits by moving ions across the gills. In dilute water it actively takes up sodium and chloride; the enzyme that drives this process, Na+/K+-ATPase, needs potassium. This is why a shortage of potassium or magnesium in inland groundwater causes poor growth and deaths even when total salinity appears suitable. The whiteleg shrimp is especially tolerant of low salinity, which is one reason it can be farmed inland.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Shrimp Biology, Anatomy and Life Cycle</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-biology-anatomy-life-cycle.html#penaeid-shrimp-and-freshwater-prawn-compared",
+    "href": "chapters/02-biology-anatomy-life-cycle.html#penaeid-shrimp-and-freshwater-prawn-compared",
+    "title": "2  Shrimp Biology, Anatomy and Life Cycle",
+    "section": "2.7 Penaeid shrimp and freshwater prawn compared",
+    "text": "2.7 Penaeid shrimp and freshwater prawn compared\n\n\n\nTable 2.5: Differences between penaeid shrimps and freshwater prawns\n\n\n\n\n\n\n\n\n\n\nFeature\nPenaeid shrimp\nFreshwater prawn (Macrobrachium)\n\n\n\n\nSuborder\nDendrobranchiata\nPleocyemata (infraorder Caridea)\n\n\nEggs\nReleased freely into the water\nCarried by the female under the abdomen\n\n\nGills\nBranched (dendrobranchiate)\nPlate-like (phyllobranchiate)\n\n\nHabitat of adults\nMarine or brackish\nFresh water\n\n\nLarvae\nMarine; nauplius, protozoea and mysis stages\nHatch as zoea; need brackish water\n\n\nSecond walking legs\nSmall, similar to others\nVery long claws in males\n\n\nSecond abdominal segment\nDoes not overlap the first\nIts side plate overlaps the first and third segments",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Shrimp Biology, Anatomy and Life Cycle</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-biology-anatomy-life-cycle.html#key-points",
+    "href": "chapters/02-biology-anatomy-life-cycle.html#key-points",
+    "title": "2  Shrimp Biology, Anatomy and Life Cycle",
+    "section": "Key points",
+    "text": "Key points\n\nPenaeid shrimps belong to the suborder Dendrobranchiata: branched gills and free-spawned eggs.\nThe cephalothorax is covered by the carapace; the abdomen has six segments and ends in the tail fan.\nThe hepatopancreas and gills are the first organs to examine in a sick shrimp.\nShrimp grow only by moulting; newly moulted animals are soft and vulnerable.\nLarvae pass through nauplius, protozoea and mysis stages before becoming postlarvae.\nPotassium and magnesium, not salinity alone, decide whether inland water suits shrimp.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Shrimp Biology, Anatomy and Life Cycle</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-biology-anatomy-life-cycle.html#review-questions",
+    "href": "chapters/02-biology-anatomy-life-cycle.html#review-questions",
+    "title": "2  Shrimp Biology, Anatomy and Life Cycle",
+    "section": "Review questions",
+    "text": "Review questions\n\nName the appendages of a penaeid shrimp and give the function of each.\nHow would you distinguish a male from a female shrimp?\nExplain why an open thelycum makes the breeding of the whiteleg shrimp easier in a hatchery.\nDescribe the moult cycle and list its practical consequences for the farmer.\nDraw and label the life cycle of a penaeid shrimp.\nWhy can a shrimp die in inland water of suitable salinity?",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Shrimp Biology, Anatomy and Life Cycle</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-culture-systems.html",
+    "href": "chapters/03-culture-systems.html",
+    "title": "3  Culture Systems",
+    "section": "",
+    "text": "3.1 The intensity gradient\nShrimp can be grown in large tidal ponds with no feed at all, or in covered tanks at densities of several hundred per square metre. Between these extremes lies a range of systems that differ in stocking density, inputs, yield, cost and risk. Choosing the right system for a site and a budget is one of the first decisions in planning a farm.\nAs a system becomes more intensive, every input rises: seed, feed, aeration, power, skill and money. Yield per hectare rises too, but so does the risk that a single failure, such as a power cut at night or a disease outbreak, will destroy the crop (Figure 3.1).",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Culture Systems</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-culture-systems.html#the-intensity-gradient",
+    "href": "chapters/03-culture-systems.html#the-intensity-gradient",
+    "title": "3  Culture Systems",
+    "section": "",
+    "text": "Figure 3.1: The intensity gradient in shrimp farming\n\n\n\n\n\n\nTable 3.1: Culture systems for the whiteleg shrimp (values from the FAO species fact sheet)\n\n\n\n\n\n\n\n\n\n\n\nSystem\nStocking (PL/m2)\nYield (kg/ha/crop)\nMain features\n\n\n\n\nExtensive\n4–10\n150–500\nPonds of 5–10 ha or more, 0.7–1.2 m deep; tidal water exchange; natural food, sometimes with fertiliser; no aeration\n\n\nSemi-intensive\n10–30\n500–2,000\nPonds of 1–5 ha; pumped water exchange; formulated feed 2–3 times a day; little or no aeration\n\n\nIntensive\n60–300\n7,000–20,000\nPonds of 0.1–1 ha, over 1.5 m deep, often lined; heavy aeration; feed 4–5 times a day\n\n\nBiofloc\n80–160\n8,000–50,000\nLined ponds or tanks; little or no water exchange; microbial flocs maintained by a carbon source\n\n\nSuper-intensive\n300–450 juveniles\n28,000–68,000\nRaceways or tanks, often in greenhouses; no exchange except to replace evaporation",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Culture Systems</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-culture-systems.html#extensive-systems",
+    "href": "chapters/03-culture-systems.html#extensive-systems",
+    "title": "3  Culture Systems",
+    "section": "3.2 Extensive systems",
+    "text": "3.2 Extensive systems\nExtensive farming is the oldest form. Large earthen ponds are built in tidal areas, and water is exchanged by the tide through simple gates. Wild seed may enter with the water, or hatchery seed may be stocked at low density. The shrimp feed on natural food, sometimes boosted by fertiliser. Costs are low, but so are yields, and the method needs a great deal of land. In the past it was a major cause of mangrove loss.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Culture Systems</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-culture-systems.html#semi-intensive-systems",
+    "href": "chapters/03-culture-systems.html#semi-intensive-systems",
+    "title": "3  Culture Systems",
+    "section": "3.3 Semi-intensive systems",
+    "text": "3.3 Semi-intensive systems\nSemi-intensive ponds are smaller and are prepared, fertilised and stocked with hatchery seed. Water is pumped rather than exchanged by the tide, and formulated feed supplements natural food. Some farms add aerators in the later part of the crop. This is the most common system in many developing producers, including much of Pakistan’s current farming, because it balances cost and risk.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Culture Systems</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-culture-systems.html#intensive-systems",
+    "href": "chapters/03-culture-systems.html#intensive-systems",
+    "title": "3  Culture Systems",
+    "section": "3.4 Intensive systems",
+    "text": "3.4 Intensive systems\nIntensive ponds are small, deep and often lined with high-density polyethylene (HDPE) to prevent seepage and make cleaning easier. Mechanical aeration runs for much of the day and night; as a rule of thumb, about 1 horsepower of aeration is needed for every 400–600 kg of shrimp to be harvested. Feed is given four or five times a day, and feed conversion ratios of about 1.4–1.8 are usual. Water quality has to be checked daily. Asian intensive farms often harvest part of the stock after about three months to reduce the load on the pond.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Culture Systems</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-culture-systems.html#nursery-and-grow-out-systems",
+    "href": "chapters/03-culture-systems.html#nursery-and-grow-out-systems",
+    "title": "3  Culture Systems",
+    "section": "3.5 Nursery and grow-out systems",
+    "text": "3.5 Nursery and grow-out systems\nShrimp farming may be done in one phase, with postlarvae stocked straight into the grow-out pond, or in two or three phases with a nursery stage in between.\n\n\n\n\n\n\nNoteDefinitions\n\n\n\nNursery: a small pond, tank or raceway in which young postlarvae are raised at high density, usually for 1–5 weeks, before transfer to grow-out.\nGrow-out: the main culture phase in which shrimp are raised from juvenile to market size, usually over 3–5 months.\n\n\nA nursery phase has several advantages. Small postlarvae are fragile; in a small, covered unit they can be protected, fed carefully and counted accurately. Weak animals die in the nursery rather than in the pond, so the farmer knows how many healthy juveniles he is stocking. Grow-out time in the main pond is shortened, which can allow an extra crop per year. Larger juveniles also cope better with early-crop diseases such as acute hepatopancreatic necrosis disease. In colder regions, nurseries kept warm in greenhouses or heated tanks allow stocking to start early in the season, a point of direct relevance to Punjab, where winter temperatures are too low for grow-out.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Culture Systems</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-culture-systems.html#recirculating-aquaculture-systems-ras",
+    "href": "chapters/03-culture-systems.html#recirculating-aquaculture-systems-ras",
+    "title": "3  Culture Systems",
+    "section": "3.6 Recirculating aquaculture systems (RAS)",
+    "text": "3.6 Recirculating aquaculture systems (RAS)\nIn a recirculating aquaculture system, water leaving the culture tanks is treated and returned, so that only a small share is replaced each day (Figure 3.2). RAS can be built indoors, close to markets and far from the sea, and they keep pathogens out much more effectively than open ponds. Against this, they cost much more to build and run, they depend completely on a reliable power supply and they need skilled operators.\n\n\n\n\n\n\nFigure 3.2: Components of a recirculating aquaculture system\n\n\n\n\n\n\nTable 3.2: Main components of a RAS\n\n\n\n\n\n\n\n\n\nComponent\nFunction\n\n\n\n\nMechanical filter\nRemoves uneaten feed, faeces and other solids before they decay (screen, drum or bead filters)\n\n\nBiofilter\nProvides surface for nitrifying bacteria, which convert toxic ammonia to nitrite and then to nitrate\n\n\nDegassing and oxygenation\nRemoves carbon dioxide and adds oxygen\n\n\nDisinfection\nUltraviolet light or ozone reduces bacteria and viruses in the returning water\n\n\nSump and pumps\nCollect and move the water; the system fails if pumps stop",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Culture Systems</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-culture-systems.html#biofloc-technology",
+    "href": "chapters/03-culture-systems.html#biofloc-technology",
+    "title": "3  Culture Systems",
+    "section": "3.7 Biofloc technology",
+    "text": "3.7 Biofloc technology\nBiofloc technology takes a different route to the same goal of farming with little water exchange. Instead of removing ammonia in an external filter, the farmer encourages bacteria to remove it inside the pond. Adding a carbon source, such as molasses or wheat flour, raises the carbon-to-nitrogen (C:N) ratio of the water above about 10:1. Heterotrophic bacteria then use the carbon for energy and take up ammonia to build their own protein. They clump together with algae, protozoa and organic particles to form flocs, which the shrimp eat (Figure 3.3).\n\n\n\n\n\n\nFigure 3.3: The principle of biofloc technology\n\n\n\nBiofloc systems need strong, continuous aeration to keep the flocs suspended and supply the large oxygen demand of the bacteria. Floc volume is checked regularly by letting a water sample settle in a graduated Imhoff cone. Too few flocs mean ammonia will rise; too many mean the water must be partly drained.\n\n\n\n\n\n\nTipWorked example: carbon needed to control ammonia\n\n\n\nA biofloc tank receives 10 kg of feed a day containing 35% protein. Protein is about 16% nitrogen, and roughly half of the feed nitrogen is excreted as ammonia.\nNitrogen in feed = 10 × 0.35 × 0.16 = 0.56 kg; nitrogen excreted ≈ 0.56 × 0.5 = 0.28 kg.\nBacteria need about 20 g of carbohydrate for every gram of ammonia nitrogen they take up (Avnimelech, 1999). Carbohydrate needed ≈ 0.28 × 20 = 5.6 kg per day.\nIf molasses contains about 50% usable carbohydrate, about 11 kg of molasses a day would be needed.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Culture Systems</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-culture-systems.html#inland-saline-pond-culture",
+    "href": "chapters/03-culture-systems.html#inland-saline-pond-culture",
+    "title": "3  Culture Systems",
+    "section": "3.8 Inland saline pond culture",
+    "text": "3.8 Inland saline pond culture\nInland saline culture is not a separate technology so much as a set of adjustments to pond culture. Groundwater is pumped into lined or clay ponds, its ionic make-up is corrected and the whiteleg shrimp are grown in the warm months. In India, inland saline farms in Haryana and Punjab have shown that the approach can work, but they have also shown its risks: seed must be brought from distant hatcheries, crops are limited by winter temperatures, and when shrimp prices fell in 2022 many farmers lost money. These lessons apply equally on the Pakistani side of the border.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Culture Systems</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-culture-systems.html#key-points",
+    "href": "chapters/03-culture-systems.html#key-points",
+    "title": "3  Culture Systems",
+    "section": "Key points",
+    "text": "Key points\n\nCulture systems range from extensive (4–10 PL/m2) to super-intensive (300 or more per m2).\nEach step up in intensity raises yield but also cost, skill needed and risk.\nA nursery phase improves survival, gives accurate counts and shortens grow-out.\nRAS treat and reuse water through filters; biofloc systems treat it inside the pond using bacteria.\nBiofloc depends on a C:N ratio above about 10:1 and continuous aeration.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Culture Systems</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-culture-systems.html#review-questions",
+    "href": "chapters/03-culture-systems.html#review-questions",
+    "title": "3  Culture Systems",
+    "section": "Review questions",
+    "text": "Review questions\n\nCompare extensive, semi-intensive and intensive shrimp farming in a table.\nWhat are the advantages of a nursery phase?\nDraw a labelled diagram of a recirculating aquaculture system.\nExplain how adding molasses controls ammonia in a biofloc pond.\nCalculate the carbohydrate needed for a pond receiving 25 kg of 30% protein feed per day.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Culture Systems</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-farm-design-construction.html",
+    "href": "chapters/04-farm-design-construction.html",
+    "title": "4  Farm Design and Construction",
+    "section": "",
+    "text": "4.1 Site selection criteria\nMistakes in site selection and design are the most expensive mistakes in shrimp farming, because they cannot be corrected once the ponds are dug. A badly chosen site will hold water poorly, flood, suffer from acid soil or draw polluted water for the life of the farm. This chapter covers the choice of site, the design of ponds and the arrangement of water supply and drainage.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Farm Design and Construction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-farm-design-construction.html#site-selection-criteria",
+    "href": "chapters/04-farm-design-construction.html#site-selection-criteria",
+    "title": "4  Farm Design and Construction",
+    "section": "",
+    "text": "Table 4.1: Site selection criteria for a shrimp farm\n\n\n\n\n\n\n\n\n\nFactor\nWhat to look for\n\n\n\n\nWater supply\nA reliable source of adequate volume and suitable salinity (sea, creek, canal or tube well), free of industrial, agricultural and urban pollution\n\n\nWater chemistry\nFor inland groundwater: full analysis of sodium, potassium, calcium, magnesium, chloride, sulphate and alkalinity, not salinity alone\n\n\nSoil\nClay or clay-loam that holds water and compacts well; avoid sandy soils and acid sulphate soils\n\n\nTopography\nFlat or gently sloping land that allows ponds to be filled and drained, ideally by gravity\n\n\nClimate\nWarm temperature for most of the year; low risk of flooding and cyclones; in Punjab, the length of the warm season decides the number of crops\n\n\nInfrastructure\nYear-round road access, reliable electricity, and nearness to hatcheries, feed suppliers, ice plants and processors\n\n\nLegal and social\nClear land title or lease, permission from the relevant departments, and no conflict with neighbouring land and water users\n\n\nEnvironmental\nNo clearing of mangroves or wetlands; no risk of salinising neighbouring farmland or drinking-water wells\n\n\n\n\n\n\n\n\n\n\n\n\nNoteDefinitions\n\n\n\nAcid sulphate soil: a soil containing iron pyrite which, when exposed to air during pond construction or drying, forms sulphuric acid. Pond water then becomes acidic, and shrimp grow poorly or die.\nSeepage: the loss of pond water through the bottom and dikes; in inland farms it can carry salt into neighbouring fields.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Farm Design and Construction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-farm-design-construction.html#farm-layout",
+    "href": "chapters/04-farm-design-construction.html#farm-layout",
+    "title": "4  Farm Design and Construction",
+    "section": "4.2 Farm layout",
+    "text": "4.2 Farm layout\nA well-planned farm keeps clean incoming water and dirty outgoing water apart at every point. Water is pumped from the source into a reservoir, where it settles and can be treated before it is used. It is then distributed through a supply canal to each pond, and after use it leaves through a separate drainage canal to a settling pond before discharge (Figure 4.1).\n\n\n\n\n\n\nFigure 4.1: Layout of a small shrimp farm (plan view, schematic)\n\n\n\n\nReservoir: stores water for filling and exchange; lets suspended solids settle; allows treatment and holding before use, so that pathogens carried by wild crustaceans die out.\nSupply and drainage canals: kept separate so that discharge water never re-enters the ponds.\nNursery ponds or tanks: placed close to the supply end, where water is cleanest.\nSettling pond: receives drained water so that solids and nutrients settle before discharge (Chapter 11).\nBiosecurity features: perimeter fence, crab fences around ponds, bird netting, a single controlled entry and footbaths (Chapter 8).",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Farm Design and Construction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-farm-design-construction.html#pond-design-and-engineering",
+    "href": "chapters/04-farm-design-construction.html#pond-design-and-engineering",
+    "title": "4  Farm Design and Construction",
+    "section": "4.3 Pond design and engineering",
+    "text": "4.3 Pond design and engineering\nMost ponds are rectangular, which makes construction, netting and harvest easier. Square or rounded ponds are sometimes used in intensive and biofloc systems because water circulates more evenly and waste collects at the centre, where it can be removed through a central drain.\n\n\n\n\n\n\nFigure 4.2: Cross-section of a grow-out pond (schematic)\n\n\n\n\n\n\nTable 4.2: Pond design elements\n\n\n\n\n\n\n\n\n\nElement\nDesign considerations\n\n\n\n\nSize\nExtensive ponds 5–10 ha or more; semi-intensive 1–5 ha; intensive 0.1–1 ha. Smaller ponds are easier to manage and to treat if disease breaks out\n\n\nDepth\nExtensive and semi-intensive 0.7–1.2 m; intensive more than 1.5 m. Deeper water buffers temperature changes\n\n\nDikes\nBuilt of compacted clay in thin layers; wide enough at the top for vehicles where needed; protected against erosion\n\n\nSide slopes\nGentle enough to remain stable in the soil being used; steeper slopes erode and slump\n\n\nFreeboard\nThe height of the dike above the water surface, which guards against overflow during rain and wave action\n\n\nBottom slope\nA gentle fall towards the outlet so that the pond drains completely for harvest and drying\n\n\nLining\nHDPE liners prevent seepage and make cleaning easier; widely used in intensive and inland ponds\n\n\nInlet\nPipe or gate above the water surface, fitted with a fine filter bag\n\n\nOutlet\nA monk or sluice gate with removable boards and screens to control water level and allow drain harvest",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Farm Design and Construction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-farm-design-construction.html#water-sources-and-intake-structures",
+    "href": "chapters/04-farm-design-construction.html#water-sources-and-intake-structures",
+    "title": "4  Farm Design and Construction",
+    "section": "4.4 Water sources and intake structures",
+    "text": "4.4 Water sources and intake structures\nCoastal farms draw water from the sea or tidal creeks, using either gravity at high tide or pumps. Inland farms draw groundwater from tube wells. Whatever the source, the intake is the first line of defence against disease, because wild shrimp, crabs and other crustaceans can carry viruses such as white spot syndrome virus.\n\nPumps: sized to fill or exchange water within the time needed; a standby pump is advisable.\nScreens and filter bags: fine mesh at the intake and pond inlet to keep out eggs and larvae of crustaceans, fish and predators.\nSettling and treatment: water held in the reservoir for several days and, where needed, disinfected before use.\nElectricity and aeration: a dependable power supply, with a generator for night-time failures, is part of the intake design for any aerated farm.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Farm Design and Construction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-farm-design-construction.html#key-points",
+    "href": "chapters/04-farm-design-construction.html#key-points",
+    "title": "4  Farm Design and Construction",
+    "section": "Key points",
+    "text": "Key points\n\nSite selection decides water supply, soil quality, flood risk, costs and legal security for the life of the farm.\nInland groundwater must be fully analysed for its ions, not only salinity.\nClean supply water and dirty drainage water must never mix.\nPonds must drain completely through a gentle bottom slope towards the outlet.\nIntake screens, filter bags and reservoirs are the farm’s first biosecurity barrier.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Farm Design and Construction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-farm-design-construction.html#review-questions",
+    "href": "chapters/04-farm-design-construction.html#review-questions",
+    "title": "4  Farm Design and Construction",
+    "section": "Review questions",
+    "text": "Review questions\n\nList the criteria for selecting a site for a coastal shrimp farm.\nWhat problems do acid sulphate soils cause and how can they be recognised?\nDraw the layout of a shrimp farm showing the flow of water.\nDescribe the design features of an intensive grow-out pond.\nWhy is a reservoir pond considered a biosecurity measure?",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Farm Design and Construction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-pond-preparation-stocking.html",
+    "href": "chapters/05-pond-preparation-stocking.html",
+    "title": "5  Pond Preparation and Stocking",
+    "section": "",
+    "text": "5.1 Soil and pond preparation\nA pond that has just been harvested contains the waste of the previous crop: sludge, decaying organic matter, pathogens and often wild animals. Before new seed are stocked, the pond must be cleaned, its soil corrected and its water conditioned so that the young shrimp meet a clean, stable environment with natural food already growing. The quality of the seed then decides much of what follows.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Pond Preparation and Stocking</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-pond-preparation-stocking.html#soil-and-pond-preparation",
+    "href": "chapters/05-pond-preparation-stocking.html#soil-and-pond-preparation",
+    "title": "5  Pond Preparation and Stocking",
+    "section": "",
+    "text": "Drying and sludge removal\nThe pond is drained completely and the bottom is allowed to dry, ideally until it cracks. Drying exposes organic matter to air so that it decomposes, and it kills many pathogens and their carriers. Black, foul-smelling sludge, which collects where feed and waste have settled, is removed mechanically and disposed of away from the ponds. Where the bottom has hardened, it may be tilled to help air reach the lower layers. Lined ponds are cleaned and washed rather than dried for long periods.\n\n\nLiming\nLiming raises the pH and total alkalinity of acidic soils and waters. It improves the availability of nutrients for plankton and buffers the daily swing in pH. Different liming materials have different uses (Table 5.1). The amount to apply should be worked out from a soil and water test rather than by habit.\n\n\n\nTable 5.1: Liming materials\n\n\n\n\n\n\n\n\n\n\nMaterial\nChemical form\nMain use\n\n\n\n\nAgricultural limestone\nCaCO3\nRaising soil pH and water alkalinity; safe for routine use\n\n\nDolomite\nCaMg(CO3)2\nRaising alkalinity and supplying magnesium; common in low-salinity ponds\n\n\nHydrated (slaked) lime\nCa(OH)2\nFaster action on very acidic soils; must be used with care when shrimp are present\n\n\nQuicklime (burnt lime)\nCaO\nDisinfecting wet spots of an empty pond bottom; never applied with shrimp in the pond\n\n\n\n\n\n\n\n\nWater filling and conditioning\nWater is admitted through fine filter bags and allowed to settle. Many farms disinfect the water at this stage, commonly with chlorine, and then leave it until the chlorine has disappeared before going further. The water is then fertilised to start a plankton bloom.\n\n\nFertilisation\nFertiliser supplies nitrogen and phosphorus for microscopic algae (phytoplankton). The bloom provides natural food for the young shrimp, shades the bottom against weed growth and produces oxygen in daylight. Both inorganic fertilisers and fermented organic mixtures are used. A good bloom gives the water a green or brownish-green colour and a transparency of about 30–40 cm, measured with a Secchi disc.\n\n\n\n\n\n\nNoteDefinitions\n\n\n\nSecchi disc: a black-and-white disc lowered into the water on a marked cord; the depth at which it disappears from view is the transparency of the water.\nPlankton bloom: a rapid increase in microscopic algae, which colours the water and forms the base of the pond’s natural food web.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Pond Preparation and Stocking</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-pond-preparation-stocking.html#seed-quality-assessment",
+    "href": "chapters/05-pond-preparation-stocking.html#seed-quality-assessment",
+    "title": "5  Pond Preparation and Stocking",
+    "section": "5.2 Seed quality assessment",
+    "text": "5.2 Seed quality assessment\nPoor seed is the most common reason for poor crops, and no amount of good management later can make up for it. Seed should come from a hatchery that uses specific-pathogen-free broodstock and tests its larvae. On the farm, every batch should be checked before it is accepted (Table 5.2). Farms usually stock postlarvae of PL10–PL12.\n\n\n\nTable 5.2: Checks for postlarval quality\n\n\n\n\n\n\n\n\n\nTest\nSigns of good quality\n\n\n\n\nSize and uniformity\nPL of similar length; large differences in size suggest poor rearing or mixed batches\n\n\nActivity\nSwim actively against a current when the water in a bowl is stirred; respond quickly to a tap on the container\n\n\nAppearance\nClean, transparent body; straight, well-formed rostrum; no deformities, fouling or dark spots\n\n\nGut and hepatopancreas\nFull gut visible as a dark line along the abdomen; hepatopancreas well coloured under the microscope\n\n\nMuscle\nClear, not white or opaque\n\n\nDisease screening\nPCR test negative for white spot syndrome virus and other important pathogens, such as IHHNV, EHP and AHPND-causing bacteria\n\n\nStress test\nHigh survival after a sudden drop in salinity or a short formalin bath, showing the PL can tolerate stocking stress\n\n\n\n\n\n\n\n\n\n\n\n\nNoteDefinitions\n\n\n\nPCR (polymerase chain reaction): a laboratory test that detects the genetic material of a pathogen in a sample, even when the animals show no signs of disease.\nSPF (specific-pathogen-free): stock shown by testing over time to be free of a named list of pathogens; it does not mean the animals are resistant to them.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Pond Preparation and Stocking</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-pond-preparation-stocking.html#acclimatisation",
+    "href": "chapters/05-pond-preparation-stocking.html#acclimatisation",
+    "title": "5  Pond Preparation and Stocking",
+    "section": "5.3 Acclimatisation",
+    "text": "5.3 Acclimatisation\nPostlarvae arrive in plastic bags or tanks whose water differs in temperature, salinity and pH from the pond. Sudden change shocks them and may kill many. Acclimatisation brings the two together gradually.\n\nFloat the unopened bags on the pond surface for 20–30 minutes so that the temperature in the bags approaches that of the pond.\nOpen the bags and add pond water slowly, a little at a time, over a period that depends on the difference in salinity; large differences need several hours in a tank.\nWatch the PL; if they become inactive or turn pale, slow down.\nRelease the PL gently on the windward side of the pond, so that they spread through the water.\nStock in the cool hours of early morning or evening, never in the heat of the day.\n\nA small number of PL can be held in a net cage (a “survival cage”) in the pond for 24–48 hours after stocking. Counting the survivors gives an early estimate of stocking survival.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Pond Preparation and Stocking</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-pond-preparation-stocking.html#stocking-density",
+    "href": "chapters/05-pond-preparation-stocking.html#stocking-density",
+    "title": "5  Pond Preparation and Stocking",
+    "section": "5.4 Stocking density",
+    "text": "5.4 Stocking density\nThe stocking density is chosen according to the culture system (Table 3.1), the aeration available, the expected survival and the target harvest size. The farmer must also think about the total load the pond can carry at the end of the crop, not just at the start.\n\n\n\n\n\n\nTipWorked example: number of PL to order\n\n\n\nA grow-out pond is 0.5 ha (5,000 m2). The farmer plans to stock 60 PL per m2.\nPL needed = 5,000 × 60 = 300,000 PL.\nIf survival to harvest is expected to be 75% and shrimp are harvested at 20 g, expected harvest = 300,000 × 0.75 × 20 g = 4,500,000 g = 4,500 kg.\nMany hatcheries add an allowance of a few per cent for losses in transport; check the count on arrival.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Pond Preparation and Stocking</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-pond-preparation-stocking.html#key-points",
+    "href": "chapters/05-pond-preparation-stocking.html#key-points",
+    "title": "5  Pond Preparation and Stocking",
+    "section": "Key points",
+    "text": "Key points\n\nDry the pond, remove sludge, correct soil pH and condition the water before every crop.\nChoose liming materials and amounts from soil and water tests; never apply quicklime with shrimp present.\nA plankton bloom with a transparency of about 30–40 cm gives natural food and stable water.\nAccept only uniform, active, PCR-tested seed that passes a stress test.\nAcclimatise PL slowly to the pond’s temperature and salinity, and stock in the cool part of the day.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Pond Preparation and Stocking</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-pond-preparation-stocking.html#review-questions",
+    "href": "chapters/05-pond-preparation-stocking.html#review-questions",
+    "title": "5  Pond Preparation and Stocking",
+    "section": "Review questions",
+    "text": "Review questions\n\nDescribe the steps of pond preparation before stocking.\nDistinguish between the uses of agricultural limestone, dolomite and quicklime.\nList the tests used to judge the quality of postlarvae.\nExplain the procedure for acclimatising postlarvae.\nA pond of 0.8 ha is stocked at 40 PL/m2. With 70% survival and a harvest weight of 18 g, what will the expected harvest be?",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Pond Preparation and Stocking</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-feeding-nutrition.html",
+    "href": "chapters/06-feeding-nutrition.html",
+    "title": "6  Feeding and Nutrition",
+    "section": "",
+    "text": "6.1 Natural food and feeding behaviour\nIn semi-intensive and intensive farming, feed is usually the largest single operating cost. It is also the main source of the waste that spoils pond water. Good feeding therefore serves two purposes at once: it keeps costs down and keeps the pond healthy. Feeding well requires knowing what shrimp need, choosing the right feed and matching the ration to what the shrimp actually eat.\nPenaeid shrimps are omnivores. In the wild they feed on small animals, detritus, algae and bacteria on the bottom. They find food mainly by chemical sense, using the antennules, and pick it up with the walking legs and maxillipeds. Food is ground in the gastric mill of the stomach. In ponds, natural food from the plankton and bottom community provides a large share of nutrition in the early weeks and in extensive systems, which is why fertilisation matters.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Feeding and Nutrition</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-feeding-nutrition.html#nutritional-requirements",
+    "href": "chapters/06-feeding-nutrition.html#nutritional-requirements",
+    "title": "6  Feeding and Nutrition",
+    "section": "6.2 Nutritional requirements",
+    "text": "6.2 Nutritional requirements\n\n\n\nTable 6.1: Nutritional requirements of penaeid shrimps\n\n\n\n\n\n\n\n\n\nNutrient\nRequirement and role\n\n\n\n\nProtein\nThe most expensive part of the diet. Whiteleg shrimp need about 18–35% protein in feed; the giant tiger prawn needs about 36–42%. Young shrimp need more than older ones\n\n\nAmino acids\nTen amino acids are essential and must come from feed: arginine, histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan and valine\n\n\nLipids\nSupply energy and essential fatty acids, especially highly unsaturated omega-3 fatty acids. Shrimp cannot make their own cholesterol, so it must be supplied, and phospholipids help growth in young shrimp\n\n\nCarbohydrates\nA cheap energy source; also act as binders that keep pellets firm in water\n\n\nVitamins\nNeeded in small amounts; vitamin C supports moulting, wound healing and resistance to stress\n\n\nMinerals\nShrimp absorb some minerals, such as calcium, from water, but phosphorus must come from feed; potassium and magnesium in the water are critical in low-salinity ponds\n\n\n\n\n\n\n\n\n\n\n\n\nNoteDefinitions\n\n\n\nEssential amino acid: an amino acid that the animal cannot make in sufficient quantity and must obtain from its diet.\nWater stability: the ability of a pellet to keep its shape in water; shrimp nibble slowly, so pellets must stay intact for at least a few hours.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Feeding and Nutrition</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-feeding-nutrition.html#types-of-feed",
+    "href": "chapters/06-feeding-nutrition.html#types-of-feed",
+    "title": "6  Feeding and Nutrition",
+    "section": "6.3 Types of feed",
+    "text": "6.3 Types of feed\n\n\n\nTable 6.2: Types of shrimp feed\n\n\n\n\n\n\n\n\n\n\nFeed\nForm\nUse\n\n\n\n\nHatchery feeds\nLive microalgae, Artemia nauplii, microencapsulated and flake diets\nLarval stages and early postlarvae\n\n\nNursery (starter) feed\nFine crumbles and small pellets with high protein\nPL and small juveniles\n\n\nGrow-out feed\nPellets in increasing sizes (grower, finisher)\nJuveniles to market size\n\n\nFarm-made feed\nMixed and pelleted on the farm from local ingredients\nExtensive and semi-intensive farms; quality and water stability are harder to control\n\n\n\n\n\n\nFeed must be stored in a cool, dry, well-ventilated store on pallets off the floor, and used in order of manufacture. Mouldy feed should be discarded, because fungal toxins harm shrimp and can pass up the food chain.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Feeding and Nutrition</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-feeding-nutrition.html#feeding-strategies-and-feed-management",
+    "href": "chapters/06-feeding-nutrition.html#feeding-strategies-and-feed-management",
+    "title": "6  Feeding and Nutrition",
+    "section": "6.4 Feeding strategies and feed management",
+    "text": "6.4 Feeding strategies and feed management\nThe daily ration is set as a percentage of the estimated weight of shrimp in the pond. Small juveniles may receive feed equal to roughly 8–10% of their body weight per day; the percentage falls steadily as they grow, to about 2–3% near harvest. These figures are only a starting point. The actual amount is adjusted every day using feed trays.\n\nFeeding frequency\nShrimp eat small amounts often. Extensive ponds may be fed once a day, semi-intensive ponds two or three times, and intensive ponds four or five times, spread across day and night. More frequent meals reduce waste because less feed lies uneaten on the bottom.\n\n\nFeed trays\nA feed tray is a small, shallow net or mesh tray placed on the pond bottom at several points and loaded with a known share of each meal. About one and a half to two hours later the trays are lifted and checked. What remains on them tells the farmer whether to raise, keep or cut the next meal (Figure 6.1).\n\n\n\n\n\n\nFigure 6.1: Using feed trays to adjust the ration\n\n\n\n\n\nWhen to reduce feeding\n\nDuring mass moulting, when shrimp eat less.\nWhen dissolved oxygen is low, especially in the early morning.\nOn cloudy days after a plankton crash, when oxygen production falls.\nWhen shrimp show signs of disease or water quality is poor.\nBefore harvest, so that guts are empty.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Feeding and Nutrition</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-feeding-nutrition.html#measuring-feed-performance",
+    "href": "chapters/06-feeding-nutrition.html#measuring-feed-performance",
+    "title": "6  Feeding and Nutrition",
+    "section": "6.5 Measuring feed performance",
+    "text": "6.5 Measuring feed performance\n\n\n\n\n\n\nNoteDefinitions\n\n\n\nFeed conversion ratio (FCR): the weight of feed given divided by the weight of shrimp produced. Lower values mean better use of feed.\nAverage daily gain (ADG): the increase in mean body weight per day.\nSpecific growth rate (SGR): the percentage increase in body weight per day, calculated from the natural logarithms of the final and initial weights.\nSurvival rate: the number of shrimp harvested as a percentage of the number stocked.\n\n\n\n\n\nTable 6.3: Formulae for feed and growth performance\n\n\n\n\n\n\n\n\n\nMeasure\nFormula\n\n\n\n\nFCR\nTotal feed given (kg) ÷ total weight gain of shrimp (kg)\n\n\nADG (g/day)\n(Final mean weight − initial mean weight) ÷ days of culture\n\n\nSGR (% per day)\n[ln(final weight) − ln(initial weight)] ÷ days × 100\n\n\nSurvival (%)\nNumber harvested ÷ number stocked × 100\n\n\n\n\n\n\n\n\n\n\n\n\nTipWorked example: FCR, ADG and survival\n\n\n\nA pond was stocked with 300,000 PL weighing on average 0.01 g. After 110 days, 225,000 shrimp were harvested at an average of 20 g. A total of 6,300 kg of feed was used.\nHarvest weight = 225,000 × 20 g = 4,500 kg. Weight stocked = 300,000 × 0.01 g = 3 kg. Weight gain ≈ 4,497 kg.\nFCR = 6,300 ÷ 4,497 = 1.40.\nADG = (20 − 0.01) ÷ 110 = 0.18 g per day.\nSurvival = 225,000 ÷ 300,000 × 100 = 75%.\n\n\nFeed conversion ratios of about 1.2–1.8 are generally achieved with the whiteleg shrimp. A rising FCR during a crop is a warning sign: it may mean overfeeding, poor feed, low oxygen, disease or simply that more shrimp have died than the farmer knows.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Feeding and Nutrition</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-feeding-nutrition.html#key-points",
+    "href": "chapters/06-feeding-nutrition.html#key-points",
+    "title": "6  Feeding and Nutrition",
+    "section": "Key points",
+    "text": "Key points\n\nFeed is the largest operating cost and the main source of pond waste.\nWhiteleg shrimp need about 18–35% feed protein; the giant tiger prawn needs more.\nShrimp need ten essential amino acids, cholesterol and phosphorus from their feed.\nFeed small amounts often and adjust each meal using feed trays.\nFCR, ADG, SGR and survival measure how well a crop is performing.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Feeding and Nutrition</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-feeding-nutrition.html#review-questions",
+    "href": "chapters/06-feeding-nutrition.html#review-questions",
+    "title": "6  Feeding and Nutrition",
+    "section": "Review questions",
+    "text": "Review questions\n\nWhy is feed management important for both profit and water quality?\nName the ten essential amino acids for shrimp.\nExplain how feed trays are used to adjust feeding.\nList five situations in which feeding should be reduced.\nA pond produced 3,600 kg of shrimp using 5,400 kg of feed. Calculate the FCR and comment on it.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Feeding and Nutrition</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-water-quality-management.html",
+    "href": "chapters/07-water-quality-management.html",
+    "title": "7  Water Quality Management",
+    "section": "",
+    "text": "7.1 Key parameters\nA shrimp lives in its water, breathes it, excretes into it and draws minerals from it. When water quality falls, shrimp eat less, grow slowly, become stressed and fall ill. Many disease outbreaks begin as water quality problems. This chapter describes the main parameters, explains why each matters and sets out how they are monitored and corrected.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Water Quality Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-water-quality-management.html#key-parameters",
+    "href": "chapters/07-water-quality-management.html#key-parameters",
+    "title": "7  Water Quality Management",
+    "section": "",
+    "text": "Table 7.1: Water quality parameters for whiteleg shrimp ponds\n\n\n\n\n\n\n\n\n\n\nParameter\nSuitable range\nNotes\n\n\n\n\nDissolved oxygen (DO)\nAbove 4 mg/L at dawn; above 6 mg/L by day\nLowest just before sunrise; below 4 mg/L shrimp come to the surface\n\n\nTemperature\n28–30 °C\nGrowth slows sharply in cool water; very warm water holds less oxygen\n\n\npH\n7.5–8.5\nRises in the afternoon and falls at night; large daily swings stress shrimp\n\n\nTotal alkalinity\n80 mg/L as CaCO3 or more\nBuffers pH; supports moulting\n\n\nSalinity\n15–30 ppt (wider range tolerated by whiteleg shrimp)\nSudden changes are more harmful than the level itself\n\n\nTotal ammonia nitrogen (TAN)\n2 mg/L or less\nThe un-ionised form (NH3) is the toxic one; keep it at about 0.01 mg/L or less\n\n\nNitrite\nAs low as possible\nMore toxic in low-salinity water, where chloride is scarce\n\n\nHydrogen sulphide (H2S)\nNot detectable\nFormed in black, oxygen-free sludge; highly toxic\n\n\nTransparency\n30–40 cm\nMeasured with a Secchi disc; reflects plankton density\n\n\n\n\n\n\n\nSources: compiled from Boyd and Tucker (1998), the FAO species fact sheet for Penaeus vannamei and Skretting (n.d.). Ranges are guides; local conditions and stage of culture matter.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Water Quality Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-water-quality-management.html#dissolved-oxygen",
+    "href": "chapters/07-water-quality-management.html#dissolved-oxygen",
+    "title": "7  Water Quality Management",
+    "section": "7.2 Dissolved oxygen",
+    "text": "7.2 Dissolved oxygen\nDissolved oxygen is the most important parameter and the one that changes fastest. In daylight, phytoplankton produce oxygen by photosynthesis. At night, the plankton, the shrimp and the bacteria in the sludge all consume oxygen and none is produced. Oxygen therefore falls through the night and reaches its lowest point just before sunrise (Figure 7.1). A dense bloom makes the swing larger, and cloudy weather, which reduces photosynthesis, can cause a dangerous crash.\n\n\n\n\n\n\nFigure 7.1: Daily pattern of dissolved oxygen in a shrimp pond (illustrative)\n\n\n\n\nSigns of low oxygen: shrimp gather at the pond edge or surface in the early morning; feed is left on the trays; dead shrimp appear at the edges.\nResponse: run all aerators, stop or reduce feeding, exchange water if clean water is available and remove decaying matter.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Water Quality Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-water-quality-management.html#temperature-ph-and-alkalinity",
+    "href": "chapters/07-water-quality-management.html#temperature-ph-and-alkalinity",
+    "title": "7  Water Quality Management",
+    "section": "7.3 Temperature, pH and alkalinity",
+    "text": "7.3 Temperature, pH and alkalinity\nShrimp are cold-blooded, so their metabolism and growth follow water temperature. In Punjab, winter temperatures fall far below the range for growth, so grow-out is limited to the warm months. pH depends on the balance between photosynthesis, which removes carbon dioxide and raises pH, and respiration, which adds carbon dioxide and lowers it. Well-buffered water, with good alkalinity, resists these swings. Low alkalinity is corrected by liming (Chapter 5).",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Water Quality Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-water-quality-management.html#salinity-and-ionic-balance",
+    "href": "chapters/07-water-quality-management.html#salinity-and-ionic-balance",
+    "title": "7  Water Quality Management",
+    "section": "7.4 Salinity and ionic balance",
+    "text": "7.4 Salinity and ionic balance\nThe whiteleg shrimp tolerates a wide range of salinity, but it does best when changes are slow and when the major ions are present in the right proportions. In inland groundwater, potassium and magnesium are often too low relative to sodium. The usual correction is to add potassium and magnesium salts, such as muriate of potash and magnesium sulphate or chloride, to bring their ratios to sodium closer to those of diluted sea water. The amounts are calculated from a full water analysis.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Water Quality Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-water-quality-management.html#ammonia-nitrite-and-the-nitrogen-cycle",
+    "href": "chapters/07-water-quality-management.html#ammonia-nitrite-and-the-nitrogen-cycle",
+    "title": "7  Water Quality Management",
+    "section": "7.5 Ammonia, nitrite and the nitrogen cycle",
+    "text": "7.5 Ammonia, nitrite and the nitrogen cycle\nShrimp excrete ammonia, and uneaten feed and faeces release more as they decay. Ammonia exists in two forms: un-ionised ammonia (NH3), which is toxic, and the ammonium ion (NH4+), which is much less so. The share of NH3 rises with pH and temperature, so the same total ammonia is more dangerous on a hot afternoon. Nitrifying bacteria convert ammonia to nitrite and then to nitrate; phytoplankton also take up ammonium directly (Figure 7.2).\n\n\n\n\n\n\nFigure 7.2: The nitrogen cycle in a shrimp pond",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Water Quality Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-water-quality-management.html#aeration-systems",
+    "href": "chapters/07-water-quality-management.html#aeration-systems",
+    "title": "7  Water Quality Management",
+    "section": "7.6 Aeration systems",
+    "text": "7.6 Aeration systems\n\n\n\nTable 7.2: Types of aerator\n\n\n\n\n\n\n\n\n\nAerator\nFeatures\n\n\n\n\nPaddle-wheel\nMost common in shrimp ponds; adds oxygen and creates a current that moves waste to the centre of the pond\n\n\nLong-arm (long-shaft)\nPaddles on a long shaft driven by an engine or motor at the dike; used in South-East Asia\n\n\nAspirator (air-jet)\nDraws air down a shaft into the water; mixes well\n\n\nDiffused air\nBlowers push air through pipes or diffusers on the bottom; used in tanks, nurseries and biofloc systems\n\n\n\n\n\n\nAerators are placed so that they push water in a circular pattern around the pond. As a guide, about 1 horsepower of aeration is needed for each 400–600 kg of shrimp to be harvested. Aeration must increase as the crop grows, and it must run at night, when oxygen is falling.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Water Quality Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-water-quality-management.html#monitoring-schedule-and-corrective-measures",
+    "href": "chapters/07-water-quality-management.html#monitoring-schedule-and-corrective-measures",
+    "title": "7  Water Quality Management",
+    "section": "7.7 Monitoring schedule and corrective measures",
+    "text": "7.7 Monitoring schedule and corrective measures\n\n\n\nTable 7.3: A typical monitoring schedule\n\n\n\n\n\n\n\n\n\n\nParameter\nWhen to measure\nMethod\n\n\n\n\nDissolved oxygen\nDaily, at dawn and mid-afternoon; at night in intensive ponds\nDO meter\n\n\nTemperature\nDaily, morning and afternoon\nThermometer or DO meter\n\n\npH\nDaily, morning and afternoon\npH meter\n\n\nTransparency and colour\nDaily\nSecchi disc; visual check\n\n\nSalinity\nDaily to weekly\nRefractometer\n\n\nAlkalinity, TAN, nitrite\nWeekly; more often in intensive and biofloc ponds\nTest kits or laboratory\n\n\nMajor ions (inland ponds)\nBefore stocking and periodically\nLaboratory analysis\n\n\n\n\n\n\n\n\n\nTable 7.4: Common water quality problems and their correction\n\n\n\n\n\n\n\n\n\nProblem\nCorrective measures\n\n\n\n\nLow dissolved oxygen\nRun all aerators; stop feeding; exchange water; remove decaying material\n\n\nLow pH or alkalinity\nApply agricultural limestone or dolomite\n\n\nHigh pH in the afternoon\nReduce the bloom by water exchange; avoid adding lime\n\n\nHigh ammonia\nReduce feeding; exchange water; improve aeration; in biofloc, add carbon\n\n\nToo dense a bloom\nPartial water exchange; stop fertilising\n\n\nToo clear water\nApply fertiliser to restart the bloom\n\n\nBlack sludge or H2S smell\nIncrease aeration near the bottom; reduce feeding; remove sludge where possible\n\n\n\n\n\n\nEvery reading should be written in the pond record book. A single reading means little; the trend over several days often warns of trouble before shrimp show it.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Water Quality Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-water-quality-management.html#key-points",
+    "href": "chapters/07-water-quality-management.html#key-points",
+    "title": "7  Water Quality Management",
+    "section": "Key points",
+    "text": "Key points\n\nDissolved oxygen is lowest just before sunrise; aerators must run at night.\nUn-ionised ammonia is the toxic form and increases with pH and temperature.\nIn inland ponds, the balance of potassium and magnesium is as important as salinity.\nMeasure DO, temperature and pH every day, record every reading and act on trends.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Water Quality Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-water-quality-management.html#review-questions",
+    "href": "chapters/07-water-quality-management.html#review-questions",
+    "title": "7  Water Quality Management",
+    "section": "Review questions",
+    "text": "Review questions\n\nExplain the daily cycle of dissolved oxygen in a pond.\nWhy is ammonia more dangerous on a hot afternoon than at dawn?\nDescribe the nitrogen cycle in a shrimp pond with a diagram.\nPrepare a weekly monitoring schedule for an intensive pond.\nWhat corrective measures would you take if shrimp gather at the pond edge at dawn?",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Water Quality Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-health-management.html",
+    "href": "chapters/08-health-management.html",
+    "title": "8  Health Management",
+    "section": "",
+    "text": "8.1 How disease arises\nDisease has been the single greatest cause of losses in shrimp farming. Unlike fish, shrimp cannot be vaccinated in the usual way, and there are no approved treatments for the viral diseases that do the most damage. Health management therefore rests on prevention: keeping pathogens out, keeping shrimp unstressed and detecting problems early.\nDisease is rarely the result of a pathogen alone. It arises when a susceptible host, a pathogen and an unfavourable environment come together (Figure 8.1). A pathogen may be present in a pond for weeks without causing losses until a drop in oxygen, a sudden change in salinity or overcrowding weakens the shrimp.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Health Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-health-management.html#how-disease-arises",
+    "href": "chapters/08-health-management.html#how-disease-arises",
+    "title": "8  Health Management",
+    "section": "",
+    "text": "Figure 8.1: The disease triangle: host, pathogen and environment\n\n\n\n\n\n\n\n\n\nNoteDefinitions\n\n\n\nPathogen: an organism that causes disease, such as a virus, bacterium, fungus or parasite.\nBiosecurity: the set of practices that prevent pathogens from entering a farm, spreading within it and leaving it.\nCarrier: an animal that harbours a pathogen without necessarily showing disease and can pass it on.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Health Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-health-management.html#common-diseases",
+    "href": "chapters/08-health-management.html#common-diseases",
+    "title": "8  Health Management",
+    "section": "8.2 Common diseases",
+    "text": "8.2 Common diseases\n\nViral diseases\n\n\n\nTable 8.1: Important viral diseases of farmed shrimp\n\n\n\n\n\n\n\n\n\n\nDisease\nMain signs\nRemarks\n\n\n\n\nWhite spot syndrome (WSSV)\nWhite spots on the inner surface of the shell; reddish body; shrimp stop feeding and gather at edges\nThe most damaging shrimp disease; mortality can reach 100% within days; carried by crabs and other crustaceans\n\n\nInfectious hypodermal and haematopoietic necrosis (IHHNV)\nIn whiteleg shrimp: slow, uneven growth, bent rostrum and deformed shell (“runt deformity syndrome”)\nMainly causes economic loss through poor growth\n\n\nTaura syndrome (TSV)\nRed tail fan, soft shell, black spots of healing lesions\nA disease of whiteleg shrimp, first reported in the Americas\n\n\nYellow head disease (YHV)\nYellowish head and gills, rapid death\nMainly in the giant tiger prawn\n\n\nInfectious myonecrosis (IMNV)\nWhite, opaque areas in the tail muscle\nA disease of whiteleg shrimp\n\n\n\n\n\n\n\n\nBacterial diseases\nAcute hepatopancreatic necrosis disease (AHPND), also known as early mortality syndrome, is caused by strains of Vibrio parahaemolyticus carrying a plasmid with the pirA and pirB toxin genes; some other Vibrio species can carry it too. Mass mortality usually occurs within about the first 35 days after stocking. Affected shrimp have a pale, shrunken hepatopancreas and empty or partly empty guts, and dying shrimp sink to the bottom.\nVibriosis is a general name for diseases caused by Vibrio bacteria. In hatcheries, luminous vibriosis makes larvae glow in the dark and can destroy whole tanks. In ponds, vibriosis usually follows stress, poor water quality or injury.\n\n\nFungal and parasitic diseases\n\nLarval mycosis: fungus-like organisms (such as Lagenidium) infect larvae in hatcheries and cause heavy deaths.\nFusarium infection: causes black lesions on the gills and shell of older shrimp.\nMicrosporidian infection (EHP): Enterocytozoon hepatopenaei infects the hepatopancreas, causing slow, uneven growth; it is linked with white faeces syndrome.\nFouling protozoa: stalked ciliates such as Zoothamnium and Epistylis attach to the gills and shell, especially in water rich in organic matter, giving a brown or fuzzy appearance and making breathing difficult.\nGregarines: protozoan parasites in the gut; heavy infections may damage the gut lining.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Health Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-health-management.html#biosecurity-measures",
+    "href": "chapters/08-health-management.html#biosecurity-measures",
+    "title": "8  Health Management",
+    "section": "8.3 Biosecurity measures",
+    "text": "8.3 Biosecurity measures\nBiosecurity works in layers, from the farm boundary inwards to the individual animal (Figure 8.2). Each layer stops some pathogens; together they reduce the risk of an outbreak to a level the farm can manage.\n\n\n\n\n\n\nFigure 8.2: Layers of biosecurity on a shrimp farm\n\n\n\n\nStock only SPF, PCR-tested seed from a known hatchery.\nFilter and treat incoming water; hold it in a reservoir before use.\nFence the farm and each pond against crabs; net ponds against birds, which carry dead shrimp between ponds.\nControl the movement of people, vehicles and equipment; use footbaths and wheel dips; keep separate nets and buckets for each pond.\nRemove and destroy dead shrimp promptly; do not throw them into canals.\nIf disease breaks out, isolate the pond, stop water discharge and disinfect before draining.\nDry and disinfect ponds between crops.\n\n\n\n\n\n\n\nNoteDefinitions\n\n\n\nSPR (specific-pathogen-resistant): stock selected for resistance to a particular pathogen. SPR and SPF are different: SPF animals are free of pathogens but not necessarily resistant to them.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Health Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-health-management.html#probiotics-and-water-conditioners",
+    "href": "chapters/08-health-management.html#probiotics-and-water-conditioners",
+    "title": "8  Health Management",
+    "section": "8.4 Probiotics and water conditioners",
+    "text": "8.4 Probiotics and water conditioners\nProbiotics are live microorganisms, usually strains of Bacillus and lactic acid bacteria, added to feed or water. They are used to compete with harmful bacteria, help break down organic matter and improve the gut flora of shrimp. Water conditioners include lime and dolomite for alkalinity, zeolite for binding ammonia (it works much less well in salt water than in fresh water) and products that help oxidise the pond bottom. The evidence for different commercial products is mixed. They support good management but do not replace it, and a farmer should ask for evidence before paying for them.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Health Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-health-management.html#sampling-and-health-surveillance",
+    "href": "chapters/08-health-management.html#sampling-and-health-surveillance",
+    "title": "8  Health Management",
+    "section": "8.5 Sampling and health surveillance",
+    "text": "8.5 Sampling and health surveillance\nRegular sampling allows the farmer to estimate growth and biomass, adjust feeding and detect disease early. A cast net is thrown at several fixed points in the pond, usually every week or every ten days, and a sample of shrimp is weighed and examined.\n\n\n\nTable 8.2: Health checks during sampling\n\n\n\n\n\n\n\n\n\nWhat to check\nWhat it tells you\n\n\n\n\nBehaviour\nHealthy shrimp are active and dart away; sick shrimp swim weakly at the surface or edge\n\n\nGut\nA full gut shows active feeding; empty guts in many shrimp are a warning\n\n\nHepatopancreas\nShould be firm and well coloured; pale, shrunken or soft organs suggest disease\n\n\nShell and gills\nSpots, black lesions, fouling or discoloration\n\n\nMuscle\nShould be clear; white or opaque muscle indicates disease or stress\n\n\nSize distribution\nWide variation in size may indicate IHHNV, EHP or uneven feeding\n\n\n\n\n\n\nSamples from suspected outbreaks should be sent to a diagnostic laboratory for PCR testing. Mortalities, treatments and test results must be recorded. Several shrimp diseases are listed by the World Organisation for Animal Health (WOAH), and their occurrence should be reported to the fisheries authorities.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Health Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-health-management.html#key-points",
+    "href": "chapters/08-health-management.html#key-points",
+    "title": "8  Health Management",
+    "section": "Key points",
+    "text": "Key points\n\nDisease results from the interaction of host, pathogen and environment.\nWhite spot syndrome and AHPND are the most damaging shrimp diseases; there is no cure for viral diseases.\nBiosecurity, good water quality and good seed are the main defences.\nAntibiotics must not be used routinely; residues and resistance are serious risks.\nRegular sampling and record keeping allow early detection of disease.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Health Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-health-management.html#review-questions",
+    "href": "chapters/08-health-management.html#review-questions",
+    "title": "8  Health Management",
+    "section": "Review questions",
+    "text": "Review questions\n\nExplain the disease triangle with an example from a shrimp pond.\nDescribe the signs and control of white spot syndrome.\nWhat causes AHPND and when does it usually strike?\nOutline the biosecurity measures for a shrimp farm.\nDistinguish between SPF and SPR stock.\nWhat would you look for when examining a sample of shrimp from a pond?",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Health Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-harvesting-post-harvest.html",
+    "href": "chapters/09-harvesting-post-harvest.html",
+    "title": "9  Harvesting and Post-Harvest Handling",
+    "section": "",
+    "text": "9.1 Planning the harvest\nA crop can be grown well and still lose much of its value in the last 24 hours. Shrimp spoil quickly after death: enzymes in the head break down the flesh, bacteria multiply and black spots appear on the shell. Good harvesting and handling preserve quality and price; careless handling throws away months of work.\nThe time of harvest is decided by shrimp size, market price, the health of the stock, water quality and, in Punjab, the approach of cold weather. Shrimp should not be harvested during a mass moult, because soft-shelled shrimp fetch a low price and damage easily. Feeding is stopped some hours before harvest so that the guts are empty, which improves keeping quality. Buyers, ice, boxes, labour and transport must be arranged in advance.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Harvesting and Post-Harvest Handling</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-harvesting-post-harvest.html#planning-the-harvest",
+    "href": "chapters/09-harvesting-post-harvest.html#planning-the-harvest",
+    "title": "9  Harvesting and Post-Harvest Handling",
+    "section": "",
+    "text": "NoteDefinitions\n\n\n\nPartial harvest: removal of part of the stock before the final harvest, to reduce the load on the pond and sell into a good market.\nCount: the number of shrimp per kilogram (or per pound in some markets); it describes size and sets the price. A lower count means larger shrimp.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Harvesting and Post-Harvest Handling</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-harvesting-post-harvest.html#harvesting-methods",
+    "href": "chapters/09-harvesting-post-harvest.html#harvesting-methods",
+    "title": "9  Harvesting and Post-Harvest Handling",
+    "section": "9.2 Harvesting methods",
+    "text": "9.2 Harvesting methods\n\n\n\nTable 9.1: Harvesting methods\n\n\n\n\n\n\n\n\n\nMethod\nDescription\n\n\n\n\nDrain harvest\nThe pond is drained slowly through the outlet gate into a bag net fixed to the outlet; the most common method for complete harvest\n\n\nCast net\nUsed for sampling and for small partial harvests\n\n\nDrag (seine) net\nPulled across the pond to collect shrimp before or during draining\n\n\nHarvest pump\nPumps shrimp and water out of the pond to a separator; used on large intensive farms\n\n\n\n\n\n\nShrimp left on the pond bottom after draining are picked up by hand. Harvest is best done at night or in the early morning, when it is cool.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Harvesting and Post-Harvest Handling</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-harvesting-post-harvest.html#post-harvest-handling",
+    "href": "chapters/09-harvesting-post-harvest.html#post-harvest-handling",
+    "title": "9  Harvesting and Post-Harvest Handling",
+    "section": "9.3 Post-harvest handling",
+    "text": "9.3 Post-harvest handling\nThe guiding rule after harvest is to chill the shrimp at once and keep them cold until they are processed or sold (Figure 9.1).\n\n\n\n\n\n\nFigure 9.1: Harvest and post-harvest handling\n\n\n\n\nWashing and chilling\nShrimp are washed in clean water to remove mud and then plunged at once into an ice slurry, a mixture of ice and clean water at 0–4 °C. Rapid chilling kills the shrimp quickly and slows the action of enzymes and bacteria. The slurry must contain enough ice to keep it close to 0 °C throughout.\n\n\nGrading\nShrimp are graded by size, usually expressed as the count per kilogram, and by quality. Broken, soft and discoloured shrimp are separated. Grading can be done by hand on tables or by machines with rollers.\n\n\nIcing and transport\nGraded shrimp are packed in insulated boxes in alternate layers of crushed ice and shrimp, with ice at the top and bottom. Melt water must be able to drain away. Transport to the processing plant should be as fast as possible, and the temperature should be checked on arrival.\n\n\nQuality defects\n\nBlack spot (melanosis): dark discoloration, starting at the head and shell joints, caused by an enzyme reaction after death. Rapid chilling slows it; only permitted treatments may be used, within legal limits.\nSoft shell: shrimp harvested during moulting; low value.\nBroken or loose heads: caused by rough handling or delay.\nOff-odour: a sign of spoilage or of an earthy taint picked up from the pond.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Harvesting and Post-Harvest Handling</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-harvesting-post-harvest.html#processing-and-value-addition",
+    "href": "chapters/09-harvesting-post-harvest.html#processing-and-value-addition",
+    "title": "9  Harvesting and Post-Harvest Handling",
+    "section": "9.4 Processing and value addition",
+    "text": "9.4 Processing and value addition\nIn the processing plant shrimp are washed again, graded, processed into the forms buyers want, frozen and packed. Value addition means turning the raw product into a form that commands a higher price.\n\n\n\nTable 9.2: Common shrimp product forms\n\n\n\n\n\nProduct form\nDescription\n\n\n\n\nHOSO\nHead-on, shell-on: whole shrimp\n\n\nHLSO\nHeadless, shell-on\n\n\nPUD\nPeeled, undeveined\n\n\nPD\nPeeled and deveined (the intestine removed)\n\n\nPDTO\nPeeled and deveined, tail-on\n\n\nCooked\nCooked, then frozen; whole or peeled\n\n\nValue-added\nBreaded, marinated, skewered or ready-to-cook products\n\n\n\n\n\n\nProducts are frozen either in blocks or as individually quick frozen (IQF) pieces, which are often glazed with a thin layer of ice to protect them in storage. Processing plants that export must operate a food safety system based on Hazard Analysis and Critical Control Points (HACCP).\n\n\n\n\n\n\nNoteDefinitions\n\n\n\nHACCP: a preventive food safety system that identifies hazards in a process, sets critical control points where they can be controlled, and monitors and records those points.\nIQF: individually quick frozen: each shrimp is frozen separately so that they do not stick together.\nCold chain: the unbroken series of chilled and frozen storage and transport from harvest to consumer.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Harvesting and Post-Harvest Handling</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-harvesting-post-harvest.html#key-points",
+    "href": "chapters/09-harvesting-post-harvest.html#key-points",
+    "title": "9  Harvesting and Post-Harvest Handling",
+    "section": "Key points",
+    "text": "Key points\n\nPlan the harvest around size, price, moulting and weather; stop feeding beforehand.\nChill shrimp in ice slurry at 0–4 °C at once and keep the cold chain unbroken.\nGrade by count per kilogram; separate soft and damaged shrimp.\nProcessing turns raw shrimp into products such as HLSO, PD and PDTO, frozen in blocks or IQF.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Harvesting and Post-Harvest Handling</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-harvesting-post-harvest.html#review-questions",
+    "href": "chapters/09-harvesting-post-harvest.html#review-questions",
+    "title": "9  Harvesting and Post-Harvest Handling",
+    "section": "Review questions",
+    "text": "Review questions\n\nWhat factors decide when a shrimp pond should be harvested?\nDescribe the drain harvest method.\nWhy must shrimp be chilled immediately after harvest?\nWhat is black spot, and how can it be prevented?\nExplain the meanings of HOSO, HLSO, PD and PDTO.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Harvesting and Post-Harvest Handling</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-economics-farm-management.html",
+    "href": "chapters/10-economics-farm-management.html",
+    "title": "10  Economics and Farm Management",
+    "section": "",
+    "text": "10.1 Cost estimation and budgeting\nShrimp farming is a business. A farm that produces good shrimp at a cost higher than the selling price will fail, however well it is run technically. Farm managers must know their costs, keep records, understand the market and meet the requirements of buyers.\nCosts are divided into fixed costs, which do not change with the amount produced in a crop, and variable (operating) costs, which do.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Economics and Farm Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-economics-farm-management.html#cost-estimation-and-budgeting",
+    "href": "chapters/10-economics-farm-management.html#cost-estimation-and-budgeting",
+    "title": "10  Economics and Farm Management",
+    "section": "",
+    "text": "Table 10.1: Cost categories in shrimp farming\n\n\n\n\n\n\n\n\n\nType\nExamples\n\n\n\n\nFixed costs\nLand lease or rent; depreciation of ponds, liners, pumps, aerators, generators and buildings; interest on capital; permanent staff\n\n\nVariable costs\nSeed; feed; electricity and fuel; lime, fertiliser and probiotics; casual labour; laboratory tests; harvesting, ice and transport\n\n\n\n\n\n\n\n\n\n\n\n\nNoteDefinitions\n\n\n\nDepreciation: the share of the cost of a long-lasting asset, such as an aerator, charged to each year or crop of its working life.\nBreak-even price: the selling price per kilogram at which revenue equals total cost.\nBreak-even yield: the harvest at which revenue equals total cost at a given selling price.\n\n\n\n\n\n\n\n\nTipWorked example: a one-hectare crop budget\n\n\n\nFigures are assumed for the exercise; always use current local prices. All money values are in Pakistani rupees (Rs, PKR). A 1 ha pond is stocked with 600,000 PL (60/m2). Survival is 75% and harvest weight 20 g, giving 9,000 kg. FCR is 1.5, so 13,500 kg of feed are used.\nSeed: 600,000 × Rs 1.5 = Rs 900,000. Feed: 13,500 kg × Rs 400 = Rs 5,400,000. Electricity and fuel: Rs 1,200,000. Lime, fertiliser and probiotics: Rs 300,000. Labour: Rs 450,000. Testing: Rs 100,000. Harvest and transport: Rs 200,000. Lease and depreciation share: Rs 600,000.\nTotal cost = Rs 9,150,000. Revenue at Rs 1,300 per kg = 9,000 × 1,300 = Rs 11,700,000. Profit = Rs 2,550,000.\nBreak-even price = 9,150,000 ÷ 9,000 = Rs 1,017 per kg. Break-even yield at Rs 1,300 per kg = 9,150,000 ÷ 1,300 = 7,038 kg.\nFeed makes up 5,400,000 ÷ 9,150,000 = 59% of total cost.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Economics and Farm Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-economics-farm-management.html#input-output-analysis-and-risk",
+    "href": "chapters/10-economics-farm-management.html#input-output-analysis-and-risk",
+    "title": "10  Economics and Farm Management",
+    "section": "10.2 Input-output analysis and risk",
+    "text": "10.2 Input-output analysis and risk\nInput-output analysis compares what goes into a crop with what comes out of it: seed stocked against shrimp harvested, feed used against weight gained, power used against yield. These ratios show where money is lost. The budget above is very sensitive to survival.\n\n\n\n\n\n\nTipWorked example: the effect of poor survival\n\n\n\nSuppose survival falls from 75% to 50%. Harvest = 600,000 × 0.5 × 20 g = 6,000 kg. Feed at FCR 1.5 = 9,000 kg, costing Rs 3,600,000.\nTotal cost falls to 9,150,000 − 5,400,000 + 3,600,000 = Rs 7,350,000, but revenue falls to 6,000 × 1,300 = Rs 7,800,000.\nProfit drops from Rs 2,550,000 to Rs 450,000. A fall in price or a rise in FCR at the same time would turn this into a loss.\n\n\nThis is why disease control, which protects survival, is the most important economic tool on a shrimp farm. Other risks include price falls, power failure, floods and changes in export rules. Diversifying markets, keeping a reserve fund and insuring assets, where insurance is available, reduce exposure.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Economics and Farm Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-economics-farm-management.html#record-keeping",
+    "href": "chapters/10-economics-farm-management.html#record-keeping",
+    "title": "10  Economics and Farm Management",
+    "section": "10.3 Record keeping",
+    "text": "10.3 Record keeping\nRecords turn experience into knowledge. Without them, a farmer cannot calculate FCR, survival or cost of production, cannot trace a problem to its cause and cannot meet buyers’ traceability demands.\n\n\n\nTable 10.2: Farm records\n\n\n\n\n\n\n\n\n\nRecord\nContents\n\n\n\n\nPond preparation\nDates; drying, liming and fertiliser applications; water source and treatment\n\n\nStocking\nDate; hatchery; batch number; number and age of PL; PCR results; acclimatisation\n\n\nDaily management\nFeed given per meal; tray observations; water quality readings; aeration hours; weather\n\n\nSampling\nDate; average weight; health observations; estimated survival and biomass\n\n\nHealth\nMortalities; signs; laboratory results; treatments and products used\n\n\nHarvest and sales\nDate; weight by grade; buyer; price; transport\n\n\nFinance\nAll costs and receipts",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Economics and Farm Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-economics-farm-management.html#marketing-and-export-requirements",
+    "href": "chapters/10-economics-farm-management.html#marketing-and-export-requirements",
+    "title": "10  Economics and Farm Management",
+    "section": "10.4 Marketing and export requirements",
+    "text": "10.4 Marketing and export requirements\nFarmed shrimp are sold to local traders, to processors or directly to exporters. The price depends on size (count), quality, product form and the season. Because most of the value lies in export markets, the requirements of importing countries effectively set the standards for the whole chain.\n\nFood safety systems: processing plants must operate HACCP and be approved by the national competent authority; in Pakistan, seafood export certification is handled by the Marine Fisheries Department.\nEuropean Union: a country exporting farmed shrimp to the EU must have an approved residue monitoring plan for aquaculture products, and processing plants must appear on the EU list of approved establishments.\nUnited States: importers and foreign processors must comply with seafood HACCP rules, and consignments are tested for banned drug residues.\nTraceability: buyers increasingly require each lot to be traced back to the farm, pond and hatchery.\nVoluntary certification: schemes such as Best Aquaculture Practices (BAP), the Aquaculture Stewardship Council (ASC) and GLOBALG.A.P. certify farms, hatcheries, feed mills and plants against standards for food safety, environment and social responsibility.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Economics and Farm Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-economics-farm-management.html#key-points",
+    "href": "chapters/10-economics-farm-management.html#key-points",
+    "title": "10  Economics and Farm Management",
+    "section": "Key points",
+    "text": "Key points\n\nSeparate fixed and variable costs and calculate cost per kilogram for every crop.\nFeed is usually the largest operating cost; survival has the largest effect on profit.\nBreak-even price and yield show how much room the farm has for error.\nGood records are needed for management, traceability and certification.\nExport markets demand HACCP, residue control, traceability and often certification.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Economics and Farm Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-economics-farm-management.html#review-questions",
+    "href": "chapters/10-economics-farm-management.html#review-questions",
+    "title": "10  Economics and Farm Management",
+    "section": "Review questions",
+    "text": "Review questions\n\nDistinguish between fixed and variable costs, with examples.\nUsing the budget in this chapter, calculate the profit if the price falls to Rs 1,100 per kg.\nWhy does survival have such a large effect on profit?\nList the records a shrimp farmer should keep.\nDescribe the requirements for exporting farmed shrimp to the European Union.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Economics and Farm Management</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-sustainability-environment.html",
+    "href": "chapters/11-sustainability-environment.html",
+    "title": "11  Sustainability and Environmental Impact",
+    "section": "",
+    "text": "11.1 Environmental impacts\nThe rapid growth of shrimp farming in the 1980s and 1990s brought serious environmental and social damage in many countries. The industry has since learnt, often at great cost, that a farm which damages its surroundings also damages its own future: polluted water returns to the intake, diseases spread between neighbouring farms and buyers turn away. Responsible practice is therefore a condition of long-term profit, not an extra.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Sustainability and Environmental Impact</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-sustainability-environment.html#environmental-impacts",
+    "href": "chapters/11-sustainability-environment.html#environmental-impacts",
+    "title": "11  Sustainability and Environmental Impact",
+    "section": "",
+    "text": "Table 11.1: Environmental impacts of shrimp farming\n\n\n\n\n\n\n\n\n\nImpact\nCause\n\n\n\n\nLoss of mangroves and wetlands\nClearing for pond construction, mainly in extensive farming in the past\n\n\nWater pollution\nDischarge of water rich in nutrients, organic matter and suspended solids from uneaten feed and faeces\n\n\nSalinisation of land and water\nSeepage and discharge of saline water from inland and coastal ponds into farmland and freshwater aquifers\n\n\nSpread of disease\nDischarge of untreated water from diseased ponds; movement of infected seed\n\n\nExotic species\nEscapes of introduced species such as the whiteleg shrimp into local waters\n\n\nChemical residues and resistance\nMisuse of antibiotics and other chemicals\n\n\nPressure on wild fish\nUse of fishmeal and fish oil in feeds; bycatch from wild seed collection",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Sustainability and Environmental Impact</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-sustainability-environment.html#effluent-treatment",
+    "href": "chapters/11-sustainability-environment.html#effluent-treatment",
+    "title": "11  Sustainability and Environmental Impact",
+    "section": "11.2 Effluent treatment",
+    "text": "11.2 Effluent treatment\nThe simplest and most widely used treatment is a settling pond, in which drained water stands long enough for suspended solids to sink. Further treatment can use biological filters: seaweeds and bivalves in coastal farms, or aquatic plants and constructed wetlands inland, take up dissolved nutrients and particles. Treated water can be returned to the reservoir for reuse, which also reduces the need to pump new water and the risk of bringing in pathogens (Figure 11.1).\n\n\n\n\n\n\nFigure 11.1: Treatment of shrimp farm effluent\n\n\n\nSludge removed from ponds and settling basins should be dried and used in dike repair or disposed of where it cannot wash back into waterways. Water from ponds with a disease outbreak must be disinfected before it is released.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Sustainability and Environmental Impact</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-sustainability-environment.html#responsible-aquaculture-practices",
+    "href": "chapters/11-sustainability-environment.html#responsible-aquaculture-practices",
+    "title": "11  Sustainability and Environmental Impact",
+    "section": "11.3 Responsible aquaculture practices",
+    "text": "11.3 Responsible aquaculture practices\nThe FAO Code of Conduct for Responsible Fisheries (1995) sets out general principles for responsible aquaculture development in its Article 9. For shrimp, these were developed further by FAO, the Network of Aquaculture Centres in Asia-Pacific (NACA), the United Nations Environment Programme, the World Bank and WWF into the International Principles for Responsible Shrimp Farming (2006). The eight principles are listed in Table 11.2.\n\n\n\nTable 11.2: The International Principles for Responsible Shrimp Farming\n\n\n\n\n\n\n\n\n\n\nNo.\nPrinciple\nWhat it means in practice\n\n\n\n\n1\nFarm siting\nLocate farms where they do not destroy mangroves and wetlands or conflict with other users\n\n\n2\nFarm design\nDesign farms to reduce damage to the environment and to control disease\n\n\n3\nWater use\nUse water efficiently and reduce the impact of effluent\n\n\n4\nBroodstock and postlarvae\nUse domesticated, disease-free stock; avoid harmful collection of wild seed\n\n\n5\nFeed management\nUse good-quality feed efficiently to reduce waste\n\n\n6\nHealth management\nPrevent disease through biosecurity and good management\n\n\n7\nFood safety\nAvoid harmful chemicals and residues; produce safe food\n\n\n8\nSocial responsibility\nBenefit workers and local communities, and respect their rights\n\n\n\n\n\n\n\n\n\n\n\n\nNoteDefinitions\n\n\n\nBest Management Practices (BMPs): practical, tested methods that farmers can apply to reduce environmental impact and improve production and food safety.\n\n\n\nExamples of BMPs\n\nBuild on land already cleared or unsuitable for agriculture, never in mangroves.\nLine ponds or compact clay to reduce seepage.\nUse SPF seed and avoid wild seed.\nFeed with trays to cut waste and reduce FCR.\nSettle and treat effluent; reuse water where possible.\nAvoid antibiotics and banned chemicals; record all treatments.\nKeep records, train workers and work with neighbouring farms on disease control.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Sustainability and Environmental Impact</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-sustainability-environment.html#environmental-regulations",
+    "href": "chapters/11-sustainability-environment.html#environmental-regulations",
+    "title": "11  Sustainability and Environmental Impact",
+    "section": "11.4 Environmental regulations",
+    "text": "11.4 Environmental regulations\nShrimp farms must work within national and provincial laws. Since the Eighteenth Amendment to the Constitution in 2010, environmental protection in Pakistan has been largely a provincial subject. The Pakistan Environmental Protection Act 1997 and the provincial environmental protection acts, such as those of Punjab and Sindh, provide for the control of pollution and for environmental assessment of new projects. The National Environmental Quality Standards (NEQS) set limits for the discharge of liquid effluent.\nDepending on their size and location, new farms may need an Initial Environmental Examination (IEE) or an Environmental Impact Assessment (EIA) under the provincial regulations before construction. Provincial fisheries laws and the National Fisheries and Aquaculture Policy 2025–2035 also apply. The introduction of exotic species and the import of seed and broodstock are subject to quarantine and biosafety procedures. Students should consult the current text of the relevant laws, as they are amended from time to time.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Sustainability and Environmental Impact</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-sustainability-environment.html#key-points",
+    "href": "chapters/11-sustainability-environment.html#key-points",
+    "title": "11  Sustainability and Environmental Impact",
+    "section": "Key points",
+    "text": "Key points\n\nMangrove loss, pollution, salinisation and the spread of disease are the main environmental risks.\nSettling ponds and biological filters treat effluent; reuse reduces both pollution and disease risk.\nThe eight International Principles for Responsible Shrimp Farming cover siting, design, water, seed, feed, health, food safety and social responsibility.\nFarms must comply with provincial environmental laws, NEQS limits and assessment requirements.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Sustainability and Environmental Impact</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-sustainability-environment.html#review-questions",
+    "href": "chapters/11-sustainability-environment.html#review-questions",
+    "title": "11  Sustainability and Environmental Impact",
+    "section": "Review questions",
+    "text": "Review questions\n\nDiscuss the main environmental impacts of shrimp farming.\nWhy is salinisation a particular concern for inland shrimp farms in Punjab?\nDraw and explain an effluent treatment system for a shrimp farm.\nList the eight International Principles for Responsible Shrimp Farming.\nWhat environmental approvals might a new shrimp farm in Pakistan need?",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Sustainability and Environmental Impact</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/appendix-a-practical-exercises.html",
+    "href": "appendices/appendix-a-practical-exercises.html",
+    "title": "Appendix A — Practical Exercises",
+    "section": "",
+    "text": "Practical 1: Identification of major shrimp species\nEach practical should be written up in the practical notebook on the day it is done, with the date, observations, calculations and a short conclusion. The notebook is signed by the instructor every week.\nAim: To identify farmed and native penaeid shrimps from their external features and to distinguish males from females.\nMaterials: Preserved or fresh specimens of whiteleg shrimp, giant tiger prawn and native species; hand lens; trays; forceps; measuring board; regional identification key.\nRecord: A labelled drawing of each species, its rostral formula and sex.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Practical Exercises</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/appendix-a-practical-exercises.html#practical-1-identification-of-major-shrimp-species",
+    "href": "appendices/appendix-a-practical-exercises.html#practical-1-identification-of-major-shrimp-species",
+    "title": "Appendix A — Practical Exercises",
+    "section": "",
+    "text": "Measure the total length of each specimen from the tip of the rostrum to the tip of the telson.\nCount the teeth on the upper and lower edges of the rostrum.\nNote the colour pattern and the grooves and ridges on the carapace.\nIdentify each specimen using the key.\nExamine the first pleopods and the area between the last walking legs to determine sex; draw the petasma and thelycum.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Practical Exercises</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/appendix-a-practical-exercises.html#practical-2-assessment-of-shrimp-seed-quality-pl-testing",
+    "href": "appendices/appendix-a-practical-exercises.html#practical-2-assessment-of-shrimp-seed-quality-pl-testing",
+    "title": "Appendix A — Practical Exercises",
+    "section": "Practical 2: Assessment of shrimp seed quality (PL testing)",
+    "text": "Practical 2: Assessment of shrimp seed quality (PL testing)\nAim: To judge the quality of a batch of postlarvae before stocking.\nMaterials: Sample of PL; white bowl; beakers; microscope and slides; fresh water or formalin solution for stress testing; timer.\n\nPlace a sample in a white bowl; observe activity and swim against a gentle current.\nMeasure the length of 20–30 PL and calculate the mean and range.\nExamine PL under the microscope for gut fullness, hepatopancreas colour, muscle clarity, deformities and fouling.\nCarry out a stress test by exposing a counted sample to a sudden drop in salinity or a formalin bath for a set time, then return them to normal water and count survivors.\nNote the PCR certificate supplied by the hatchery.\n\nRecord: A completed seed quality score sheet and a judgement on the batch.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Practical Exercises</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/appendix-a-practical-exercises.html#practical-3-pond-soil-and-water-quality-testing",
+    "href": "appendices/appendix-a-practical-exercises.html#practical-3-pond-soil-and-water-quality-testing",
+    "title": "Appendix A — Practical Exercises",
+    "section": "Practical 3: Pond soil and water quality testing",
+    "text": "Practical 3: Pond soil and water quality testing\nAim: To measure the main soil and water quality parameters of a shrimp pond.\nMaterials: DO meter, pH meter, thermometer, refractometer, Secchi disc, test kits for alkalinity and ammonia; soil sampling tube; sample bottles.\n\nMeasure DO and temperature at dawn and mid-afternoon at fixed points.\nMeasure pH and salinity at the same times.\nMeasure transparency with a Secchi disc.\nDetermine total alkalinity and total ammonia nitrogen using the test kits; calculate the un-ionised fraction from a table for the measured pH and temperature.\nCollect soil samples from the pond bottom and measure soil pH in a 1:1 soil–water mixture.\n\nRecord: A table of readings and a short interpretation against the ranges in Table 7.1.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Practical Exercises</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/appendix-a-practical-exercises.html#practical-4-preparation-of-simple-shrimp-feed-and-pellets",
+    "href": "appendices/appendix-a-practical-exercises.html#practical-4-preparation-of-simple-shrimp-feed-and-pellets",
+    "title": "Appendix A — Practical Exercises",
+    "section": "Practical 4: Preparation of simple shrimp feed and pellets",
+    "text": "Practical 4: Preparation of simple shrimp feed and pellets\nAim: To formulate and pellet a simple shrimp feed and test its water stability.\nMaterials: Fishmeal, soybean meal, wheat flour, fish oil, vitamin and mineral premix, binder; balance; mixer; pelleting machine or mincer; drying trays; beakers.\n\nCalculate a mixture to give the target protein level (for example 35%) using the Pearson square or a simple spreadsheet.\nWeigh, grind and mix the dry ingredients; add oil and water to form a dough.\nPass the dough through the pelleting machine and dry the pellets.\nTest water stability by placing a weighed sample in water for a set time, then drying and reweighing the remaining pellets.\n\nRecord: The formulation, its calculated protein content and the water stability result.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Practical Exercises</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/appendix-a-practical-exercises.html#practical-5-demonstration-of-pond-liming-and-fertilisation",
+    "href": "appendices/appendix-a-practical-exercises.html#practical-5-demonstration-of-pond-liming-and-fertilisation",
+    "title": "Appendix A — Practical Exercises",
+    "section": "Practical 5: Demonstration of pond liming and fertilisation",
+    "text": "Practical 5: Demonstration of pond liming and fertilisation\nAim: To learn how lime and fertiliser are calculated and applied.\nMaterials: Soil and water test results; agricultural limestone or dolomite; fertiliser; buckets; protective gloves and masks.\n\nReview the soil pH and water alkalinity results for the pond.\nDecide the liming material and calculate the amount from the guidelines provided by the instructor.\nApply lime evenly over the pond bottom or broadcast it over the water.\nCalculate and apply fertiliser to start a plankton bloom.\nMonitor transparency and colour over the following days.\n\nRecord: Calculations, application method and the change in transparency.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Practical Exercises</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/appendix-a-practical-exercises.html#practical-6-calculation-of-stocking-densities-and-feeding-regimes",
+    "href": "appendices/appendix-a-practical-exercises.html#practical-6-calculation-of-stocking-densities-and-feeding-regimes",
+    "title": "Appendix A — Practical Exercises",
+    "section": "Practical 6: Calculation of stocking densities and feeding regimes",
+    "text": "Practical 6: Calculation of stocking densities and feeding regimes\nAim: To calculate seed requirements and daily feed rations.\nMaterials: Pond dimensions; growth and survival assumptions; feeding table.\n\nCalculate the pond area and the number of PL needed at a given density.\nEstimate biomass at weekly intervals from expected survival and mean weight.\nCalculate the daily ration from the feeding table and divide it into meals.\nPrepare a feeding chart for the first eight weeks.\n\nRecord: Completed calculations and feeding chart.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Practical Exercises</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/appendix-a-practical-exercises.html#practical-7-identification-of-major-shrimp-diseases",
+    "href": "appendices/appendix-a-practical-exercises.html#practical-7-identification-of-major-shrimp-diseases",
+    "title": "Appendix A — Practical Exercises",
+    "section": "Practical 7: Identification of major shrimp diseases",
+    "text": "Practical 7: Identification of major shrimp diseases\nAim: To recognise the signs of common diseases by external examination and microscopy.\nMaterials: Diseased and healthy specimens or prepared slides; microscope; slides and coverslips; dissecting kit; reference photographs.\n\nExamine shrimp for external signs: white spots, red discoloration, black lesions, fouling, soft shell, opaque muscle.\nDissect the hepatopancreas and compare its colour and size with a healthy animal.\nPrepare wet mounts of gill tissue and look for fouling protozoa and fungal threads.\nPrepare a squash of hepatopancreas and look for abnormalities.\nCompare findings with reference photographs.\n\nRecord: Drawings or photographs and a list of observed signs with likely causes.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Practical Exercises</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/appendix-a-practical-exercises.html#practical-8-farm-visit-to-observe-nursery-and-grow-out-operations",
+    "href": "appendices/appendix-a-practical-exercises.html#practical-8-farm-visit-to-observe-nursery-and-grow-out-operations",
+    "title": "Appendix A — Practical Exercises",
+    "section": "Practical 8: Farm visit to observe nursery and grow-out operations",
+    "text": "Practical 8: Farm visit to observe nursery and grow-out operations\nAim: To observe the layout and management of a working shrimp farm.\nMaterials: Notebook; camera; questionnaire.\n\nRecord the farm layout, water source, pond sizes and biosecurity features.\nObserve the nursery, grow-out ponds, aerators and feeding practice.\nAsk the manager about stocking density, survival, FCR and main problems.\nFollow the biosecurity rules of the farm at all times.\n\nRecord: A farm visit report of three to four pages with a sketch of the layout.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Practical Exercises</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/appendix-a-practical-exercises.html#practical-9-calculation-of-fcr-growth-rate-and-survival",
+    "href": "appendices/appendix-a-practical-exercises.html#practical-9-calculation-of-fcr-growth-rate-and-survival",
+    "title": "Appendix A — Practical Exercises",
+    "section": "Practical 9: Calculation of FCR, growth rate and survival",
+    "text": "Practical 9: Calculation of FCR, growth rate and survival\nAim: To calculate performance indicators from farm data.\nMaterials: A set of stocking, sampling, feeding and harvest records.\n\nCalculate FCR for the crop and for each sampling interval.\nCalculate ADG and SGR.\nCalculate survival and estimate biomass at each sampling date.\nPlot mean weight against days of culture.\n\nRecord: Calculations, a growth graph and comments on the performance of the crop.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Practical Exercises</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/appendix-a-practical-exercises.html#practical-10-preparation-of-a-small-scale-shrimp-farm-business-plan",
+    "href": "appendices/appendix-a-practical-exercises.html#practical-10-preparation-of-a-small-scale-shrimp-farm-business-plan",
+    "title": "Appendix A — Practical Exercises",
+    "section": "Practical 10: Preparation of a small-scale shrimp farm business plan",
+    "text": "Practical 10: Preparation of a small-scale shrimp farm business plan\nAim: To prepare a simple business plan for a small shrimp farm.\nMaterials: Cost and price information collected from suppliers and farms.\n\nDescribe the site, the culture system and the production plan.\nList the capital costs and calculate annual depreciation.\nPrepare a crop budget of operating costs.\nEstimate production, revenue, profit, break-even price and break-even yield.\nIdentify the main risks and how they will be managed.\n\nRecord: A business plan of five to six pages, presented in class.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Practical Exercises</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/appendix-b-formulae-conversions.html",
+    "href": "appendices/appendix-b-formulae-conversions.html",
+    "title": "Appendix B — Useful Formulae and Conversions",
+    "section": "",
+    "text": "Table B.1: Formulae and conversions used in shrimp farming\n\n\n\n\n\n\n\n\n\nQuantity\nFormula or conversion\n\n\n\n\nPond area\nLength (m) × width (m) = area in m2; 1 hectare (ha) = 10,000 m2; 1 acre = 4,047 m2 (about 0.405 ha)\n\n\nPond volume\nArea (m2) × mean depth (m) = volume in m3; 1 m3 = 1,000 L\n\n\nNumber of seed\nArea (m2) × stocking density (PL/m2)\n\n\nBiomass\nNumber of live shrimp × mean weight\n\n\nSurvival (%)\nNumber harvested ÷ number stocked × 100\n\n\nFCR\nFeed given ÷ weight gain\n\n\nADG\n(Final weight − initial weight) ÷ days\n\n\nSGR (% per day)\n[ln(final weight) − ln(initial weight)] ÷ days × 100\n\n\nDaily ration\nBiomass × feeding rate (% of body weight) ÷ 100\n\n\nDose of a chemical\nVolume (m3) × concentration (g/m3 = mg/L = ppm) = grams needed\n\n\nSalinity\n1 ppt = 1 g of salts per litre (approximately)\n\n\nCount\nNumber of shrimp per kg = 1,000 ÷ mean weight (g)\n\n\nBreak-even price\nTotal cost ÷ total production (kg)\n\n\nBreak-even yield\nTotal cost ÷ selling price per kg",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Useful Formulae and Conversions</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/appendix-c-glossary.html",
+    "href": "appendices/appendix-c-glossary.html",
+    "title": "Appendix C — Glossary",
+    "section": "",
+    "text": "Acclimatisation: gradual adjustment of seed to the temperature and salinity of the pond.\nAHPND: acute hepatopancreatic necrosis disease, a bacterial disease causing early mass mortality.\nAlkalinity: the capacity of water to neutralise acid, mainly due to carbonate and bicarbonate.\nBiofloc: a culture system in which microbial flocs, maintained by adding carbon, control water quality and serve as food.\nBiosecurity: practices that keep pathogens out of a farm and stop their spread.\nBroodstock: mature shrimp kept for breeding.\nCarapace: the shield covering the cephalothorax.\nEcdysis: shedding of the exoskeleton during moulting.\nEuryhaline: able to tolerate a wide range of salinity.\nFCR: feed conversion ratio: feed given divided by weight gained.\nGrow-out: the main culture phase from juvenile to market size.\nHACCP: Hazard Analysis and Critical Control Points, a preventive food safety system.\nHepatopancreas: the digestive gland of crustaceans; secretes enzymes, absorbs and stores nutrients.\nNauplius: the first larval stage of a penaeid shrimp.\nNursery: a phase in which young PL are raised before transfer to grow-out.\nPCR: polymerase chain reaction, a laboratory test that detects pathogens.\nPetasma: the male copulatory organ formed from the first pleopods.\nPostlarva (PL): the young shrimp after metamorphosis from the mysis stage.\nRAS: recirculating aquaculture system, which treats and reuses water.\nRostrum: the toothed, beak-like extension at the front of the carapace.\nSecchi disc: a disc used to measure the transparency of water.\nSPF: specific-pathogen-free: shown by testing to be free of listed pathogens.\nTAN: total ammonia nitrogen: the sum of un-ionised and ionised ammonia.\nThelycum: the female structure that receives the spermatophore.\nWSSV: white spot syndrome virus, the most damaging pathogen of farmed shrimp.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>C</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References and Suggested Reading",
+    "section": "",
+    "text": "Books, papers and statistical sources",
+    "crumbs": [
+      "Appendices",
+      "References and Suggested Reading"
+    ]
+  },
+  {
+    "objectID": "references.html#books-papers-and-statistical-sources",
+    "href": "references.html#books-papers-and-statistical-sources",
+    "title": "References and Suggested Reading",
+    "section": "",
+    "text": "Avnimelech, Y. (1999). Carbon/nitrogen ratio as a control element in aquaculture systems. Aquaculture, 176, 227–235.\nAvnimelech, Y. (2015). Biofloc Technology: A Practical Guide Book, 3rd edn. Baton Rouge, LA: World Aquaculture Society.\nBoyd, C.E. (1998). Water Quality for Pond Aquaculture. Research and Development Series No. 43. Auburn, AL: International Center for Aquaculture and Aquatic Environments, Auburn University.\nBoyd, C.E. & Tucker, C.S. (1998). Pond Aquaculture Water Quality Management. New York: Springer.\nBriggs, M., Funge-Smith, S., Subasinghe, R. & Phillips, M. (2004). Introductions and Movement of Penaeus vannamei and Penaeus stylirostris in Asia and the Pacific. RAP Publication 2004/10. Bangkok: FAO Regional Office for Asia and the Pacific.\nEUMOFA (European Market Observatory for Fisheries and Aquaculture Products). Species profile: Shrimp (Penaeus spp.). European Commission. https://fishery-aquaculture-market-observatory.ec.europa.eu/en/country-and-species-profiles/species-profiles/shrimp-penaeus\nFAO (1995). Code of Conduct for Responsible Fisheries. Rome: FAO.\nFAO (2024). The State of World Fisheries and Aquaculture 2024: Blue Transformation in Action. Rome: FAO.\nFAO. Cultured Aquatic Species Information Programme: Penaeus vannamei (Boone, 1931). Rome: FAO Fisheries and Aquaculture Division.\nFAO GLOBEFISH (2025). Quarterly Shrimp Analysis, May 2025. Rome: FAO. https://www.fao.org/in-action/globefish/\nFAO/NACA/UNEP/WB/WWF (2006). International Principles for Responsible Shrimp Farming. Bangkok: Network of Aquaculture Centres in Asia-Pacific.\nFast, A.W. & Lester, L.J. (eds) (1992). Marine Shrimp Culture: Principles and Practices. Developments in Aquaculture and Fisheries Science 23. Amsterdam: Elsevier.\nLightner, D.V. (ed.) (1996). A Handbook of Shrimp Pathology and Diagnostic Procedures for Diseases of Penaeid Shrimp. Baton Rouge, LA: World Aquaculture Society.\nRauf, U.A. & Perveen, S. (2026). Shrimp Aquaculture as Pakistan’s Next Blue Economy Opportunity: Lessons from Dhabeji Farm. PIDE Knowledge Brief No. 2026:160. Islamabad: Pakistan Institute of Development Economics.\nSkretting (n.d.). Water Quality Management in Shrimp Farming. Skretting India. https://www.skretting.com/en-in/blogs/water-quality-management-shrimp-farming\nTran, L., Nunan, L., Redman, R.M., Mohney, L.L., Pantoja, C.R., Fitzsimmons, K. & Lightner, D.V. (2013). Determination of the infectious nature of the agent of acute hepatopancreatic necrosis syndrome affecting penaeid shrimp. Diseases of Aquatic Organisms, 105, 45–55.\nWOAH (current edition). Manual of Diagnostic Tests for Aquatic Animals, chapters on diseases of crustaceans. Paris: World Organisation for Animal Health.",
+    "crumbs": [
+      "Appendices",
+      "References and Suggested Reading"
+    ]
+  },
+  {
+    "objectID": "references.html#policy-and-institutional-documents",
+    "href": "references.html#policy-and-institutional-documents",
+    "title": "References and Suggested Reading",
+    "section": "Policy and institutional documents",
+    "text": "Policy and institutional documents\n\nGovernment of Pakistan (2025). National Fisheries and Aquaculture Policy 2025–2035. Islamabad: Government of Pakistan.\nGovernment of the Punjab, Punjab Fisheries Department. Shrimp Culture: CM Punjab Initiative for Development of Shrimp Aquaculture (2024-25 to 2027-28). Lahore. https://punjabfisheries.gov.pk/about/new-initiatives/shrimp_culture\nGovernment of Pakistan (1997). Pakistan Environmental Protection Act, 1997. Islamabad.",
+    "crumbs": [
+      "Appendices",
+      "References and Suggested Reading"
+    ]
+  }
+]
