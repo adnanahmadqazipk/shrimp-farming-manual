@@ -1,0 +1,72 @@
+project:
+  type: book
+  output-dir: _book
+  resources:
+    - assets/ZOOL710-Shrimp-Farming-Manual-v1.0.pdf
+
+book:
+  title: "Shrimp Farming: Postgraduate Course Handouts and Practical Manual (ZOOL 710)"
+  subtitle: "MPhil Course Handouts and Practical Manual | Credit Hours 3(2-1)"
+  author: "Dr. Adnan Ahmad Qazi"
+  date: "2026-11-01"
+  date-format: "MMMM YYYY"
+  search: true
+  sidebar:
+    style: docked
+    search: true
+    collapse-level: 1
+    tools:
+      - icon: file-earmark-pdf
+        text: "Download Full Manual (PDF)"
+        href: assets/ZOOL710-Shrimp-Farming-Manual-v1.0.pdf
+      - icon: box-arrow-up-right
+        text: "Zenodo Record (DOI)"
+        href: https://doi.org/10.5281/zenodo.24631011
+  page-footer:
+    left: |
+      Dr. Adnan Ahmad Qazi &bull; Department of Zoology, Faculty of Biosciences, CUVAS, Bahawalpur 63100, Pakistan
+    right: |
+      Open Access — CC BY-NC-SA 4.0 &bull; [DOI: 10.5281/zenodo.24631011](https://doi.org/10.5281/zenodo.24631011)
+  chapters:
+    - index.qmd
+    - chapters/01-introduction.qmd
+    - chapters/02-biology-anatomy-life-cycle.qmd
+    - chapters/03-culture-systems.qmd
+    - chapters/04-farm-design-construction.qmd
+    - chapters/05-pond-preparation-stocking.qmd
+    - chapters/06-feeding-nutrition.qmd
+    - chapters/07-water-quality-management.qmd
+    - chapters/08-health-management.qmd
+    - chapters/09-harvesting-post-harvest.qmd
+    - chapters/10-economics-farm-management.qmd
+    - chapters/11-sustainability-environment.qmd
+  appendices:
+    - appendices/appendix-a-practical-exercises.qmd
+    - appendices/appendix-b-formulae-conversions.qmd
+    - appendices/appendix-c-glossary.qmd
+    - references.qmd
+
+crossref:
+  fig-title: "Figure"
+  tbl-title: "Table"
+  sec-prefix: "Section"
+  chapters: true
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    number-sections: true
+    number-depth: 2
+    smooth-scroll: true
+    link-external-newwindow: true
+    fig-cap-location: bottom
+    tbl-cap-location: top
+    anchor-sections: true
+    code-copy: false
+    mainfont: "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    fontsize: "1.02rem"
+    linestretch: 1.65

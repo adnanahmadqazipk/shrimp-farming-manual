@@ -1,0 +1,105 @@
+# Culture Systems {#sec-ch3}
+
+Shrimp can be grown in large tidal ponds with no feed at all, or in covered tanks at densities of several hundred per square metre. Between these extremes lies a range of systems that differ in stocking density, inputs, yield, cost and risk. Choosing the right system for a site and a budget is one of the first decisions in planning a farm.
+
+::: {.callout-note title="Definitions"}
+**Culture system:** the combination of facilities, stocking density, feeding, water management and aeration used to raise shrimp.
+
+**Stocking density:** the number of shrimp stocked per unit area (per m^2^) or volume (per m^3^).
+
+**Intensification:** raising production per unit area by increasing stocking density and the inputs needed to support it.
+:::
+
+## The intensity gradient
+
+As a system becomes more intensive, every input rises: seed, feed, aeration, power, skill and money. Yield per hectare rises too, but so does the risk that a single failure, such as a power cut at night or a disease outbreak, will destroy the crop (@fig-3-1).
+
+![The intensity gradient in shrimp farming](../images/fig-3-1-intensity-gradient.png){#fig-3-1 fig-align="center" width="90%"}
+
+| System | Stocking (PL/m^2^) | Yield (kg/ha/crop) | Main features |
+|---|---|---|---|
+| Extensive | 4–10 | 150–500 | Ponds of 5–10 ha or more, 0.7–1.2 m deep; tidal water exchange; natural food, sometimes with fertiliser; no aeration |
+| Semi-intensive | 10–30 | 500–2,000 | Ponds of 1–5 ha; pumped water exchange; formulated feed 2–3 times a day; little or no aeration |
+| Intensive | 60–300 | 7,000–20,000 | Ponds of 0.1–1 ha, over 1.5 m deep, often lined; heavy aeration; feed 4–5 times a day |
+| Biofloc | 80–160 | 8,000–50,000 | Lined ponds or tanks; little or no water exchange; microbial flocs maintained by a carbon source |
+| Super-intensive | 300–450 juveniles | 28,000–68,000 | Raceways or tanks, often in greenhouses; no exchange except to replace evaporation |
+
+: Culture systems for the whiteleg shrimp (values from the FAO species fact sheet) {#tbl-3-1}
+
+## Extensive systems
+
+Extensive farming is the oldest form. Large earthen ponds are built in tidal areas, and water is exchanged by the tide through simple gates. Wild seed may enter with the water, or hatchery seed may be stocked at low density. The shrimp feed on natural food, sometimes boosted by fertiliser. Costs are low, but so are yields, and the method needs a great deal of land. In the past it was a major cause of mangrove loss.
+
+## Semi-intensive systems
+
+Semi-intensive ponds are smaller and are prepared, fertilised and stocked with hatchery seed. Water is pumped rather than exchanged by the tide, and formulated feed supplements natural food. Some farms add aerators in the later part of the crop. This is the most common system in many developing producers, including much of Pakistan's current farming, because it balances cost and risk.
+
+## Intensive systems
+
+Intensive ponds are small, deep and often lined with high-density polyethylene (HDPE) to prevent seepage and make cleaning easier. Mechanical aeration runs for much of the day and night; as a rule of thumb, about 1 horsepower of aeration is needed for every 400–600 kg of shrimp to be harvested. Feed is given four or five times a day, and feed conversion ratios of about 1.4–1.8 are usual. Water quality has to be checked daily. Asian intensive farms often harvest part of the stock after about three months to reduce the load on the pond.
+
+## Nursery and grow-out systems
+
+Shrimp farming may be done in one phase, with postlarvae stocked straight into the grow-out pond, or in two or three phases with a nursery stage in between.
+
+::: {.callout-note title="Definitions"}
+**Nursery:** a small pond, tank or raceway in which young postlarvae are raised at high density, usually for 1–5 weeks, before transfer to grow-out.
+
+**Grow-out:** the main culture phase in which shrimp are raised from juvenile to market size, usually over 3–5 months.
+:::
+
+A nursery phase has several advantages. Small postlarvae are fragile; in a small, covered unit they can be protected, fed carefully and counted accurately. Weak animals die in the nursery rather than in the pond, so the farmer knows how many healthy juveniles he is stocking. Grow-out time in the main pond is shortened, which can allow an extra crop per year. Larger juveniles also cope better with early-crop diseases such as acute hepatopancreatic necrosis disease. In colder regions, nurseries kept warm in greenhouses or heated tanks allow stocking to start early in the season, a point of direct relevance to Punjab, where winter temperatures are too low for grow-out.
+
+## Recirculating aquaculture systems (RAS)
+
+In a recirculating aquaculture system, water leaving the culture tanks is treated and returned, so that only a small share is replaced each day (@fig-3-2). RAS can be built indoors, close to markets and far from the sea, and they keep pathogens out much more effectively than open ponds. Against this, they cost much more to build and run, they depend completely on a reliable power supply and they need skilled operators.
+
+![Components of a recirculating aquaculture system](../images/fig-3-2-ras-components.png){#fig-3-2 fig-align="center" width="88%"}
+
+| Component | Function |
+|---|---|
+| Mechanical filter | Removes uneaten feed, faeces and other solids before they decay (screen, drum or bead filters) |
+| Biofilter | Provides surface for nitrifying bacteria, which convert toxic ammonia to nitrite and then to nitrate |
+| Degassing and oxygenation | Removes carbon dioxide and adds oxygen |
+| Disinfection | Ultraviolet light or ozone reduces bacteria and viruses in the returning water |
+| Sump and pumps | Collect and move the water; the system fails if pumps stop |
+
+: Main components of a RAS {#tbl-3-2}
+
+## Biofloc technology
+
+Biofloc technology takes a different route to the same goal of farming with little water exchange. Instead of removing ammonia in an external filter, the farmer encourages bacteria to remove it inside the pond. Adding a carbon source, such as molasses or wheat flour, raises the carbon-to-nitrogen (C:N) ratio of the water above about 10:1. Heterotrophic bacteria then use the carbon for energy and take up ammonia to build their own protein. They clump together with algae, protozoa and organic particles to form **flocs**, which the shrimp eat (@fig-3-3).
+
+![The principle of biofloc technology](../images/fig-3-3-biofloc-principle.png){#fig-3-3 fig-align="center" width="88%"}
+
+Biofloc systems need strong, continuous aeration to keep the flocs suspended and supply the large oxygen demand of the bacteria. Floc volume is checked regularly by letting a water sample settle in a graduated Imhoff cone. Too few flocs mean ammonia will rise; too many mean the water must be partly drained.
+
+::: {.callout-tip title="Worked example: carbon needed to control ammonia"}
+A biofloc tank receives 10 kg of feed a day containing 35% protein. Protein is about 16% nitrogen, and roughly half of the feed nitrogen is excreted as ammonia.
+
+Nitrogen in feed = 10 × 0.35 × 0.16 = 0.56 kg; nitrogen excreted ≈ 0.56 × 0.5 = 0.28 kg.
+
+Bacteria need about 20 g of carbohydrate for every gram of ammonia nitrogen they take up (Avnimelech, 1999). Carbohydrate needed ≈ 0.28 × 20 = **5.6 kg per day**.
+
+If molasses contains about 50% usable carbohydrate, about 11 kg of molasses a day would be needed.
+:::
+
+## Inland saline pond culture
+
+Inland saline culture is not a separate technology so much as a set of adjustments to pond culture. Groundwater is pumped into lined or clay ponds, its ionic make-up is corrected and the whiteleg shrimp are grown in the warm months. In India, inland saline farms in Haryana and Punjab have shown that the approach can work, but they have also shown its risks: seed must be brought from distant hatcheries, crops are limited by winter temperatures, and when shrimp prices fell in 2022 many farmers lost money. These lessons apply equally on the Pakistani side of the border.
+
+## Key points {.unnumbered}
+
+- Culture systems range from extensive (4–10 PL/m^2^) to super-intensive (300 or more per m^2^).
+- Each step up in intensity raises yield but also cost, skill needed and risk.
+- A nursery phase improves survival, gives accurate counts and shortens grow-out.
+- RAS treat and reuse water through filters; biofloc systems treat it inside the pond using bacteria.
+- Biofloc depends on a C:N ratio above about 10:1 and continuous aeration.
+
+## Review questions {.unnumbered}
+
+1. Compare extensive, semi-intensive and intensive shrimp farming in a table.
+2. What are the advantages of a nursery phase?
+3. Draw a labelled diagram of a recirculating aquaculture system.
+4. Explain how adding molasses controls ammonia in a biofloc pond.
+5. Calculate the carbohydrate needed for a pond receiving 25 kg of 30% protein feed per day.

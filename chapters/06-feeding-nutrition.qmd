@@ -1,0 +1,112 @@
+# Feeding and Nutrition {#sec-ch6}
+
+In semi-intensive and intensive farming, feed is usually the largest single operating cost. It is also the main source of the waste that spoils pond water. Good feeding therefore serves two purposes at once: it keeps costs down and keeps the pond healthy. Feeding well requires knowing what shrimp need, choosing the right feed and matching the ration to what the shrimp actually eat.
+
+## Natural food and feeding behaviour
+
+Penaeid shrimps are omnivores. In the wild they feed on small animals, detritus, algae and bacteria on the bottom. They find food mainly by chemical sense, using the antennules, and pick it up with the walking legs and maxillipeds. Food is ground in the gastric mill of the stomach. In ponds, natural food from the plankton and bottom community provides a large share of nutrition in the early weeks and in extensive systems, which is why fertilisation matters.
+
+## Nutritional requirements
+
+| Nutrient | Requirement and role |
+|---|---|
+| Protein | The most expensive part of the diet. Whiteleg shrimp need about 18–35% protein in feed; the giant tiger prawn needs about 36–42%. Young shrimp need more than older ones |
+| Amino acids | Ten amino acids are essential and must come from feed: arginine, histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan and valine |
+| Lipids | Supply energy and essential fatty acids, especially highly unsaturated omega-3 fatty acids. Shrimp cannot make their own cholesterol, so it must be supplied, and phospholipids help growth in young shrimp |
+| Carbohydrates | A cheap energy source; also act as binders that keep pellets firm in water |
+| Vitamins | Needed in small amounts; vitamin C supports moulting, wound healing and resistance to stress |
+| Minerals | Shrimp absorb some minerals, such as calcium, from water, but phosphorus must come from feed; potassium and magnesium in the water are critical in low-salinity ponds |
+
+: Nutritional requirements of penaeid shrimps {#tbl-6-1}
+
+::: {.callout-note title="Definitions"}
+**Essential amino acid:** an amino acid that the animal cannot make in sufficient quantity and must obtain from its diet.
+
+**Water stability:** the ability of a pellet to keep its shape in water; shrimp nibble slowly, so pellets must stay intact for at least a few hours.
+:::
+
+## Types of feed
+
+| Feed | Form | Use |
+|---|---|---|
+| Hatchery feeds | Live microalgae, *Artemia* nauplii, microencapsulated and flake diets | Larval stages and early postlarvae |
+| Nursery (starter) feed | Fine crumbles and small pellets with high protein | PL and small juveniles |
+| Grow-out feed | Pellets in increasing sizes (grower, finisher) | Juveniles to market size |
+| Farm-made feed | Mixed and pelleted on the farm from local ingredients | Extensive and semi-intensive farms; quality and water stability are harder to control |
+
+: Types of shrimp feed {#tbl-6-2}
+
+Feed must be stored in a cool, dry, well-ventilated store on pallets off the floor, and used in order of manufacture. Mouldy feed should be discarded, because fungal toxins harm shrimp and can pass up the food chain.
+
+## Feeding strategies and feed management
+
+The daily ration is set as a percentage of the estimated weight of shrimp in the pond. Small juveniles may receive feed equal to roughly 8–10% of their body weight per day; the percentage falls steadily as they grow, to about 2–3% near harvest. These figures are only a starting point. The actual amount is adjusted every day using feed trays.
+
+### Feeding frequency
+
+Shrimp eat small amounts often. Extensive ponds may be fed once a day, semi-intensive ponds two or three times, and intensive ponds four or five times, spread across day and night. More frequent meals reduce waste because less feed lies uneaten on the bottom.
+
+### Feed trays
+
+A feed tray is a small, shallow net or mesh tray placed on the pond bottom at several points and loaded with a known share of each meal. About one and a half to two hours later the trays are lifted and checked. What remains on them tells the farmer whether to raise, keep or cut the next meal (@fig-6-1).
+
+![Using feed trays to adjust the ration](../images/fig-6-1-feed-trays.png){#fig-6-1 fig-align="center" width="88%"}
+
+### When to reduce feeding
+
+- During mass moulting, when shrimp eat less.
+- When dissolved oxygen is low, especially in the early morning.
+- On cloudy days after a plankton crash, when oxygen production falls.
+- When shrimp show signs of disease or water quality is poor.
+- Before harvest, so that guts are empty.
+
+## Measuring feed performance
+
+::: {.callout-note title="Definitions"}
+**Feed conversion ratio (FCR):** the weight of feed given divided by the weight of shrimp produced. Lower values mean better use of feed.
+
+**Average daily gain (ADG):** the increase in mean body weight per day.
+
+**Specific growth rate (SGR):** the percentage increase in body weight per day, calculated from the natural logarithms of the final and initial weights.
+
+**Survival rate:** the number of shrimp harvested as a percentage of the number stocked.
+:::
+
+| Measure | Formula |
+|---|---|
+| FCR | Total feed given (kg) ÷ total weight gain of shrimp (kg) |
+| ADG (g/day) | (Final mean weight − initial mean weight) ÷ days of culture |
+| SGR (% per day) | [ln(final weight) − ln(initial weight)] ÷ days × 100 |
+| Survival (%) | Number harvested ÷ number stocked × 100 |
+
+: Formulae for feed and growth performance {#tbl-6-3}
+
+::: {.callout-tip title="Worked example: FCR, ADG and survival"}
+A pond was stocked with 300,000 PL weighing on average 0.01 g. After 110 days, 225,000 shrimp were harvested at an average of 20 g. A total of 6,300 kg of feed was used.
+
+Harvest weight = 225,000 × 20 g = 4,500 kg. Weight stocked = 300,000 × 0.01 g = 3 kg. Weight gain ≈ 4,497 kg.
+
+FCR = 6,300 ÷ 4,497 = **1.40**.
+
+ADG = (20 − 0.01) ÷ 110 = **0.18 g per day**.
+
+Survival = 225,000 ÷ 300,000 × 100 = **75%**.
+:::
+
+Feed conversion ratios of about 1.2–1.8 are generally achieved with the whiteleg shrimp. A rising FCR during a crop is a warning sign: it may mean overfeeding, poor feed, low oxygen, disease or simply that more shrimp have died than the farmer knows.
+
+## Key points {.unnumbered}
+
+- Feed is the largest operating cost and the main source of pond waste.
+- Whiteleg shrimp need about 18–35% feed protein; the giant tiger prawn needs more.
+- Shrimp need ten essential amino acids, cholesterol and phosphorus from their feed.
+- Feed small amounts often and adjust each meal using feed trays.
+- FCR, ADG, SGR and survival measure how well a crop is performing.
+
+## Review questions {.unnumbered}
+
+1. Why is feed management important for both profit and water quality?
+2. Name the ten essential amino acids for shrimp.
+3. Explain how feed trays are used to adjust feeding.
+4. List five situations in which feeding should be reduced.
+5. A pond produced 3,600 kg of shrimp using 5,400 kg of feed. Calculate the FCR and comment on it.

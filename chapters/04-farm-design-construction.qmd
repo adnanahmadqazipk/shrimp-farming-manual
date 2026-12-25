@@ -1,0 +1,81 @@
+# Farm Design and Construction {#sec-ch4}
+
+Mistakes in site selection and design are the most expensive mistakes in shrimp farming, because they cannot be corrected once the ponds are dug. A badly chosen site will hold water poorly, flood, suffer from acid soil or draw polluted water for the life of the farm. This chapter covers the choice of site, the design of ponds and the arrangement of water supply and drainage.
+
+## Site selection criteria
+
+| Factor | What to look for |
+|---|---|
+| Water supply | A reliable source of adequate volume and suitable salinity (sea, creek, canal or tube well), free of industrial, agricultural and urban pollution |
+| Water chemistry | For inland groundwater: full analysis of sodium, potassium, calcium, magnesium, chloride, sulphate and alkalinity, not salinity alone |
+| Soil | Clay or clay-loam that holds water and compacts well; avoid sandy soils and acid sulphate soils |
+| Topography | Flat or gently sloping land that allows ponds to be filled and drained, ideally by gravity |
+| Climate | Warm temperature for most of the year; low risk of flooding and cyclones; in Punjab, the length of the warm season decides the number of crops |
+| Infrastructure | Year-round road access, reliable electricity, and nearness to hatcheries, feed suppliers, ice plants and processors |
+| Legal and social | Clear land title or lease, permission from the relevant departments, and no conflict with neighbouring land and water users |
+| Environmental | No clearing of mangroves or wetlands; no risk of salinising neighbouring farmland or drinking-water wells |
+
+: Site selection criteria for a shrimp farm {#tbl-4-1}
+
+::: {.callout-note title="Definitions"}
+**Acid sulphate soil:** a soil containing iron pyrite which, when exposed to air during pond construction or drying, forms sulphuric acid. Pond water then becomes acidic, and shrimp grow poorly or die.
+
+**Seepage:** the loss of pond water through the bottom and dikes; in inland farms it can carry salt into neighbouring fields.
+:::
+
+## Farm layout
+
+A well-planned farm keeps clean incoming water and dirty outgoing water apart at every point. Water is pumped from the source into a reservoir, where it settles and can be treated before it is used. It is then distributed through a supply canal to each pond, and after use it leaves through a separate drainage canal to a settling pond before discharge (@fig-4-1).
+
+![Layout of a small shrimp farm (plan view, schematic)](../images/fig-4-1-farm-layout.png){#fig-4-1 fig-align="center" width="90%"}
+
+- **Reservoir:** stores water for filling and exchange; lets suspended solids settle; allows treatment and holding before use, so that pathogens carried by wild crustaceans die out.
+- **Supply and drainage canals:** kept separate so that discharge water never re-enters the ponds.
+- **Nursery ponds or tanks:** placed close to the supply end, where water is cleanest.
+- **Settling pond:** receives drained water so that solids and nutrients settle before discharge (@sec-ch11).
+- **Biosecurity features:** perimeter fence, crab fences around ponds, bird netting, a single controlled entry and footbaths (@sec-ch8).
+
+## Pond design and engineering
+
+Most ponds are rectangular, which makes construction, netting and harvest easier. Square or rounded ponds are sometimes used in intensive and biofloc systems because water circulates more evenly and waste collects at the centre, where it can be removed through a central drain.
+
+![Cross-section of a grow-out pond (schematic)](../images/fig-4-2-pond-cross-section.png){#fig-4-2 fig-align="center" width="90%"}
+
+| Element | Design considerations |
+|---|---|
+| Size | Extensive ponds 5–10 ha or more; semi-intensive 1–5 ha; intensive 0.1–1 ha. Smaller ponds are easier to manage and to treat if disease breaks out |
+| Depth | Extensive and semi-intensive 0.7–1.2 m; intensive more than 1.5 m. Deeper water buffers temperature changes |
+| Dikes | Built of compacted clay in thin layers; wide enough at the top for vehicles where needed; protected against erosion |
+| Side slopes | Gentle enough to remain stable in the soil being used; steeper slopes erode and slump |
+| Freeboard | The height of the dike above the water surface, which guards against overflow during rain and wave action |
+| Bottom slope | A gentle fall towards the outlet so that the pond drains completely for harvest and drying |
+| Lining | HDPE liners prevent seepage and make cleaning easier; widely used in intensive and inland ponds |
+| Inlet | Pipe or gate above the water surface, fitted with a fine filter bag |
+| Outlet | A monk or sluice gate with removable boards and screens to control water level and allow drain harvest |
+
+: Pond design elements {#tbl-4-2}
+
+## Water sources and intake structures
+
+Coastal farms draw water from the sea or tidal creeks, using either gravity at high tide or pumps. Inland farms draw groundwater from tube wells. Whatever the source, the intake is the first line of defence against disease, because wild shrimp, crabs and other crustaceans can carry viruses such as white spot syndrome virus.
+
+- **Pumps:** sized to fill or exchange water within the time needed; a standby pump is advisable.
+- **Screens and filter bags:** fine mesh at the intake and pond inlet to keep out eggs and larvae of crustaceans, fish and predators.
+- **Settling and treatment:** water held in the reservoir for several days and, where needed, disinfected before use.
+- **Electricity and aeration:** a dependable power supply, with a generator for night-time failures, is part of the intake design for any aerated farm.
+
+## Key points {.unnumbered}
+
+- Site selection decides water supply, soil quality, flood risk, costs and legal security for the life of the farm.
+- Inland groundwater must be fully analysed for its ions, not only salinity.
+- Clean supply water and dirty drainage water must never mix.
+- Ponds must drain completely through a gentle bottom slope towards the outlet.
+- Intake screens, filter bags and reservoirs are the farm's first biosecurity barrier.
+
+## Review questions {.unnumbered}
+
+1. List the criteria for selecting a site for a coastal shrimp farm.
+2. What problems do acid sulphate soils cause and how can they be recognised?
+3. Draw the layout of a shrimp farm showing the flow of water.
+4. Describe the design features of an intensive grow-out pond.
+5. Why is a reservoir pond considered a biosecurity measure?

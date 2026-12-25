@@ -1,0 +1,77 @@
+# Sustainability and Environmental Impact {#sec-ch11}
+
+The rapid growth of shrimp farming in the 1980s and 1990s brought serious environmental and social damage in many countries. The industry has since learnt, often at great cost, that a farm which damages its surroundings also damages its own future: polluted water returns to the intake, diseases spread between neighbouring farms and buyers turn away. Responsible practice is therefore a condition of long-term profit, not an extra.
+
+## Environmental impacts
+
+| Impact | Cause |
+|---|---|
+| Loss of mangroves and wetlands | Clearing for pond construction, mainly in extensive farming in the past |
+| Water pollution | Discharge of water rich in nutrients, organic matter and suspended solids from uneaten feed and faeces |
+| Salinisation of land and water | Seepage and discharge of saline water from inland and coastal ponds into farmland and freshwater aquifers |
+| Spread of disease | Discharge of untreated water from diseased ponds; movement of infected seed |
+| Exotic species | Escapes of introduced species such as the whiteleg shrimp into local waters |
+| Chemical residues and resistance | Misuse of antibiotics and other chemicals |
+| Pressure on wild fish | Use of fishmeal and fish oil in feeds; bycatch from wild seed collection |
+
+: Environmental impacts of shrimp farming {#tbl-11-1}
+
+## Effluent treatment
+
+The simplest and most widely used treatment is a settling pond, in which drained water stands long enough for suspended solids to sink. Further treatment can use biological filters: seaweeds and bivalves in coastal farms, or aquatic plants and constructed wetlands inland, take up dissolved nutrients and particles. Treated water can be returned to the reservoir for reuse, which also reduces the need to pump new water and the risk of bringing in pathogens (@fig-11-1).
+
+![Treatment of shrimp farm effluent](../images/fig-11-1-effluent-treatment.png){#fig-11-1 fig-align="center" width="90%"}
+
+Sludge removed from ponds and settling basins should be dried and used in dike repair or disposed of where it cannot wash back into waterways. Water from ponds with a disease outbreak must be disinfected before it is released.
+
+## Responsible aquaculture practices
+
+The FAO Code of Conduct for Responsible Fisheries (1995) sets out general principles for responsible aquaculture development in its Article 9. For shrimp, these were developed further by FAO, the Network of Aquaculture Centres in Asia-Pacific (NACA), the United Nations Environment Programme, the World Bank and WWF into the International Principles for Responsible Shrimp Farming (2006). The eight principles are listed in @tbl-11-2.
+
+| No. | Principle | What it means in practice |
+|---|---|---|
+| 1 | Farm siting | Locate farms where they do not destroy mangroves and wetlands or conflict with other users |
+| 2 | Farm design | Design farms to reduce damage to the environment and to control disease |
+| 3 | Water use | Use water efficiently and reduce the impact of effluent |
+| 4 | Broodstock and postlarvae | Use domesticated, disease-free stock; avoid harmful collection of wild seed |
+| 5 | Feed management | Use good-quality feed efficiently to reduce waste |
+| 6 | Health management | Prevent disease through biosecurity and good management |
+| 7 | Food safety | Avoid harmful chemicals and residues; produce safe food |
+| 8 | Social responsibility | Benefit workers and local communities, and respect their rights |
+
+: The International Principles for Responsible Shrimp Farming {#tbl-11-2}
+
+::: {.callout-note title="Definitions"}
+**Best Management Practices (BMPs):** practical, tested methods that farmers can apply to reduce environmental impact and improve production and food safety.
+:::
+
+### Examples of BMPs
+
+- Build on land already cleared or unsuitable for agriculture, never in mangroves.
+- Line ponds or compact clay to reduce seepage.
+- Use SPF seed and avoid wild seed.
+- Feed with trays to cut waste and reduce FCR.
+- Settle and treat effluent; reuse water where possible.
+- Avoid antibiotics and banned chemicals; record all treatments.
+- Keep records, train workers and work with neighbouring farms on disease control.
+
+## Environmental regulations
+
+Shrimp farms must work within national and provincial laws. Since the Eighteenth Amendment to the Constitution in 2010, environmental protection in Pakistan has been largely a provincial subject. The Pakistan Environmental Protection Act 1997 and the provincial environmental protection acts, such as those of Punjab and Sindh, provide for the control of pollution and for environmental assessment of new projects. The National Environmental Quality Standards (NEQS) set limits for the discharge of liquid effluent.
+
+Depending on their size and location, new farms may need an Initial Environmental Examination (IEE) or an Environmental Impact Assessment (EIA) under the provincial regulations before construction. Provincial fisheries laws and the National Fisheries and Aquaculture Policy 2025–2035 also apply. The introduction of exotic species and the import of seed and broodstock are subject to quarantine and biosafety procedures. Students should consult the current text of the relevant laws, as they are amended from time to time.
+
+## Key points {.unnumbered}
+
+- Mangrove loss, pollution, salinisation and the spread of disease are the main environmental risks.
+- Settling ponds and biological filters treat effluent; reuse reduces both pollution and disease risk.
+- The eight International Principles for Responsible Shrimp Farming cover siting, design, water, seed, feed, health, food safety and social responsibility.
+- Farms must comply with provincial environmental laws, NEQS limits and assessment requirements.
+
+## Review questions {.unnumbered}
+
+1. Discuss the main environmental impacts of shrimp farming.
+2. Why is salinisation a particular concern for inland shrimp farms in Punjab?
+3. Draw and explain an effluent treatment system for a shrimp farm.
+4. List the eight International Principles for Responsible Shrimp Farming.
+5. What environmental approvals might a new shrimp farm in Pakistan need?

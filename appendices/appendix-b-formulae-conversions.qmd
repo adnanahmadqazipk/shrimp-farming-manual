@@ -1,0 +1,20 @@
+# Useful Formulae and Conversions {#sec-appendix-b}
+
+| Quantity | Formula or conversion |
+|---|---|
+| Pond area | Length (m) × width (m) = area in m^2^; 1 hectare (ha) = 10,000 m^2^; 1 acre = 4,047 m^2^ (about 0.405 ha) |
+| Pond volume | Area (m^2^) × mean depth (m) = volume in m^3^; 1 m^3^ = 1,000 L |
+| Number of seed | Area (m^2^) × stocking density (PL/m^2^) |
+| Biomass | Number of live shrimp × mean weight |
+| Survival (%) | Number harvested ÷ number stocked × 100 |
+| FCR | Feed given ÷ weight gain |
+| ADG | (Final weight − initial weight) ÷ days |
+| SGR (% per day) | [ln(final weight) − ln(initial weight)] ÷ days × 100 |
+| Daily ration | Biomass × feeding rate (% of body weight) ÷ 100 |
+| Dose of a chemical | Volume (m^3^) × concentration (g/m^3^ = mg/L = ppm) = grams needed |
+| Salinity | 1 ppt = 1 g of salts per litre (approximately) |
+| Count | Number of shrimp per kg = 1,000 ÷ mean weight (g) |
+| Break-even price | Total cost ÷ total production (kg) |
+| Break-even yield | Total cost ÷ selling price per kg |
+
+: Formulae and conversions used in shrimp farming {#tbl-b-1}

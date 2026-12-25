@@ -1,0 +1,101 @@
+# Health Management {#sec-ch8}
+
+Disease has been the single greatest cause of losses in shrimp farming. Unlike fish, shrimp cannot be vaccinated in the usual way, and there are no approved treatments for the viral diseases that do the most damage. Health management therefore rests on prevention: keeping pathogens out, keeping shrimp unstressed and detecting problems early.
+
+## How disease arises
+
+Disease is rarely the result of a pathogen alone. It arises when a susceptible host, a pathogen and an unfavourable environment come together (@fig-8-1). A pathogen may be present in a pond for weeks without causing losses until a drop in oxygen, a sudden change in salinity or overcrowding weakens the shrimp.
+
+![The disease triangle: host, pathogen and environment](../images/fig-8-1-disease-triangle.png){#fig-8-1 fig-align="center" width="65%"}
+
+::: {.callout-note title="Definitions"}
+**Pathogen:** an organism that causes disease, such as a virus, bacterium, fungus or parasite.
+
+**Biosecurity:** the set of practices that prevent pathogens from entering a farm, spreading within it and leaving it.
+
+**Carrier:** an animal that harbours a pathogen without necessarily showing disease and can pass it on.
+:::
+
+## Common diseases
+
+### Viral diseases
+
+| Disease | Main signs | Remarks |
+|---|---|---|
+| White spot syndrome (WSSV) | White spots on the inner surface of the shell; reddish body; shrimp stop feeding and gather at edges | The most damaging shrimp disease; mortality can reach 100% within days; carried by crabs and other crustaceans |
+| Infectious hypodermal and haematopoietic necrosis (IHHNV) | In whiteleg shrimp: slow, uneven growth, bent rostrum and deformed shell ("runt deformity syndrome") | Mainly causes economic loss through poor growth |
+| Taura syndrome (TSV) | Red tail fan, soft shell, black spots of healing lesions | A disease of whiteleg shrimp, first reported in the Americas |
+| Yellow head disease (YHV) | Yellowish head and gills, rapid death | Mainly in the giant tiger prawn |
+| Infectious myonecrosis (IMNV) | White, opaque areas in the tail muscle | A disease of whiteleg shrimp |
+
+: Important viral diseases of farmed shrimp {#tbl-8-1}
+
+### Bacterial diseases
+
+**Acute hepatopancreatic necrosis disease (AHPND)**, also known as early mortality syndrome, is caused by strains of *Vibrio parahaemolyticus* carrying a plasmid with the *pirA* and *pirB* toxin genes; some other *Vibrio* species can carry it too. Mass mortality usually occurs within about the first 35 days after stocking. Affected shrimp have a pale, shrunken hepatopancreas and empty or partly empty guts, and dying shrimp sink to the bottom.
+
+**Vibriosis** is a general name for diseases caused by *Vibrio* bacteria. In hatcheries, luminous vibriosis makes larvae glow in the dark and can destroy whole tanks. In ponds, vibriosis usually follows stress, poor water quality or injury.
+
+### Fungal and parasitic diseases
+
+- **Larval mycosis:** fungus-like organisms (such as *Lagenidium*) infect larvae in hatcheries and cause heavy deaths.
+- **Fusarium infection:** causes black lesions on the gills and shell of older shrimp.
+- **Microsporidian infection (EHP):** *Enterocytozoon hepatopenaei* infects the hepatopancreas, causing slow, uneven growth; it is linked with white faeces syndrome.
+- **Fouling protozoa:** stalked ciliates such as *Zoothamnium* and *Epistylis* attach to the gills and shell, especially in water rich in organic matter, giving a brown or fuzzy appearance and making breathing difficult.
+- **Gregarines:** protozoan parasites in the gut; heavy infections may damage the gut lining.
+
+## Biosecurity measures
+
+Biosecurity works in layers, from the farm boundary inwards to the individual animal (@fig-8-2). Each layer stops some pathogens; together they reduce the risk of an outbreak to a level the farm can manage.
+
+![Layers of biosecurity on a shrimp farm](../images/fig-8-2-biosecurity-layers.png){#fig-8-2 fig-align="center" width="82%"}
+
+1. Stock only SPF, PCR-tested seed from a known hatchery.
+2. Filter and treat incoming water; hold it in a reservoir before use.
+3. Fence the farm and each pond against crabs; net ponds against birds, which carry dead shrimp between ponds.
+4. Control the movement of people, vehicles and equipment; use footbaths and wheel dips; keep separate nets and buckets for each pond.
+5. Remove and destroy dead shrimp promptly; do not throw them into canals.
+6. If disease breaks out, isolate the pond, stop water discharge and disinfect before draining.
+7. Dry and disinfect ponds between crops.
+
+::: {.callout-note title="Definitions"}
+**SPR (specific-pathogen-resistant):** stock selected for resistance to a particular pathogen. SPR and SPF are different: SPF animals are free of pathogens but not necessarily resistant to them.
+:::
+
+## Probiotics and water conditioners
+
+Probiotics are live microorganisms, usually strains of *Bacillus* and lactic acid bacteria, added to feed or water. They are used to compete with harmful bacteria, help break down organic matter and improve the gut flora of shrimp. Water conditioners include lime and dolomite for alkalinity, zeolite for binding ammonia (it works much less well in salt water than in fresh water) and products that help oxidise the pond bottom. The evidence for different commercial products is mixed. They support good management but do not replace it, and a farmer should ask for evidence before paying for them.
+
+## Sampling and health surveillance
+
+Regular sampling allows the farmer to estimate growth and biomass, adjust feeding and detect disease early. A cast net is thrown at several fixed points in the pond, usually every week or every ten days, and a sample of shrimp is weighed and examined.
+
+| What to check | What it tells you |
+|---|---|
+| Behaviour | Healthy shrimp are active and dart away; sick shrimp swim weakly at the surface or edge |
+| Gut | A full gut shows active feeding; empty guts in many shrimp are a warning |
+| Hepatopancreas | Should be firm and well coloured; pale, shrunken or soft organs suggest disease |
+| Shell and gills | Spots, black lesions, fouling or discoloration |
+| Muscle | Should be clear; white or opaque muscle indicates disease or stress |
+| Size distribution | Wide variation in size may indicate IHHNV, EHP or uneven feeding |
+
+: Health checks during sampling {#tbl-8-2}
+
+Samples from suspected outbreaks should be sent to a diagnostic laboratory for PCR testing. Mortalities, treatments and test results must be recorded. Several shrimp diseases are listed by the World Organisation for Animal Health (WOAH), and their occurrence should be reported to the fisheries authorities.
+
+## Key points {.unnumbered}
+
+- Disease results from the interaction of host, pathogen and environment.
+- White spot syndrome and AHPND are the most damaging shrimp diseases; there is no cure for viral diseases.
+- Biosecurity, good water quality and good seed are the main defences.
+- Antibiotics must not be used routinely; residues and resistance are serious risks.
+- Regular sampling and record keeping allow early detection of disease.
+
+## Review questions {.unnumbered}
+
+1. Explain the disease triangle with an example from a shrimp pond.
+2. Describe the signs and control of white spot syndrome.
+3. What causes AHPND and when does it usually strike?
+4. Outline the biosecurity measures for a shrimp farm.
+5. Distinguish between SPF and SPR stock.
+6. What would you look for when examining a sample of shrimp from a pond?

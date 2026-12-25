@@ -1,0 +1,92 @@
+# Harvesting and Post-Harvest Handling {#sec-ch9}
+
+A crop can be grown well and still lose much of its value in the last 24 hours. Shrimp spoil quickly after death: enzymes in the head break down the flesh, bacteria multiply and black spots appear on the shell. Good harvesting and handling preserve quality and price; careless handling throws away months of work.
+
+## Planning the harvest
+
+The time of harvest is decided by shrimp size, market price, the health of the stock, water quality and, in Punjab, the approach of cold weather. Shrimp should not be harvested during a mass moult, because soft-shelled shrimp fetch a low price and damage easily. Feeding is stopped some hours before harvest so that the guts are empty, which improves keeping quality. Buyers, ice, boxes, labour and transport must be arranged in advance.
+
+::: {.callout-note title="Definitions"}
+**Partial harvest:** removal of part of the stock before the final harvest, to reduce the load on the pond and sell into a good market.
+
+**Count:** the number of shrimp per kilogram (or per pound in some markets); it describes size and sets the price. A lower count means larger shrimp.
+:::
+
+## Harvesting methods
+
+| Method | Description |
+|---|---|
+| Drain harvest | The pond is drained slowly through the outlet gate into a bag net fixed to the outlet; the most common method for complete harvest |
+| Cast net | Used for sampling and for small partial harvests |
+| Drag (seine) net | Pulled across the pond to collect shrimp before or during draining |
+| Harvest pump | Pumps shrimp and water out of the pond to a separator; used on large intensive farms |
+
+: Harvesting methods {#tbl-9-1}
+
+Shrimp left on the pond bottom after draining are picked up by hand. Harvest is best done at night or in the early morning, when it is cool.
+
+## Post-harvest handling
+
+The guiding rule after harvest is to chill the shrimp at once and keep them cold until they are processed or sold (@fig-9-1).
+
+![Harvest and post-harvest handling](../images/fig-9-1-post-harvest-handling.png){#fig-9-1 fig-align="center" width="90%"}
+
+### Washing and chilling
+
+Shrimp are washed in clean water to remove mud and then plunged at once into an ice slurry, a mixture of ice and clean water at 0–4 °C. Rapid chilling kills the shrimp quickly and slows the action of enzymes and bacteria. The slurry must contain enough ice to keep it close to 0 °C throughout.
+
+### Grading
+
+Shrimp are graded by size, usually expressed as the count per kilogram, and by quality. Broken, soft and discoloured shrimp are separated. Grading can be done by hand on tables or by machines with rollers.
+
+### Icing and transport
+
+Graded shrimp are packed in insulated boxes in alternate layers of crushed ice and shrimp, with ice at the top and bottom. Melt water must be able to drain away. Transport to the processing plant should be as fast as possible, and the temperature should be checked on arrival.
+
+### Quality defects
+
+- **Black spot (melanosis):** dark discoloration, starting at the head and shell joints, caused by an enzyme reaction after death. Rapid chilling slows it; only permitted treatments may be used, within legal limits.
+- **Soft shell:** shrimp harvested during moulting; low value.
+- **Broken or loose heads:** caused by rough handling or delay.
+- **Off-odour:** a sign of spoilage or of an earthy taint picked up from the pond.
+
+## Processing and value addition
+
+In the processing plant shrimp are washed again, graded, processed into the forms buyers want, frozen and packed. Value addition means turning the raw product into a form that commands a higher price.
+
+| Product form | Description |
+|---|---|
+| HOSO | Head-on, shell-on: whole shrimp |
+| HLSO | Headless, shell-on |
+| PUD | Peeled, undeveined |
+| PD | Peeled and deveined (the intestine removed) |
+| PDTO | Peeled and deveined, tail-on |
+| Cooked | Cooked, then frozen; whole or peeled |
+| Value-added | Breaded, marinated, skewered or ready-to-cook products |
+
+: Common shrimp product forms {#tbl-9-2}
+
+Products are frozen either in blocks or as individually quick frozen (IQF) pieces, which are often glazed with a thin layer of ice to protect them in storage. Processing plants that export must operate a food safety system based on Hazard Analysis and Critical Control Points (HACCP).
+
+::: {.callout-note title="Definitions"}
+**HACCP:** a preventive food safety system that identifies hazards in a process, sets critical control points where they can be controlled, and monitors and records those points.
+
+**IQF:** individually quick frozen: each shrimp is frozen separately so that they do not stick together.
+
+**Cold chain:** the unbroken series of chilled and frozen storage and transport from harvest to consumer.
+:::
+
+## Key points {.unnumbered}
+
+- Plan the harvest around size, price, moulting and weather; stop feeding beforehand.
+- Chill shrimp in ice slurry at 0–4 °C at once and keep the cold chain unbroken.
+- Grade by count per kilogram; separate soft and damaged shrimp.
+- Processing turns raw shrimp into products such as HLSO, PD and PDTO, frozen in blocks or IQF.
+
+## Review questions {.unnumbered}
+
+1. What factors decide when a shrimp pond should be harvested?
+2. Describe the drain harvest method.
+3. Why must shrimp be chilled immediately after harvest?
+4. What is black spot, and how can it be prevented?
+5. Explain the meanings of HOSO, HLSO, PD and PDTO.

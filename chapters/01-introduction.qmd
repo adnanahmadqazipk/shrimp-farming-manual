@@ -1,0 +1,100 @@
+# Introduction to Shrimp Aquaculture {#sec-ch1}
+
+Shrimp are among the most valuable animals produced by aquaculture. They are sold in almost every country, they fetch a high price per kilogram and they are traded across the world in frozen form. For a country such as Pakistan, with a long coastline, large areas of saline land and a need for export earnings, shrimp farming deserves serious attention. This chapter introduces the activity, traces how it developed, summarises its global and regional status and introduces the species that are farmed.
+
+## What is shrimp farming?
+
+Shrimp farming is the rearing of shrimp under controlled or semi-controlled conditions, from seed to market size, in ponds, tanks or raceways. The farmer controls, to a greater or lesser extent, the stocking of seed, the supply of food, the quality of the water and the time of harvest. This control is what separates farming from fishing.
+
+::: {.callout-note title="Definitions"}
+**Aquaculture:** the farming of aquatic organisms, including fish, crustaceans, molluscs and aquatic plants, with some form of intervention in the rearing process to raise production, such as stocking, feeding and protection from predators.
+
+**Shrimp farming:** the branch of crustacean aquaculture concerned with rearing marine and brackish-water shrimps, mainly of the family Penaeidae, to market size.
+
+**Penaeid shrimp:** a member of the family Penaeidae, the group that includes the whiteleg shrimp and the giant tiger prawn.
+
+**Postlarva (PL):** the young shrimp at the end of larval development, used as seed for stocking. Its age is written in days after metamorphosis, for example PL12.
+:::
+
+In everyday trade the words *shrimp* and *prawn* are used loosely, and the same animal may carry either name depending on the country and its size. In zoology the distinction is more precise, and @sec-ch2 explains it. In these handouts *shrimp* refers to penaeid shrimps, while *freshwater prawn* refers to species of the genus *Macrobrachium*.
+
+## How shrimp farming developed
+
+Shrimp farming began as a by-product of coastal fish ponds in South and South-East Asia. Farmers let tidal water into earthen ponds, and with it came wild shrimp larvae. The shrimp grew on natural food and were harvested along with the fish. This form of trapping and holding, which needed almost no inputs, continued for centuries and still survives in some places.
+
+The modern industry rests on three developments. The first was the controlled breeding of penaeid shrimp, first achieved in Japan in the 1930s with the kuruma prawn, *Marsupenaeus japonicus*. Hatcheries freed farmers from dependence on wild seed. The second was the arrival of formulated feeds, which allowed many more shrimp to be held in the same pond. The third was mechanical aeration, which kept those larger numbers alive.
+
+With these tools in place, shrimp farming expanded rapidly across Asia and Latin America from the 1970s onwards. Growth came at a cost. Large areas of mangrove were cleared for ponds, and viral diseases, especially white spot syndrome from the early 1990s, caused heavy losses. In Asia the giant tiger prawn was the main farmed species until the early 2000s, when the industry moved to the whiteleg shrimp, *Penaeus vannamei*. Specific-pathogen-free, selectively bred stocks of this species gave farmers seed that was predictable in growth and health (Briggs *et al.*, 2004).
+
+## Global status
+
+In 2022, for the first time, aquaculture produced more aquatic animals than capture fisheries, reaching 94.4 million tonnes (FAO, 2024). Shrimp are a small part of this tonnage but a large part of its value. World aquaculture production of penaeid shrimp was about 9.2 million tonnes in 2023, of which the whiteleg shrimp contributed about 80 per cent and the giant tiger prawn about 9 per cent.
+
+| Feature | Global position |
+|---|---|
+| Farmed penaeid output | About 9.2 million tonnes (2023) |
+| Dominant species | Whiteleg shrimp, about 80% of farmed penaeid output |
+| Leading producers | China, India, Viet Nam, Indonesia and Ecuador |
+| Main importing markets | China and the United States, which together took 48% of world shrimp imports in 2024 |
+| Product form in trade | Mostly frozen: whole, headless, peeled or cooked |
+
+: Shrimp aquaculture at a glance {#tbl-1-1}
+
+::: {.table-source}
+Sources: FAO (2024); FAO production data for 2023 as summarised by EUMOFA; FAO GLOBEFISH (2025) for import shares.
+:::
+
+Two features of the world market shape the way shrimp are farmed. First, demand is concentrated in a small number of importing countries, which set strict rules on food safety, residues and traceability. Second, prices move with global supply. When production rises quickly in the large producing countries, farm-gate prices fall everywhere, and farmers with high costs are the first to suffer.
+
+## Regional status and the position of Pakistan
+
+Asia produces most of the world's farmed shrimp. India has become one of the largest producers and exporters, and farmed shrimp provide most of its seafood export earnings. Ecuador, in South America, has grown into a leading exporter on the strength of low-density pond farming of the whiteleg shrimp.
+
+Pakistan has a coastline of over 1,046 km along the Arabian Sea. Commercial shrimp farming is still at an early stage. It is concentrated in the coastal districts of Thatta, Sujawal and Badin in Sindh, with small-scale activity in Balochistan and on inland saline land in Punjab. Most farms grow the whiteleg shrimp in traditional or semi-intensive systems (Rauf and Perveen, 2026). Most of Pakistan's shrimp exports still come from wild catch rather than from farms.
+
+In 2024 the Punjab Fisheries Department began a 100-acre pilot on saline land in Muzaffargarh, and the provincial programme for the development of shrimp aquaculture (2024-25 to 2027-28) covers research, farmer training, hatcheries, feed, processing and quality control. The National Fisheries and Aquaculture Policy 2025–2035 provides the national framework, although delivery rests with the provinces.
+
+## Importance of shrimp farming
+
+The economic case for shrimp farming rests on the way value is created along its chain, from hatchery to export market (@fig-1-1).
+
+![The shrimp value chain and its supporting inputs](../images/fig-1-1-value-chain.png){#fig-1-1 fig-align="center" width="90%"}
+
+- **Foreign exchange.** Most farmed shrimp are exported, so production converts directly into export earnings.
+- **Employment.** Hatcheries, feed mills, farms, ice plants, processing plants and transport all need labour, much of it in rural areas.
+- **Use of marginal land.** Saline and waterlogged land that cannot grow crops can produce shrimp.
+- **Short crops.** A grow-out crop of three to five months allows more than one harvest a year in suitable climates.
+- **Food supply.** Shrimp are a high-quality animal protein, and the domestic market can grow alongside exports.
+
+Shrimp farming also carries real risks: disease, price swings, high capital costs and environmental damage if it is badly planned. These risks are the subject of much of this course.
+
+## Major cultured species
+
+Only a handful of penaeid species account for nearly all farmed production. @tbl-1-2 lists those that are most important worldwide and in Pakistan. The names follow current usage; the genus *Penaeus* was divided into several genera in 1997, so older texts use *Litopenaeus vannamei*, *Fenneropenaeus indicus* and similar names. FAO now uses *Penaeus vannamei*, and both forms will be met in the literature.
+
+| Species | Common name | Remarks |
+|---|---|---|
+| *Penaeus (Litopenaeus) vannamei* | Whiteleg shrimp, Pacific white shrimp | Native to the Pacific coast of the Americas; introduced to Asia; the main farmed species; SPF stocks widely available; tolerates a wide range of salinity |
+| *Penaeus monodon* | Giant tiger prawn | Native to the Indo-West Pacific; the largest farmed penaeid; higher feed protein needs; seed supply less reliable |
+| *Penaeus (Fenneropenaeus) indicus* | Indian white shrimp | Native to the Indian Ocean, including the Sindh coast |
+| *Penaeus (Fenneropenaeus) merguiensis* | Banana shrimp | Native; found on the Sindh coast |
+| *Penaeus semisulcatus* | Green tiger prawn | Native; found on the Sindh coast |
+| *Marsupenaeus japonicus* | Kuruma prawn | The first penaeid bred in captivity; farmed in Japan and parts of Asia |
+| *Macrobrachium rosenbergii* | Giant freshwater prawn | Not a penaeid; grown in fresh water but its larvae need brackish water |
+
+: Major cultured shrimp and prawn species {#tbl-1-2}
+
+## Key points {.unnumbered}
+
+- Shrimp farming is the controlled rearing of shrimp from seed to market size; it differs from fishing in the degree of control the farmer has.
+- Hatchery breeding, formulated feed and aeration turned a traditional coastal practice into an industry.
+- The whiteleg shrimp makes up about four-fifths of world farmed penaeid production.
+- Pakistan's farmed production is still small, but coastal Sindh and the saline lands of South Punjab offer room to grow.
+
+## Review questions {.unnumbered}
+
+1. Explain how shrimp farming differs from shrimp fishing.
+2. Describe the three developments that made modern shrimp farming possible.
+3. Why did Asian farmers move from the giant tiger prawn to the whiteleg shrimp?
+4. Discuss the economic importance of shrimp farming for Pakistan.
+5. Why do you find two different scientific names for the whiteleg shrimp in the literature?

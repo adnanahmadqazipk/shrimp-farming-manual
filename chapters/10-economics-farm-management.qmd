@@ -1,0 +1,90 @@
+# Economics and Farm Management {#sec-ch10}
+
+Shrimp farming is a business. A farm that produces good shrimp at a cost higher than the selling price will fail, however well it is run technically. Farm managers must know their costs, keep records, understand the market and meet the requirements of buyers.
+
+## Cost estimation and budgeting
+
+Costs are divided into fixed costs, which do not change with the amount produced in a crop, and variable (operating) costs, which do.
+
+| Type | Examples |
+|---|---|
+| Fixed costs | Land lease or rent; depreciation of ponds, liners, pumps, aerators, generators and buildings; interest on capital; permanent staff |
+| Variable costs | Seed; feed; electricity and fuel; lime, fertiliser and probiotics; casual labour; laboratory tests; harvesting, ice and transport |
+
+: Cost categories in shrimp farming {#tbl-10-1}
+
+::: {.callout-note title="Definitions"}
+**Depreciation:** the share of the cost of a long-lasting asset, such as an aerator, charged to each year or crop of its working life.
+
+**Break-even price:** the selling price per kilogram at which revenue equals total cost.
+
+**Break-even yield:** the harvest at which revenue equals total cost at a given selling price.
+:::
+
+::: {.callout-tip title="Worked example: a one-hectare crop budget"}
+**Figures are assumed for the exercise; always use current local prices.** All money values are in Pakistani rupees (Rs, PKR). A 1 ha pond is stocked with 600,000 PL (60/m^2^). Survival is 75% and harvest weight 20 g, giving 9,000 kg. FCR is 1.5, so 13,500 kg of feed are used.
+
+Seed: 600,000 × Rs 1.5 = Rs 900,000. Feed: 13,500 kg × Rs 400 = Rs 5,400,000. Electricity and fuel: Rs 1,200,000. Lime, fertiliser and probiotics: Rs 300,000. Labour: Rs 450,000. Testing: Rs 100,000. Harvest and transport: Rs 200,000. Lease and depreciation share: Rs 600,000.
+
+Total cost = **Rs 9,150,000**. Revenue at Rs 1,300 per kg = 9,000 × 1,300 = **Rs 11,700,000**. Profit = **Rs 2,550,000**.
+
+Break-even price = 9,150,000 ÷ 9,000 = **Rs 1,017 per kg**. Break-even yield at Rs 1,300 per kg = 9,150,000 ÷ 1,300 = **7,038 kg**.
+
+Feed makes up 5,400,000 ÷ 9,150,000 = **59%** of total cost.
+:::
+
+## Input-output analysis and risk
+
+Input-output analysis compares what goes into a crop with what comes out of it: seed stocked against shrimp harvested, feed used against weight gained, power used against yield. These ratios show where money is lost. The budget above is very sensitive to survival.
+
+::: {.callout-tip title="Worked example: the effect of poor survival"}
+Suppose survival falls from 75% to 50%. Harvest = 600,000 × 0.5 × 20 g = 6,000 kg. Feed at FCR 1.5 = 9,000 kg, costing Rs 3,600,000.
+
+Total cost falls to 9,150,000 − 5,400,000 + 3,600,000 = Rs 7,350,000, but revenue falls to 6,000 × 1,300 = Rs 7,800,000.
+
+Profit drops from Rs 2,550,000 to **Rs 450,000**. A fall in price or a rise in FCR at the same time would turn this into a loss.
+:::
+
+This is why disease control, which protects survival, is the most important economic tool on a shrimp farm. Other risks include price falls, power failure, floods and changes in export rules. Diversifying markets, keeping a reserve fund and insuring assets, where insurance is available, reduce exposure.
+
+## Record keeping
+
+Records turn experience into knowledge. Without them, a farmer cannot calculate FCR, survival or cost of production, cannot trace a problem to its cause and cannot meet buyers' traceability demands.
+
+| Record | Contents |
+|---|---|
+| Pond preparation | Dates; drying, liming and fertiliser applications; water source and treatment |
+| Stocking | Date; hatchery; batch number; number and age of PL; PCR results; acclimatisation |
+| Daily management | Feed given per meal; tray observations; water quality readings; aeration hours; weather |
+| Sampling | Date; average weight; health observations; estimated survival and biomass |
+| Health | Mortalities; signs; laboratory results; treatments and products used |
+| Harvest and sales | Date; weight by grade; buyer; price; transport |
+| Finance | All costs and receipts |
+
+: Farm records {#tbl-10-2}
+
+## Marketing and export requirements
+
+Farmed shrimp are sold to local traders, to processors or directly to exporters. The price depends on size (count), quality, product form and the season. Because most of the value lies in export markets, the requirements of importing countries effectively set the standards for the whole chain.
+
+- **Food safety systems:** processing plants must operate HACCP and be approved by the national competent authority; in Pakistan, seafood export certification is handled by the Marine Fisheries Department.
+- **European Union:** a country exporting farmed shrimp to the EU must have an approved residue monitoring plan for aquaculture products, and processing plants must appear on the EU list of approved establishments.
+- **United States:** importers and foreign processors must comply with seafood HACCP rules, and consignments are tested for banned drug residues.
+- **Traceability:** buyers increasingly require each lot to be traced back to the farm, pond and hatchery.
+- **Voluntary certification:** schemes such as Best Aquaculture Practices (BAP), the Aquaculture Stewardship Council (ASC) and GLOBALG.A.P. certify farms, hatcheries, feed mills and plants against standards for food safety, environment and social responsibility.
+
+## Key points {.unnumbered}
+
+- Separate fixed and variable costs and calculate cost per kilogram for every crop.
+- Feed is usually the largest operating cost; survival has the largest effect on profit.
+- Break-even price and yield show how much room the farm has for error.
+- Good records are needed for management, traceability and certification.
+- Export markets demand HACCP, residue control, traceability and often certification.
+
+## Review questions {.unnumbered}
+
+1. Distinguish between fixed and variable costs, with examples.
+2. Using the budget in this chapter, calculate the profit if the price falls to Rs 1,100 per kg.
+3. Why does survival have such a large effect on profit?
+4. List the records a shrimp farmer should keep.
+5. Describe the requirements for exporting farmed shrimp to the European Union.

@@ -1,0 +1,100 @@
+# Pond Preparation and Stocking {#sec-ch5}
+
+A pond that has just been harvested contains the waste of the previous crop: sludge, decaying organic matter, pathogens and often wild animals. Before new seed are stocked, the pond must be cleaned, its soil corrected and its water conditioned so that the young shrimp meet a clean, stable environment with natural food already growing. The quality of the seed then decides much of what follows.
+
+## Soil and pond preparation
+
+### Drying and sludge removal
+
+The pond is drained completely and the bottom is allowed to dry, ideally until it cracks. Drying exposes organic matter to air so that it decomposes, and it kills many pathogens and their carriers. Black, foul-smelling sludge, which collects where feed and waste have settled, is removed mechanically and disposed of away from the ponds. Where the bottom has hardened, it may be tilled to help air reach the lower layers. Lined ponds are cleaned and washed rather than dried for long periods.
+
+### Liming
+
+Liming raises the pH and total alkalinity of acidic soils and waters. It improves the availability of nutrients for plankton and buffers the daily swing in pH. Different liming materials have different uses (@tbl-5-1). The amount to apply should be worked out from a soil and water test rather than by habit.
+
+| Material | Chemical form | Main use |
+|---|---|---|
+| Agricultural limestone | CaCO~3~ | Raising soil pH and water alkalinity; safe for routine use |
+| Dolomite | CaMg(CO~3~)~2~ | Raising alkalinity and supplying magnesium; common in low-salinity ponds |
+| Hydrated (slaked) lime | Ca(OH)~2~ | Faster action on very acidic soils; must be used with care when shrimp are present |
+| Quicklime (burnt lime) | CaO | Disinfecting wet spots of an empty pond bottom; never applied with shrimp in the pond |
+
+: Liming materials {#tbl-5-1}
+
+### Water filling and conditioning
+
+Water is admitted through fine filter bags and allowed to settle. Many farms disinfect the water at this stage, commonly with chlorine, and then leave it until the chlorine has disappeared before going further. The water is then fertilised to start a plankton bloom.
+
+### Fertilisation
+
+Fertiliser supplies nitrogen and phosphorus for microscopic algae (phytoplankton). The bloom provides natural food for the young shrimp, shades the bottom against weed growth and produces oxygen in daylight. Both inorganic fertilisers and fermented organic mixtures are used. A good bloom gives the water a green or brownish-green colour and a transparency of about 30–40 cm, measured with a Secchi disc.
+
+::: {.callout-note title="Definitions"}
+**Secchi disc:** a black-and-white disc lowered into the water on a marked cord; the depth at which it disappears from view is the transparency of the water.
+
+**Plankton bloom:** a rapid increase in microscopic algae, which colours the water and forms the base of the pond's natural food web.
+:::
+
+## Seed quality assessment
+
+Poor seed is the most common reason for poor crops, and no amount of good management later can make up for it. Seed should come from a hatchery that uses specific-pathogen-free broodstock and tests its larvae. On the farm, every batch should be checked before it is accepted (@tbl-5-2). Farms usually stock postlarvae of PL10–PL12.
+
+| Test | Signs of good quality |
+|---|---|
+| Size and uniformity | PL of similar length; large differences in size suggest poor rearing or mixed batches |
+| Activity | Swim actively against a current when the water in a bowl is stirred; respond quickly to a tap on the container |
+| Appearance | Clean, transparent body; straight, well-formed rostrum; no deformities, fouling or dark spots |
+| Gut and hepatopancreas | Full gut visible as a dark line along the abdomen; hepatopancreas well coloured under the microscope |
+| Muscle | Clear, not white or opaque |
+| Disease screening | PCR test negative for white spot syndrome virus and other important pathogens, such as IHHNV, EHP and AHPND-causing bacteria |
+| Stress test | High survival after a sudden drop in salinity or a short formalin bath, showing the PL can tolerate stocking stress |
+
+: Checks for postlarval quality {#tbl-5-2}
+
+::: {.callout-note title="Definitions"}
+**PCR (polymerase chain reaction):** a laboratory test that detects the genetic material of a pathogen in a sample, even when the animals show no signs of disease.
+
+**SPF (specific-pathogen-free):** stock shown by testing over time to be free of a named list of pathogens; it does not mean the animals are resistant to them.
+:::
+
+## Acclimatisation
+
+Postlarvae arrive in plastic bags or tanks whose water differs in temperature, salinity and pH from the pond. Sudden change shocks them and may kill many. Acclimatisation brings the two together gradually.
+
+1. Float the unopened bags on the pond surface for 20–30 minutes so that the temperature in the bags approaches that of the pond.
+2. Open the bags and add pond water slowly, a little at a time, over a period that depends on the difference in salinity; large differences need several hours in a tank.
+3. Watch the PL; if they become inactive or turn pale, slow down.
+4. Release the PL gently on the windward side of the pond, so that they spread through the water.
+5. Stock in the cool hours of early morning or evening, never in the heat of the day.
+
+A small number of PL can be held in a net cage (a "survival cage") in the pond for 24–48 hours after stocking. Counting the survivors gives an early estimate of stocking survival.
+
+## Stocking density
+
+The stocking density is chosen according to the culture system (@tbl-3-1), the aeration available, the expected survival and the target harvest size. The farmer must also think about the total load the pond can carry at the end of the crop, not just at the start.
+
+::: {.callout-tip title="Worked example: number of PL to order"}
+A grow-out pond is 0.5 ha (5,000 m^2^). The farmer plans to stock 60 PL per m^2^.
+
+PL needed = 5,000 × 60 = **300,000 PL**.
+
+If survival to harvest is expected to be 75% and shrimp are harvested at 20 g, expected harvest = 300,000 × 0.75 × 20 g = 4,500,000 g = **4,500 kg**.
+
+Many hatcheries add an allowance of a few per cent for losses in transport; check the count on arrival.
+:::
+
+## Key points {.unnumbered}
+
+- Dry the pond, remove sludge, correct soil pH and condition the water before every crop.
+- Choose liming materials and amounts from soil and water tests; never apply quicklime with shrimp present.
+- A plankton bloom with a transparency of about 30–40 cm gives natural food and stable water.
+- Accept only uniform, active, PCR-tested seed that passes a stress test.
+- Acclimatise PL slowly to the pond's temperature and salinity, and stock in the cool part of the day.
+
+## Review questions {.unnumbered}
+
+1. Describe the steps of pond preparation before stocking.
+2. Distinguish between the uses of agricultural limestone, dolomite and quicklime.
+3. List the tests used to judge the quality of postlarvae.
+4. Explain the procedure for acclimatising postlarvae.
+5. A pond of 0.8 ha is stocked at 40 PL/m^2^. With 70% survival and a harvest weight of 18 g, what will the expected harvest be?

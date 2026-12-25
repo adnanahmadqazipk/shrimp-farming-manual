@@ -1,0 +1,139 @@
+# Practical Exercises {#sec-appendix-a}
+
+Each practical should be written up in the practical notebook on the day it is done, with the date, observations, calculations and a short conclusion. The notebook is signed by the instructor every week.
+
+## Practical 1: Identification of major shrimp species {.unnumbered}
+
+**Aim:** To identify farmed and native penaeid shrimps from their external features and to distinguish males from females.
+
+**Materials:** Preserved or fresh specimens of whiteleg shrimp, giant tiger prawn and native species; hand lens; trays; forceps; measuring board; regional identification key.
+
+1. Measure the total length of each specimen from the tip of the rostrum to the tip of the telson.
+2. Count the teeth on the upper and lower edges of the rostrum.
+3. Note the colour pattern and the grooves and ridges on the carapace.
+4. Identify each specimen using the key.
+5. Examine the first pleopods and the area between the last walking legs to determine sex; draw the petasma and thelycum.
+
+**Record:** A labelled drawing of each species, its rostral formula and sex.
+
+## Practical 2: Assessment of shrimp seed quality (PL testing) {.unnumbered}
+
+**Aim:** To judge the quality of a batch of postlarvae before stocking.
+
+**Materials:** Sample of PL; white bowl; beakers; microscope and slides; fresh water or formalin solution for stress testing; timer.
+
+1. Place a sample in a white bowl; observe activity and swim against a gentle current.
+2. Measure the length of 20–30 PL and calculate the mean and range.
+3. Examine PL under the microscope for gut fullness, hepatopancreas colour, muscle clarity, deformities and fouling.
+4. Carry out a stress test by exposing a counted sample to a sudden drop in salinity or a formalin bath for a set time, then return them to normal water and count survivors.
+5. Note the PCR certificate supplied by the hatchery.
+
+**Record:** A completed seed quality score sheet and a judgement on the batch.
+
+## Practical 3: Pond soil and water quality testing {.unnumbered}
+
+**Aim:** To measure the main soil and water quality parameters of a shrimp pond.
+
+**Materials:** DO meter, pH meter, thermometer, refractometer, Secchi disc, test kits for alkalinity and ammonia; soil sampling tube; sample bottles.
+
+1. Measure DO and temperature at dawn and mid-afternoon at fixed points.
+2. Measure pH and salinity at the same times.
+3. Measure transparency with a Secchi disc.
+4. Determine total alkalinity and total ammonia nitrogen using the test kits; calculate the un-ionised fraction from a table for the measured pH and temperature.
+5. Collect soil samples from the pond bottom and measure soil pH in a 1:1 soil–water mixture.
+
+**Record:** A table of readings and a short interpretation against the ranges in @tbl-7-1.
+
+## Practical 4: Preparation of simple shrimp feed and pellets {.unnumbered}
+
+**Aim:** To formulate and pellet a simple shrimp feed and test its water stability.
+
+**Materials:** Fishmeal, soybean meal, wheat flour, fish oil, vitamin and mineral premix, binder; balance; mixer; pelleting machine or mincer; drying trays; beakers.
+
+1. Calculate a mixture to give the target protein level (for example 35%) using the Pearson square or a simple spreadsheet.
+2. Weigh, grind and mix the dry ingredients; add oil and water to form a dough.
+3. Pass the dough through the pelleting machine and dry the pellets.
+4. Test water stability by placing a weighed sample in water for a set time, then drying and reweighing the remaining pellets.
+
+**Record:** The formulation, its calculated protein content and the water stability result.
+
+## Practical 5: Demonstration of pond liming and fertilisation {.unnumbered}
+
+**Aim:** To learn how lime and fertiliser are calculated and applied.
+
+**Materials:** Soil and water test results; agricultural limestone or dolomite; fertiliser; buckets; protective gloves and masks.
+
+1. Review the soil pH and water alkalinity results for the pond.
+2. Decide the liming material and calculate the amount from the guidelines provided by the instructor.
+3. Apply lime evenly over the pond bottom or broadcast it over the water.
+4. Calculate and apply fertiliser to start a plankton bloom.
+5. Monitor transparency and colour over the following days.
+
+**Record:** Calculations, application method and the change in transparency.
+
+## Practical 6: Calculation of stocking densities and feeding regimes {.unnumbered}
+
+**Aim:** To calculate seed requirements and daily feed rations.
+
+**Materials:** Pond dimensions; growth and survival assumptions; feeding table.
+
+1. Calculate the pond area and the number of PL needed at a given density.
+2. Estimate biomass at weekly intervals from expected survival and mean weight.
+3. Calculate the daily ration from the feeding table and divide it into meals.
+4. Prepare a feeding chart for the first eight weeks.
+
+**Record:** Completed calculations and feeding chart.
+
+## Practical 7: Identification of major shrimp diseases {.unnumbered}
+
+**Aim:** To recognise the signs of common diseases by external examination and microscopy.
+
+**Materials:** Diseased and healthy specimens or prepared slides; microscope; slides and coverslips; dissecting kit; reference photographs.
+
+1. Examine shrimp for external signs: white spots, red discoloration, black lesions, fouling, soft shell, opaque muscle.
+2. Dissect the hepatopancreas and compare its colour and size with a healthy animal.
+3. Prepare wet mounts of gill tissue and look for fouling protozoa and fungal threads.
+4. Prepare a squash of hepatopancreas and look for abnormalities.
+5. Compare findings with reference photographs.
+
+**Record:** Drawings or photographs and a list of observed signs with likely causes.
+
+## Practical 8: Farm visit to observe nursery and grow-out operations {.unnumbered}
+
+**Aim:** To observe the layout and management of a working shrimp farm.
+
+**Materials:** Notebook; camera; questionnaire.
+
+1. Record the farm layout, water source, pond sizes and biosecurity features.
+2. Observe the nursery, grow-out ponds, aerators and feeding practice.
+3. Ask the manager about stocking density, survival, FCR and main problems.
+4. Follow the biosecurity rules of the farm at all times.
+
+**Record:** A farm visit report of three to four pages with a sketch of the layout.
+
+## Practical 9: Calculation of FCR, growth rate and survival {.unnumbered}
+
+**Aim:** To calculate performance indicators from farm data.
+
+**Materials:** A set of stocking, sampling, feeding and harvest records.
+
+1. Calculate FCR for the crop and for each sampling interval.
+2. Calculate ADG and SGR.
+3. Calculate survival and estimate biomass at each sampling date.
+4. Plot mean weight against days of culture.
+
+**Record:** Calculations, a growth graph and comments on the performance of the crop.
+
+## Practical 10: Preparation of a small-scale shrimp farm business plan {.unnumbered}
+
+**Aim:** To prepare a simple business plan for a small shrimp farm.
+
+**Materials:** Cost and price information collected from suppliers and farms.
+
+1. Describe the site, the culture system and the production plan.
+2. List the capital costs and calculate annual depreciation.
+3. Prepare a crop budget of operating costs.
+4. Estimate production, revenue, profit, break-even price and break-even yield.
+5. Identify the main risks and how they will be managed.
+
+**Record:** A business plan of five to six pages, presented in class.

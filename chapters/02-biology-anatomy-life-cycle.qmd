@@ -1,0 +1,132 @@
+# Shrimp Biology, Anatomy and Life Cycle {#sec-ch2}
+
+A shrimp farmer manages a living animal, and nearly every management decision rests on its biology. How the shrimp grows explains why it is vulnerable after moulting. How it breathes explains why oxygen matters so much. How it reproduces explains how hatcheries work. This chapter covers the biology a farm manager needs.
+
+## Classification
+
+| Rank | Name and main feature |
+|---|---|
+| Phylum | Arthropoda: jointed appendages and a chitinous exoskeleton |
+| Subphylum | Crustacea: two pairs of antennae; mostly aquatic |
+| Class | Malacostraca: the largest class of crustaceans |
+| Order | Decapoda: five pairs of thoracic legs |
+| Suborder | Dendrobranchiata: branched gills; eggs shed freely into the water |
+| Family | Penaeidae: the penaeid shrimps |
+
+: Classification of penaeid shrimps {#tbl-2-1}
+
+The freshwater prawns (*Macrobrachium*) belong to a different suborder, the Pleocyemata, in which the female carries her fertilised eggs under the abdomen until they hatch. This single difference has large consequences for hatchery design.
+
+## External anatomy
+
+The body of a penaeid shrimp has two main regions (@fig-2-1). The **cephalothorax** is formed by the fusion of the head and thorax and is covered by a single shield, the **carapace**. At the front, the carapace extends into a pointed, toothed **rostrum**. The **abdomen** has six segments and ends in a pointed **telson**, which together with the paired **uropods** forms the tail fan. A sudden flex of the abdomen drives the tail fan forward and throws the shrimp backwards, the escape response that every farmer sees when a net enters the pond.
+
+![External anatomy of a penaeid shrimp (lateral view, schematic)](../images/fig-2-1-external-anatomy.png){#fig-2-1 fig-align="center" width="90%"}
+
+| Appendage | Region | Main function |
+|---|---|---|
+| Antennules (first antennae) | Head | Balance and chemical sensing |
+| Antennae (second antennae) | Head | Touch; long whip-like flagella |
+| Mandibles | Head | Biting and grinding food |
+| Maxillules and maxillae | Head | Handling food; the second maxilla drives water over the gills |
+| Maxillipeds (3 pairs) | Thorax | Holding food and passing it to the mouth |
+| Pereiopods (5 pairs) | Thorax | Walking; the first three pairs end in small pincers |
+| Pleopods (5 pairs) | Abdomen | Swimming; the first pair is modified in males |
+| Uropods (1 pair) | Abdomen | With the telson, form the tail fan |
+
+: Appendages of a penaeid shrimp and their functions {#tbl-2-2}
+
+### Identifying the main farmed species
+
+- **Whiteleg shrimp:** translucent, whitish body; rostrum with 7–10 teeth on the upper edge and 2–4 on the lower edge; maximum length about 23 cm.
+- **Giant tiger prawn:** dark transverse bands across the body, which give the "tiger" pattern; the largest of the farmed penaeids.
+- **Native Sindh species:** identified by rostral teeth, the grooves and ridges on the carapace and body colour. Regional keys should be used in the practical class.
+
+### Telling males from females
+
+In males, the first pair of pleopods is modified into the **petasma**, which transfers the sperm packet (spermatophore) to the female. A small **appendix masculina** lies on the second pleopods. In females, a structure called the **thelycum**, between the bases of the last walking legs, receives the spermatophore. In the whiteleg shrimp the thelycum is **open**: mating takes place when the female is hard-shelled, shortly before spawning. In the giant tiger prawn the thelycum is **closed**: mating takes place just after the female moults, while the shell is soft. This difference decides how broodstock are handled in a hatchery.
+
+## Internal anatomy
+
+The internal organs that matter most to the farmer are those that show the state of health, those that respond to water quality and those that control growth and reproduction (@tbl-2-3).
+
+| System | Structure | Importance on the farm |
+|---|---|---|
+| Digestive | Mouth, oesophagus, stomach with a grinding gastric mill, hepatopancreas (digestive gland) and intestine running along the back of the abdomen | Gut fullness shows whether shrimp are feeding; the size and colour of the hepatopancreas are the first checks in disease diagnosis |
+| Circulatory | Open system with a dorsal heart; the blood (haemolymph) carries the copper-based pigment haemocyanin | Haemolymph samples are used in health and stress tests |
+| Respiratory | Gills inside a chamber under the carapace | Low oxygen, ammonia and suspended particles act first on the gills |
+| Excretory and ionic | Antennal glands; the gills excrete ammonia and regulate salts | Explains the need for correct potassium and magnesium in inland saline water |
+| Nervous and endocrine | Brain, ventral nerve cord; X-organ–sinus gland complex in the eyestalk; Y-organ in the head | The eyestalk releases moult-inhibiting and gonad-inhibiting hormones; this is the basis of eyestalk ablation in hatcheries |
+| Reproductive | Paired testes or ovaries above the gut | Ripening ovaries can be seen through the shell and are used to select spawners |
+
+: Internal organ systems {#tbl-2-3}
+
+## Moulting and growth
+
+Because the exoskeleton is rigid, a shrimp can only increase in size by shedding it and forming a larger one. This process, **moulting** or **ecdysis**, is repeated throughout life. Young shrimp moult every few days; older animals moult less often. The moult cycle is divided into stages (@fig-2-2).
+
+![The moult cycle of a penaeid shrimp](../images/fig-2-2-moult-cycle.png){#fig-2-2 fig-align="center" width="75%"}
+
+::: {.callout-note title="Definitions"}
+**Ecdysis:** the act of shedding the old exoskeleton.
+
+**Intermoult:** the period when the shell is fully hardened and most feeding and tissue growth take place.
+
+**Moult staging:** identifying the stage of the moult cycle, usually by examining the developing setae of the uropods under a microscope.
+:::
+
+Moulting has several practical consequences. Newly moulted shrimp are soft and may be attacked and eaten by others, so losses rise when many shrimp moult together. The new shell hardens by taking up calcium and other minerals from the water, which is why mineral levels matter, especially in low-salinity and inland ponds. Shrimp eat less just before and just after moulting, so feeding should be adjusted. Handling, sampling and chemical treatments are best avoided when a mass moult is under way.
+
+## Life cycle
+
+Penaeid shrimps spawn in the sea. The female releases her eggs freely into the water, where they are fertilised by the sperm she received at mating. The larvae drift in the plankton and pass through three main stages before becoming postlarvae, which move into estuaries and mangrove creeks. These sheltered, food-rich waters serve as nursery grounds. As the shrimp grow they move back to the sea to mature and spawn (@fig-2-3).
+
+![Life cycle of a penaeid shrimp](../images/fig-2-3-life-cycle.png){#fig-2-3 fig-align="center" width="78%"}
+
+| Stage | Substages | Food | Notes |
+|---|---|---|---|
+| Egg | – | Yolk | About 0.22 mm; hatches in about 16 hours |
+| Nauplius | 6 | Does not feed; lives on yolk | Attracted to light, which hatcheries use to collect healthy nauplii |
+| Protozoea (zoea) | 3 | Microalgae, such as diatoms | First feeding stage; the most delicate period |
+| Mysis | 3 | Microalgae and small zooplankton; *Artemia* nauplii in hatcheries | Swims head-down |
+| Postlarva | Counted in days (PL1, PL12…) | Zooplankton, then food on the bottom | Settles and moves inshore; sold as seed |
+
+: Larval stages of a penaeid shrimp {#tbl-2-4}
+
+In a hatchery, the whiteleg shrimp takes about 21 days from hatching to PL12, the stage usually sold to farms. A female of 30–45 g spawns 100,000–250,000 eggs. Males mature from about 20 g and females from about 28 g, at an age of six to seven months.
+
+## Salinity tolerance and osmoregulation
+
+Penaeid shrimps are **euryhaline**: they tolerate a wide range of salinity, and juveniles, which live in estuaries, are better at this than adults. A shrimp keeps the concentration of salts in its haemolymph within narrow limits by moving ions across the gills. In dilute water it actively takes up sodium and chloride; the enzyme that drives this process, Na^+^/K^+^-ATPase, needs potassium. This is why a shortage of potassium or magnesium in inland groundwater causes poor growth and deaths even when total salinity appears suitable. The whiteleg shrimp is especially tolerant of low salinity, which is one reason it can be farmed inland.
+
+## Penaeid shrimp and freshwater prawn compared
+
+| Feature | Penaeid shrimp | Freshwater prawn (*Macrobrachium*) |
+|---|---|---|
+| Suborder | Dendrobranchiata | Pleocyemata (infraorder Caridea) |
+| Eggs | Released freely into the water | Carried by the female under the abdomen |
+| Gills | Branched (dendrobranchiate) | Plate-like (phyllobranchiate) |
+| Habitat of adults | Marine or brackish | Fresh water |
+| Larvae | Marine; nauplius, protozoea and mysis stages | Hatch as zoea; need brackish water |
+| Second walking legs | Small, similar to others | Very long claws in males |
+| Second abdominal segment | Does not overlap the first | Its side plate overlaps the first and third segments |
+
+: Differences between penaeid shrimps and freshwater prawns {#tbl-2-5}
+
+## Key points {.unnumbered}
+
+- Penaeid shrimps belong to the suborder Dendrobranchiata: branched gills and free-spawned eggs.
+- The cephalothorax is covered by the carapace; the abdomen has six segments and ends in the tail fan.
+- The hepatopancreas and gills are the first organs to examine in a sick shrimp.
+- Shrimp grow only by moulting; newly moulted animals are soft and vulnerable.
+- Larvae pass through nauplius, protozoea and mysis stages before becoming postlarvae.
+- Potassium and magnesium, not salinity alone, decide whether inland water suits shrimp.
+
+## Review questions {.unnumbered}
+
+1. Name the appendages of a penaeid shrimp and give the function of each.
+2. How would you distinguish a male from a female shrimp?
+3. Explain why an open thelycum makes the breeding of the whiteleg shrimp easier in a hatchery.
+4. Describe the moult cycle and list its practical consequences for the farmer.
+5. Draw and label the life cycle of a penaeid shrimp.
+6. Why can a shrimp die in inland water of suitable salinity?

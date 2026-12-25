@@ -1,0 +1,51 @@
+# Glossary {#sec-appendix-c}
+
+**Acclimatisation:** gradual adjustment of seed to the temperature and salinity of the pond.
+
+**AHPND:** acute hepatopancreatic necrosis disease, a bacterial disease causing early mass mortality.
+
+**Alkalinity:** the capacity of water to neutralise acid, mainly due to carbonate and bicarbonate.
+
+**Biofloc:** a culture system in which microbial flocs, maintained by adding carbon, control water quality and serve as food.
+
+**Biosecurity:** practices that keep pathogens out of a farm and stop their spread.
+
+**Broodstock:** mature shrimp kept for breeding.
+
+**Carapace:** the shield covering the cephalothorax.
+
+**Ecdysis:** shedding of the exoskeleton during moulting.
+
+**Euryhaline:** able to tolerate a wide range of salinity.
+
+**FCR:** feed conversion ratio: feed given divided by weight gained.
+
+**Grow-out:** the main culture phase from juvenile to market size.
+
+**HACCP:** Hazard Analysis and Critical Control Points, a preventive food safety system.
+
+**Hepatopancreas:** the digestive gland of crustaceans; secretes enzymes, absorbs and stores nutrients.
+
+**Nauplius:** the first larval stage of a penaeid shrimp.
+
+**Nursery:** a phase in which young PL are raised before transfer to grow-out.
+
+**PCR:** polymerase chain reaction, a laboratory test that detects pathogens.
+
+**Petasma:** the male copulatory organ formed from the first pleopods.
+
+**Postlarva (PL):** the young shrimp after metamorphosis from the mysis stage.
+
+**RAS:** recirculating aquaculture system, which treats and reuses water.
+
+**Rostrum:** the toothed, beak-like extension at the front of the carapace.
+
+**Secchi disc:** a disc used to measure the transparency of water.
+
+**SPF:** specific-pathogen-free: shown by testing to be free of listed pathogens.
+
+**TAN:** total ammonia nitrogen: the sum of un-ionised and ionised ammonia.
+
+**Thelycum:** the female structure that receives the spermatophore.
+
+**WSSV:** white spot syndrome virus, the most damaging pathogen of farmed shrimp.

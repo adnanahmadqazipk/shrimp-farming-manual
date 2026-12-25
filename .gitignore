@@ -1,0 +1,7 @@
+/.quarto/
+/_book/
+*.log
+.DS_Store
+Thumbs.db
+
+**/*.quarto_ipynb

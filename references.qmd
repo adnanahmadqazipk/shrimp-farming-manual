@@ -1,0 +1,49 @@
+# References and Suggested Reading {.unnumbered}
+
+## Books, papers and statistical sources {.unnumbered}
+
+::: {.references-list}
+Avnimelech, Y. (1999). Carbon/nitrogen ratio as a control element in aquaculture systems. *Aquaculture*, 176, 227–235.
+
+Avnimelech, Y. (2015). *Biofloc Technology: A Practical Guide Book*, 3rd edn. Baton Rouge, LA: World Aquaculture Society.
+
+Boyd, C.E. (1998). *Water Quality for Pond Aquaculture*. Research and Development Series No. 43. Auburn, AL: International Center for Aquaculture and Aquatic Environments, Auburn University.
+
+Boyd, C.E. & Tucker, C.S. (1998). *Pond Aquaculture Water Quality Management*. New York: Springer.
+
+Briggs, M., Funge-Smith, S., Subasinghe, R. & Phillips, M. (2004). *Introductions and Movement of Penaeus vannamei and Penaeus stylirostris in Asia and the Pacific*. RAP Publication 2004/10. Bangkok: FAO Regional Office for Asia and the Pacific.
+
+EUMOFA (European Market Observatory for Fisheries and Aquaculture Products). *Species profile: Shrimp (Penaeus spp.)*. European Commission. <https://fishery-aquaculture-market-observatory.ec.europa.eu/en/country-and-species-profiles/species-profiles/shrimp-penaeus>
+
+FAO (1995). *Code of Conduct for Responsible Fisheries*. Rome: FAO.
+
+FAO (2024). *The State of World Fisheries and Aquaculture 2024: Blue Transformation in Action*. Rome: FAO.
+
+FAO. *Cultured Aquatic Species Information Programme: Penaeus vannamei (Boone, 1931)*. Rome: FAO Fisheries and Aquaculture Division.
+
+FAO GLOBEFISH (2025). *Quarterly Shrimp Analysis, May 2025*. Rome: FAO. <https://www.fao.org/in-action/globefish/>
+
+FAO/NACA/UNEP/WB/WWF (2006). *International Principles for Responsible Shrimp Farming*. Bangkok: Network of Aquaculture Centres in Asia-Pacific.
+
+Fast, A.W. & Lester, L.J. (eds) (1992). *Marine Shrimp Culture: Principles and Practices*. Developments in Aquaculture and Fisheries Science 23. Amsterdam: Elsevier.
+
+Lightner, D.V. (ed.) (1996). *A Handbook of Shrimp Pathology and Diagnostic Procedures for Diseases of Penaeid Shrimp*. Baton Rouge, LA: World Aquaculture Society.
+
+Rauf, U.A. & Perveen, S. (2026). *Shrimp Aquaculture as Pakistan's Next Blue Economy Opportunity: Lessons from Dhabeji Farm*. PIDE Knowledge Brief No. 2026:160. Islamabad: Pakistan Institute of Development Economics.
+
+Skretting (n.d.). *Water Quality Management in Shrimp Farming*. Skretting India. <https://www.skretting.com/en-in/blogs/water-quality-management-shrimp-farming>
+
+Tran, L., Nunan, L., Redman, R.M., Mohney, L.L., Pantoja, C.R., Fitzsimmons, K. & Lightner, D.V. (2013). Determination of the infectious nature of the agent of acute hepatopancreatic necrosis syndrome affecting penaeid shrimp. *Diseases of Aquatic Organisms*, 105, 45–55.
+
+WOAH (current edition). *Manual of Diagnostic Tests for Aquatic Animals*, chapters on diseases of crustaceans. Paris: World Organisation for Animal Health.
+:::
+
+## Policy and institutional documents {.unnumbered}
+
+::: {.references-list}
+Government of Pakistan (2025). *National Fisheries and Aquaculture Policy 2025–2035*. Islamabad: Government of Pakistan.
+
+Government of the Punjab, Punjab Fisheries Department. *Shrimp Culture: CM Punjab Initiative for Development of Shrimp Aquaculture (2024-25 to 2027-28)*. Lahore. <https://punjabfisheries.gov.pk/about/new-initiatives/shrimp_culture>
+
+Government of Pakistan (1997). *Pakistan Environmental Protection Act, 1997*. Islamabad.
+:::

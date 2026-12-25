@@ -1,0 +1,55 @@
+# Preface {.unnumbered}
+
+::: {.book-hero}
+<p class="course-code">ZOOL 710 &nbsp;|&nbsp; MPhil &nbsp;|&nbsp; Credit Hours 3(2-1)</p>
+
+<div class="hero-title">Shrimp Farming: Postgraduate Course Handouts and Practical Manual</div>
+
+<p class="hero-topics">Biology &bull; Culture Systems &bull; Farm Design &bull; Stocking &bull; Nutrition &bull; Water Quality &bull; Health &bull; Harvest &bull; Economics &bull; Sustainability</p>
+
+<div class="hero-meta">
+<p><strong>Author:</strong> Dr. Adnan Ahmad Qazi (<a href="https://orcid.org/0000-0002-8446-8342" target="_blank" rel="noopener">ORCID: 0000-0002-8446-8342</a>)<br>
+<strong>Affiliation:</strong> Department of Zoology, Faculty of Biosciences, Cholistan University of Veterinary and Animal Sciences (CUVAS), Bahawalpur 63100, Pakistan<br>
+<strong>Version:</strong> 1.0 (Fall 2026) &nbsp;|&nbsp; <strong>Status:</strong> ISBN: Pending (Print Edition in Preparation)<br>
+<strong>Licence:</strong> Open Access — <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></p>
+</div>
+
+<div class="hero-actions">
+<a href="https://doi.org/10.5281/zenodo.24631011" target="_blank" rel="noopener" class="doi-badge-link"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24631011.svg" alt="DOI: 10.5281/zenodo.24631011"></a>
+<a href="assets/ZOOL710-Shrimp-Farming-Manual-v1.0.pdf" class="btn btn-primary btn-sm" download><i class="bi bi-file-earmark-pdf"></i> Download Full Manual (PDF)</a>
+<a href="https://doi.org/10.5281/zenodo.24631011" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm"><i class="bi bi-box-arrow-up-right"></i> View on Zenodo</a>
+</div>
+:::
+
+::: {.callout-note appearance="default" icon="false"}
+## How to Cite (APA 7th Edition)
+
+Qazi, A. A. (2026). *Shrimp Farming: Postgraduate Course Handouts and Practical Manual (ZOOL 710)* (Version 1.0). Zenodo. <https://doi.org/10.5281/zenodo.24631011>
+:::
+
+These handouts accompany the MPhil course ZOOL 710 Shrimp Farming. They follow the approved course contents unit by unit, beginning with the biology of the shrimp and moving through culture systems, farm design, pond preparation, nutrition, water quality and health to harvesting, economics and the environment. The practical exercises in @sec-appendix-a follow the practical part of the course.
+
+Each chapter opens with a short introduction, sets out definitions of the main terms and uses diagrams and tables to summarise the material. Worked examples show how the calculations used on farms are done. Key points and review questions at the end of each chapter are intended for revision and for preparing for examinations.
+
+Shrimp farming is changing quickly, and figures for production, prices and regulations go out of date. Where figures are given, their source and year are stated. Students are encouraged to read the suggested texts and recent papers alongside these notes, and to relate what they learn to the conditions of coastal Sindh and the saline lands of South Punjab.
+
+*Adnan Ahmad Qazi*
+
+## Document Information and Licence {.unnumbered}
+
+| Field | Details |
+|---|---|
+| **Title** | Shrimp Farming: Postgraduate Course Handouts and Practical Manual (ZOOL 710) |
+| **Author** | Dr. Adnan Ahmad Qazi |
+| **ORCID** | <https://orcid.org/0000-0002-8446-8342> |
+| **Affiliation** | Department of Zoology, Faculty of Biosciences, Cholistan University of Veterinary and Animal Sciences (CUVAS), Bahawalpur 63100, Pakistan |
+| **Correspondence** | <qaziadnanahmad@cuvas.edu.pk> |
+| **Version** | 1.0 (Fall 2026) |
+| **DOI** | <https://doi.org/10.5281/zenodo.24631011> |
+| **ISBN** | ISBN: Pending (Print Edition in Preparation) |
+| **Licence** | Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International (CC BY-NC-SA 4.0), <https://creativecommons.org/licenses/by-nc-sa/4.0/> |
+| **Direct PDF** | [ZOOL710-Shrimp-Farming-Manual-v1.0.pdf](assets/ZOOL710-Shrimp-Farming-Manual-v1.0.pdf) |
+
+**Note.** These open educational handouts were prepared independently by the author for postgraduate teaching of ZOOL 710 Shrimp Farming. The text, diagrams, worked examples and views are the author's own and do not represent an official policy or publication of the University. Figures for production, trade, prices and regulations are given with their sources and years and may change; readers should check current sources before relying on them.
+
+© 2026 Adnan Ahmad Qazi. You may copy and adapt this work for non-commercial purposes, with attribution, provided that adapted versions are shared under the same licence.

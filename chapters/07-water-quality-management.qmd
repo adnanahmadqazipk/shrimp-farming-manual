@@ -1,0 +1,102 @@
+# Water Quality Management {#sec-ch7}
+
+A shrimp lives in its water, breathes it, excretes into it and draws minerals from it. When water quality falls, shrimp eat less, grow slowly, become stressed and fall ill. Many disease outbreaks begin as water quality problems. This chapter describes the main parameters, explains why each matters and sets out how they are monitored and corrected.
+
+## Key parameters
+
+| Parameter | Suitable range | Notes |
+|---|---|---|
+| Dissolved oxygen (DO) | Above 4 mg/L at dawn; above 6 mg/L by day | Lowest just before sunrise; below 4 mg/L shrimp come to the surface |
+| Temperature | 28–30 °C | Growth slows sharply in cool water; very warm water holds less oxygen |
+| pH | 7.5–8.5 | Rises in the afternoon and falls at night; large daily swings stress shrimp |
+| Total alkalinity | 80 mg/L as CaCO~3~ or more | Buffers pH; supports moulting |
+| Salinity | 15–30 ppt (wider range tolerated by whiteleg shrimp) | Sudden changes are more harmful than the level itself |
+| Total ammonia nitrogen (TAN) | 2 mg/L or less | The un-ionised form (NH~3~) is the toxic one; keep it at about 0.01 mg/L or less |
+| Nitrite | As low as possible | More toxic in low-salinity water, where chloride is scarce |
+| Hydrogen sulphide (H~2~S) | Not detectable | Formed in black, oxygen-free sludge; highly toxic |
+| Transparency | 30–40 cm | Measured with a Secchi disc; reflects plankton density |
+
+: Water quality parameters for whiteleg shrimp ponds {#tbl-7-1}
+
+::: {.table-source}
+Sources: compiled from Boyd and Tucker (1998), the FAO species fact sheet for *Penaeus vannamei* and Skretting (n.d.). Ranges are guides; local conditions and stage of culture matter.
+:::
+
+## Dissolved oxygen
+
+Dissolved oxygen is the most important parameter and the one that changes fastest. In daylight, phytoplankton produce oxygen by photosynthesis. At night, the plankton, the shrimp and the bacteria in the sludge all consume oxygen and none is produced. Oxygen therefore falls through the night and reaches its lowest point just before sunrise (@fig-7-1). A dense bloom makes the swing larger, and cloudy weather, which reduces photosynthesis, can cause a dangerous crash.
+
+![Daily pattern of dissolved oxygen in a shrimp pond (illustrative)](../images/fig-7-1-dissolved-oxygen.png){#fig-7-1 fig-align="center" width="88%"}
+
+- **Signs of low oxygen:** shrimp gather at the pond edge or surface in the early morning; feed is left on the trays; dead shrimp appear at the edges.
+- **Response:** run all aerators, stop or reduce feeding, exchange water if clean water is available and remove decaying matter.
+
+## Temperature, pH and alkalinity
+
+Shrimp are cold-blooded, so their metabolism and growth follow water temperature. In Punjab, winter temperatures fall far below the range for growth, so grow-out is limited to the warm months. pH depends on the balance between photosynthesis, which removes carbon dioxide and raises pH, and respiration, which adds carbon dioxide and lowers it. Well-buffered water, with good alkalinity, resists these swings. Low alkalinity is corrected by liming (@sec-ch5).
+
+## Salinity and ionic balance
+
+The whiteleg shrimp tolerates a wide range of salinity, but it does best when changes are slow and when the major ions are present in the right proportions. In inland groundwater, potassium and magnesium are often too low relative to sodium. The usual correction is to add potassium and magnesium salts, such as muriate of potash and magnesium sulphate or chloride, to bring their ratios to sodium closer to those of diluted sea water. The amounts are calculated from a full water analysis.
+
+## Ammonia, nitrite and the nitrogen cycle
+
+Shrimp excrete ammonia, and uneaten feed and faeces release more as they decay. Ammonia exists in two forms: un-ionised ammonia (NH~3~), which is toxic, and the ammonium ion (NH~4~^+^), which is much less so. The share of NH~3~ rises with pH and temperature, so the same total ammonia is more dangerous on a hot afternoon. Nitrifying bacteria convert ammonia to nitrite and then to nitrate; phytoplankton also take up ammonium directly (@fig-7-2).
+
+![The nitrogen cycle in a shrimp pond](../images/fig-7-2-nitrogen-cycle.png){#fig-7-2 fig-align="center" width="88%"}
+
+## Aeration systems
+
+| Aerator | Features |
+|---|---|
+| Paddle-wheel | Most common in shrimp ponds; adds oxygen and creates a current that moves waste to the centre of the pond |
+| Long-arm (long-shaft) | Paddles on a long shaft driven by an engine or motor at the dike; used in South-East Asia |
+| Aspirator (air-jet) | Draws air down a shaft into the water; mixes well |
+| Diffused air | Blowers push air through pipes or diffusers on the bottom; used in tanks, nurseries and biofloc systems |
+
+: Types of aerator {#tbl-7-2}
+
+Aerators are placed so that they push water in a circular pattern around the pond. As a guide, about 1 horsepower of aeration is needed for each 400–600 kg of shrimp to be harvested. Aeration must increase as the crop grows, and it must run at night, when oxygen is falling.
+
+## Monitoring schedule and corrective measures
+
+| Parameter | When to measure | Method |
+|---|---|---|
+| Dissolved oxygen | Daily, at dawn and mid-afternoon; at night in intensive ponds | DO meter |
+| Temperature | Daily, morning and afternoon | Thermometer or DO meter |
+| pH | Daily, morning and afternoon | pH meter |
+| Transparency and colour | Daily | Secchi disc; visual check |
+| Salinity | Daily to weekly | Refractometer |
+| Alkalinity, TAN, nitrite | Weekly; more often in intensive and biofloc ponds | Test kits or laboratory |
+| Major ions (inland ponds) | Before stocking and periodically | Laboratory analysis |
+
+: A typical monitoring schedule {#tbl-7-3}
+
+| Problem | Corrective measures |
+|---|---|
+| Low dissolved oxygen | Run all aerators; stop feeding; exchange water; remove decaying material |
+| Low pH or alkalinity | Apply agricultural limestone or dolomite |
+| High pH in the afternoon | Reduce the bloom by water exchange; avoid adding lime |
+| High ammonia | Reduce feeding; exchange water; improve aeration; in biofloc, add carbon |
+| Too dense a bloom | Partial water exchange; stop fertilising |
+| Too clear water | Apply fertiliser to restart the bloom |
+| Black sludge or H~2~S smell | Increase aeration near the bottom; reduce feeding; remove sludge where possible |
+
+: Common water quality problems and their correction {#tbl-7-4}
+
+Every reading should be written in the pond record book. A single reading means little; the trend over several days often warns of trouble before shrimp show it.
+
+## Key points {.unnumbered}
+
+- Dissolved oxygen is lowest just before sunrise; aerators must run at night.
+- Un-ionised ammonia is the toxic form and increases with pH and temperature.
+- In inland ponds, the balance of potassium and magnesium is as important as salinity.
+- Measure DO, temperature and pH every day, record every reading and act on trends.
+
+## Review questions {.unnumbered}
+
+1. Explain the daily cycle of dissolved oxygen in a pond.
+2. Why is ammonia more dangerous on a hot afternoon than at dawn?
+3. Describe the nitrogen cycle in a shrimp pond with a diagram.
+4. Prepare a weekly monitoring schedule for an intensive pond.
+5. What corrective measures would you take if shrimp gather at the pond edge at dawn?
